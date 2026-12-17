@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="id" id="top">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 12: Tekanan pada Zat Cair — ILMU PENGETAHUAN ALAM | Uswatun Hasanah, S.Pd., Gr</title>
+<meta name="description" content="Materi Tekanan pada Zat Cair: tekanan hidrostatis, rumus P = ρgh, Hukum Pascal, aplikasi dongkrak hidrolik & rem hidrolik, tekanan pada dinding bejana, dan penerapannya — Buku IPA SMP IT ABI Center.">
+<style>
+  :root{--primary:#0e7c66;--primary-dark:#0a5a4a;--ink:#14312a;--accent:#f2a541;--bg:#f6faf8;--card:#fff;--line:#dce9e4;--soft:#eef6f2}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+  img{max-width:100%}
+  a{text-decoration:none;color:var(--primary)}
+  .container{max-width:960px;margin:0 auto;padding:0 20px}
+  section{margin-bottom:44px}
+  h2{color:var(--primary-dark);font-size:1.6rem;margin-bottom:14px;border-bottom:3px solid var(--accent);display:inline-block;padding-bottom:6px}
+  h3{color:var(--primary);font-size:1.25rem;margin:26px 0 10px}
+  h4{color:var(--primary-dark);margin:18px 0 8px}
+  p{margin-bottom:12px;text-align:justify}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+
+  nav{position:sticky;top:0;z-index:50;background:var(--primary-dark);box-shadow:0 2px 10px rgba(0,0,0,.2)}
+  .nav-in{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 20px}
+  .brand{color:#fff;font-weight:700}
+  .brand span{color:var(--accent)}
+  .nav-links{display:flex;flex-wrap:wrap;gap:4px}
+  .nav-links a{color:#dff0ea;padding:7px 12px;border-radius:8px;font-size:.9rem}
+  .nav-links a:hover{background:rgba(255,255,255,.15)}
+
+  .hero{background:linear-gradient(135deg,#0c4a6e,#0284c7);color:#fff;padding:56px 20px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--accent);color:#3a2405;font-weight:700;padding:6px 18px;border-radius:20px;margin-bottom:14px}
+  .hero h1{font-size:2.3rem;margin-bottom:10px}
+  .hero p{max-width:680px;margin:0 auto 22px;color:#e0f2fe}
+  .hero-btns a{display:inline-block;margin:5px 6px;padding:12px 22px;border-radius:10px;font-weight:700;transition:.25s}
+  .btn-back{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn-start{background:var(--accent);color:#3a2405}
+  .btn-next{background:#fff;color:#0c4a6e}
+  .hero-btns a:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+
+  .box{border-radius:12px;padding:20px 24px;margin:22px 0;border-left:6px solid var(--primary);background:var(--card);box-shadow:0 4px 14px rgba(0,0,0,.05)}
+  .box.key{border-left-color:var(--primary-dark);background:#e7f4ef}
+  .box.case{border-left-color:var(--accent);background:#fdf6ea}
+  .box.refleksi{border-left-color:#7b5ea7;background:#f4effa}
+  .box.tip{border-left-color:#2e8b57;background:#ecf7f0}
+  .box.warn{border-left-color:#c0392b;background:#fdeeec}
+  .box.dalil{border-left-color:#0e7c66;background:#e7f4ef}
+  .box.video{border-left-color:#b03060;background:#fbf0f5;text-align:center}
+  .box h4{margin-top:0}
+  .box .hasil{font-weight:700;color:var(--primary-dark);margin-top:10px}
+  .arab{font-family:'Traditional Arabic','Scheherazade New','Amiri',serif;font-size:1.7rem;line-height:2.1;text-align:right;direction:rtl;color:var(--primary-dark);background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 20px;margin:12px 0}
+  .translit{font-style:italic;color:#5b7a72;font-size:.95rem}
+  .sumber{font-size:.85rem;color:#7a9a90;margin-top:8px}
+
+  .tbl-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.06);font-size:.93rem}
+  th{background:var(--primary-dark);color:#fff;padding:11px 14px;text-align:left}
+  td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#f4faf7}
+  tr:last-child td{border-bottom:none}
+  .formula{background:#fff;border:1px dashed var(--primary);border-radius:10px;padding:14px 18px;text-align:center;font-size:1.25rem;margin:14px 0;font-weight:700;color:var(--primary-dark)}
+
+  .ujian{background:#0c4a6e;border-radius:18px;color:#fff;padding:34px 26px;margin-top:50px}
+  .ujian h2{color:#fff;border-color:var(--accent)}
+  .ujian .meta{background:rgba(255,255,255,.1);border-radius:10px;padding:12px 16px;font-size:.9rem;margin-bottom:20px}
+  .field{background:rgba(255,255,255,.07);border-radius:10px;padding:12px 16px;margin-bottom:14px}
+  .field label{display:block;font-weight:700;margin-bottom:6px;font-size:.92rem}
+  .field input,.field select,.field textarea{width:100%;padding:11px 13px;border:none;border-radius:8px;font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink)}
+  .field textarea{min-height:90px;resize:vertical}
+  .soal{background:rgba(255,255,255,.07);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+  .soal .q{font-weight:700;margin-bottom:10px}
+  .opsi{display:block;padding:8px 12px;margin:5px 0;border-radius:8px;cursor:pointer;transition:.2s;background:rgba(255,255,255,.06)}
+  .opsi:hover{background:rgba(255,255,255,.18)}
+  .opsi input{margin-right:10px;accent-color:var(--accent)}
+  .opsi input:checked + span{color:var(--accent);font-weight:700}
+  .status{display:none;background:#ffe9e9;color:#8a1f1f;border-radius:10px;padding:12px 16px;margin:14px 0;font-weight:600}
+  .hasil-box{background:#fff;color:var(--ink);border-radius:12px;padding:22px;text-align:center;margin:18px 0}
+  .hasil-box .big{font-size:2.6rem;font-weight:800;color:var(--primary)}
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+  .btn-row button,.btn-row a{border:none;cursor:pointer;padding:13px 20px;border-radius:10px;font-weight:700;font-size:.92rem;transition:.2s;display:inline-block}
+  .btn-submit{background:var(--accent);color:#3a2405}
+  .btn-pdf{background:#fff;color:var(--primary-dark)}
+  .btn-score{background:#dff0ea;color:var(--primary-dark)}
+  .btn-mail{background:#cfe8ff;color:#0a3a5a}
+  .btn-reset{background:#ffb3ab;color:#5a0f0f}
+  .btn-row button:hover,.btn-row a:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.3)}
+
+  .foot-nav{text-align:center;margin:40px 0;font-size:.95rem}
+  .foot-nav a{margin:0 10px;font-weight:600}
+  footer.page{background:#0b2c25;color:#bfe3d8;text-align:center;padding:26px 20px;font-size:.88rem}
+
+  @media(max-width:640px){.hero h1{font-size:1.6rem}.arab{font-size:1.35rem}}
+  @media print{
+    nav,.hero-btns,.btn-row,.no-print,.status{display:none!important}
+    body{background:#fff}
+    .hero{background:#fff;color:#000;padding:20px}
+    .hero p{color:#333}
+    .ujian{background:#fff;color:#000;border:2px solid #000}
+    .ujian h2{color:#000}
+    .field,.soal{background:#f2f2f2}
+    .field label,.soal .q{color:#000}
+    .opsi{color:#000}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <div class="brand">📘 IPA <span>ABI Center</span></div>
+    <div class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="index.html#respon">Respon</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <span class="badge">Bab 4 — Tekanan dalam Kehidupan • Pertemuan 12</span>
+  <h1>Tekanan pada Zat Cair</h1>
+  <p>Memahami tekanan hidrostatis — mengapa bendungan dibuat semakin tebal ke bawah, bagaimana kapal selam menyelam, dan prinsip Hukum Pascal yang menggerakkan dongkrak hidrolik.</p>
+  <div class="hero-btns">
+    <a class="btn-back" href="index.html">← Kembali ke Daftar Bab</a>
+    <a class="btn-start" href="#pendahuluan">Mulai Membaca</a>
+    <a class="btn-next" href="13.html">Pertemuan Berikutnya →</a>
+  </div>
+</header>
+
+<div class="container">
+
+<section id="pendahuluan">
+  <h2>Pendahuluan</h2>
+  <p>Pernahkah Anda menyelam di kolam renang? Semakin dalam Anda menyelam, semakin terasa tekanan pada telinga Anda. Atau pernahkah Anda memperhatikan mengapa bendungan dibuat semakin tebal ke arah bawah? Mengapa kapal selam bisa menyelam dan muncul kembali ke permukaan? Semua fenomena ini berkaitan dengan <strong>tekanan pada zat cair</strong>.</p>
+  <p>Pada Pertemuan 11, Anda telah mempelajari tekanan pada zat padat dengan rumus P = F/A. Sekarang, di Pertemuan 12 ini, kita akan mempelajari tekanan pada zat cair — yang memiliki karakteristik berbeda karena zat cair dapat mengalir dan memiliki berat. Tekanan pada zat cair disebut <strong>tekanan hidrostatis</strong> (<em>hydrostatic pressure</em>), yang bergantung pada kedalaman, massa jenis zat cair, dan percepatan gravitasi.</p>
+  <p>Secara ilmiah, tekanan hidrostatis adalah tekanan yang ditimbulkan oleh berat zat cair itu sendiri pada suatu kedalaman tertentu. Berbeda dengan tekanan pada zat padat yang bergantung pada gaya eksternal dan luas permukaan, tekanan hidrostatis muncul secara alami karena berat zat cair di atasnya. Inilah sebabnya tekanan air di dasar laut sangat besar — karena ada kolom air yang sangat tinggi di atasnya.</p>
+  <p>Selain tekanan hidrostatis, pada pertemuan ini Anda juga akan mempelajari <strong>Hukum Pascal</strong> — prinsip yang menyatakan bahwa tekanan pada zat cair dalam ruang tertutup diteruskan ke segala arah dengan sama besar. Hukum ini menjadi dasar kerja dongkrak hidrolik, rem hidrolik pada mobil, dan alat-alat hidrolik lainnya yang sangat penting dalam teknologi modern.</p>
+  <p>Secara spiritual, Al-Qur'an telah menyebut air sebagai sumber kehidupan dan tanda kebesaran Allah. Firman-Nya: <em>"Dan Kami jadikan dari air segala sesuatu yang hidup."</em> (QS. Al-Anbiya: 30). Memahami sifat-sifat air, termasuk tekanan yang dihasilkannya, adalah bentuk tafakkur terhadap ciptaan Allah yang sempurna.</p>
+
+  <div class="box video">
+    <h4>🎬 Video: Tekanan Hidrostatis dan Hukum Pascal</h4>
+    <p>Simak video ini untuk melihat demonstrasi tekanan hidrostatis pada botol berlubang, prinsip kerja dongkrak hidrolik, dan aplikasi Hukum Pascal dalam kehidupan sehari-hari.</p>
+    <p class="sumber">Sumber: YouTube / Kanal Pendidikan IPA</p>
+  </div>
+
+  <div class="box key">
+    <h4>🔑 Konsep Kunci</h4>
+    <p><strong>Tekanan hidrostatis (P<sub>h</sub>):</strong> tekanan yang ditimbulkan oleh berat zat cair pada suatu kedalaman. Rumus: P<sub>h</sub> = ρ × g × h.</p>
+    <p><strong>Massa jenis (ρ):</strong> massa per satuan volume zat cair. Satuan: kg/m³. Air murni: 1.000 kg/m³.</p>
+    <p><strong>Kedalaman (h):</strong> jarak dari permukaan zat cair ke titik yang diukur. Satuan: meter (m).</p>
+    <p><strong>Hukum Pascal:</strong> tekanan pada zat cair dalam ruang tertutup diteruskan ke segala arah dengan sama besar.</p>
+    <p><strong>Aplikasi Hukum Pascal:</strong> dongkrak hidrolik, rem hidrolik, alat pengangkat mobil, mesin press hidrolik.</p>
+  </div>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 1: Mengapa Bendungan Dibuat Semakin Tebal ke Bawah?</h4>
+    <p>Perhatikan bendungan besar seperti Bendungan Jatiluhur di Jawa Barat atau Bendungan Hoover di Amerika Serikat. Bentuknya tidak simetris — bagian bawah jauh lebih tebal daripada bagian atas. Mengapa?</p>
+    <p>Jawabannya: <strong>tekanan hidrostatis meningkat seiring kedalaman</strong>. Air di dasar bendungan mengalami tekanan jauh lebih besar daripada air di permukaan karena ada kolom air yang sangat tinggi di atasnya. Untuk menahan tekanan besar ini, dinding bendungan harus dibuat lebih tebal dan kuat di bagian bawah.</p>
+    <p>Rumus tekanan hidrostatis: P<sub>h</sub> = ρ × g × h. Jika kedalaman (h) bertambah, tekanan (P<sub>h</sub>) juga bertambah. Inilah sebabnya bendungan dirancang dengan bentuk trapesium — tebal di bawah, tipis di atas.</p>
+    <p class="hasil">Pembelajaran: Tekanan hidrostatis bergantung pada kedalaman. Semakin dalam, semakin besar tekanan. Ini adalah prinsip fundamental dalam rekayasa sipil dan desain struktur yang berinteraksi dengan air.</p>
+  </div>
+
+  <div class="box refleksi">
+    <h4>💭 Refleksi untuk Peserta Didik</h4>
+    <p>Perhatikan firman Allah: <em>"Dan Kami turunkan dari langit air yang banyak manfaatnya lalu Kami tumbuhkan dengan air itu pohon-pohon dan biji-biji tanaman yang diketam."</em> (QS. Qaf: 9). Air adalah sumber kehidupan, tetapi air juga memiliki kekuatan yang luar biasa — tekanan hidrostatis yang dapat menggerakkan turbin pembangkit listrik, menggerus batu selama ribuan tahun, dan bahkan menenggelamkan kapal. Memahami sifat air adalah belajar menghargai ciptaan Allah yang serba guna dan penuh hikmah.</p>
+  </div>
+</section>
+
+<section id="sub1">
+  <h2>12.1 Tekanan Hidrostatis</h2>
+
+  <p><strong>Tekanan hidrostatis</strong> adalah tekanan yang ditimbulkan oleh berat zat cair itu sendiri pada suatu titik di dalam zat cair. Tekanan ini muncul karena zat cair memiliki berat dan gravitasi menarik zat cair ke bawah.</p>
+
+  <div class="formula">P<sub>h</sub> = ρ × g × h</div>
+  <p>dengan: <em>P<sub>h</sub></em> = tekanan hidrostatis (Pascal, Pa), <em>ρ</em> = massa jenis zat cair (kg/m³), <em>g</em> = percepatan gravitasi (m/s²), <em>h</em> = kedalaman dari permukaan zat cair (m).</p>
+
+  <h3>12.1.1 Faktor yang Memengaruhi Tekanan Hidrostatis</h3>
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Faktor</th><th>Simbol</th><th>Satuan</th><th>Pengaruh</th><th>Contoh</th></tr>
+    <tr><td>Massa jenis zat cair</td><td>ρ (rho)</td><td>kg/m³</td><td>Berbanding lurus: makin besar ρ, makin besar P<sub>h</sub></td><td>Air laut (ρ = 1.025 kg/m³) lebih besar tekanannya daripada air tawar (ρ = 1.000 kg/m³) pada kedalaman sama</td></tr>
+    <tr><td>Percepatan gravitasi</td><td>g</td><td>m/s²</td><td>Berbanding lurus: makin besar g, makin besar P<sub>h</sub></td><td>Di bumi g ≈ 10 m/s²; di bulan g ≈ 1,6 m/s² → tekanan hidrostatis di bulan lebih kecil</td></tr>
+    <tr><td>Kedalaman</td><td>h</td><td>m</td><td>Berbanding lurus: makin dalam, makin besar P<sub>h</sub></td><td>Penyelam di kedalaman 10 m mengalami tekanan 2× lebih besar daripada di permukaan</td></tr>
+  </table>
+  </div>
+
+  <div class="box tip">
+    <h4>💡 Massa Jenis Beberapa Zat Cair</h4>
+    <ul>
+      <li>Air murni: ρ = 1.000 kg/m³</li>
+      <li>Air laut: ρ = 1.025 kg/m³ (lebih berat karena mengandung garam)</li>
+      <li>Minyak goreng: ρ = 920 kg/m³ (lebih ringan dari air → mengapung)</li>
+      <li>Raksa (merkuri): ρ = 13.600 kg/m³ (sangat berat → digunakan dalam barometer)</li>
+      <li>Alkohol: ρ = 790 kg/m³ (lebih ringan dari air)</li>
+    </ul>
+  </div>
+
+  <h3>Contoh Soal dan Pembahasan</h3>
+  <p><strong>Contoh 1.</strong> Seorang penyelam berada pada kedalaman 5 m di dalam air tawar (ρ = 1.000 kg/m³, g = 10 m/s²). Berapakah tekanan hidrostatis yang dialami penyelam?</p>
+  <p><em>Jawab:</em> P<sub>h</sub> = ρ × g × h = 1.000 × 10 × 5 = <strong>50.000 Pa = 50 kPa</strong>.</p>
+
+  <p><strong>Contoh 2.</strong> Sebuah bendungan memiliki kedalaman air 20 m. Berapakah tekanan hidrostatis di dasar bendungan? (ρ air = 1.000 kg/m³, g = 10 m/s²)</p>
+  <p><em>Jawab:</em> P<sub>h</sub> = 1.000 × 10 × 20 = <strong>200.000 Pa = 200 kPa</strong>. Inilah sebabnya dinding bendungan harus sangat kuat di bagian bawah!</p>
+
+  <p><strong>Contoh 3 (kontekstual).</strong> Mengapa telinga terasa sakit saat menyelam di kolam renang? Jika telinga berada pada kedalaman 2 m, berapakah tekanan hidrostatis yang dialami?</p>
+  <p><em>Jawab:</em> P<sub>h</sub> = 1.000 × 10 × 2 = <strong>20.000 Pa = 20 kPa</strong>. Tekanan ini menekan gendang telinga dari luar, sementara tekanan udara di dalam telinga tetap 1 atm (101.325 Pa). Perbedaan tekanan ini menyebabkan rasa sakit. Solusinya: menelan atau menguap untuk menyeimbangkan tekanan.</p>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 2: Kapal Selam dan Tekanan Laut Dalam</h4>
+    <p>Kapal selam militer seperti kelas Virginia (AS) dapat menyelam hingga kedalaman 240 m. Berapakah tekanan hidrostatis yang dialami kapal selam di kedalaman tersebut?</p>
+    <p><em>Jawab:</em> P<sub>h</sub> = ρ air laut × g × h = 1.025 × 10 × 240 = <strong>2.460.000 Pa ≈ 24,3 atm</strong>. Ini berarti tekanan di luar kapal selam adalah 24,3 kali tekanan atmosfer! Dinding kapal selam harus dibuat dari baja khusus yang sangat kuat untuk menahan tekanan ini.</p>
+    <p>Jika kapal selam menyelam lebih dalam lagi (misal 1.000 m), tekanan menjadi ≈ 100 atm — cukup untuk menghancurkan kapal selam biasa. Inilah sebabnya kapal selam penelitian seperti <em>Alvin</em> (yang menemukan bangkai Titanic) memiliki dinding bola titanium yang sangat tebal.</p>
+    <p class="hasil">Pembelajaran: Tekanan hidrostatis meningkat sangat cepat dengan kedalaman. Teknologi kapal selam harus memperhitungkan ini dengan cermat untuk keselamatan awak.</p>
+  </div>
+</section>
+
+<section id="sub2">
+  <h2>12.2 Tekanan Total pada Suatu Titik dalam Zat Cair</h2>
+
+  <p>Tekanan total pada suatu titik dalam zat cair adalah jumlah dari <strong>tekanan atmosfer</strong> (tekanan udara di permukaan) dan <strong>tekanan hidrostatis</strong> (tekanan akibat berat zat cair).</p>
+
+  <div class="formula">P<sub>total</sub> = P<sub>atmosfer</sub> + P<sub>h</sub> = P<sub>atmosfer</sub> + ρ × g × h</div>
+  <p>dengan P<sub>atmosfer</sub> ≈ 101.325 Pa ≈ 1 atm ≈ 100 kPa (di permukaan laut).</p>
+
+  <h3>Contoh Soal</h3>
+  <p><strong>Contoh 4.</strong> Seorang penyelam berada pada kedalaman 10 m di air laut (ρ = 1.025 kg/m³). Berapakah tekanan total yang dialami penyelam? (P<sub>atmosfer</sub> = 100.000 Pa, g = 10 m/s²)</p>
+  <p><em>Jawab:</em> P<sub>h</sub> = 1.025 × 10 × 10 = 102.500 Pa. P<sub>total</sub> = 100.000 + 102.500 = <strong>202.500 Pa ≈ 2 atm</strong>. Penyelam mengalami tekanan 2 kali lipat dari tekanan di permukaan!</p>
+
+  <div class="box tip">
+    <h4>💡 Aturan Praktis: Setiap 10 m Kedalaman = +1 atm</h4>
+    <p>Dalam air laut, setiap penambahan kedalaman 10 meter akan menambah tekanan sekitar 1 atm (100 kPa). Ini adalah aturan praktis yang digunakan oleh penyelam:</p>
+    <ul>
+      <li>Permukaan (0 m): 1 atm</li>
+      <li>Kedalaman 10 m: 2 atm</li>
+      <li>Kedalaman 20 m: 3 atm</li>
+      <li>Kedalaman 30 m: 4 atm</li>
+      <li>... dan seterusnya.</li>
+    </ul>
+    <p>Inilah sebabnya penyelam dalam harus melakukan <em>decompression stops</em> saat naik ke permukaan — untuk menghindari penyakit dekompresi ("the bends") akibat gelembung nitrogen yang terbentuk dalam darah saat tekanan berkurang terlalu cepat.</p>
+  </div>
+</section>
+
+<section id="sub3">
+  <h2>12.3 Hukum Pascal dan Aplikasinya</h2>
+
+  <p><strong>Hukum Pascal</strong> ditemukan oleh <strong>Blaise Pascal</strong> (1623–1662), matematikawan dan fisikawan Prancis. Hukum ini menyatakan:</p>
+
+  <div class="box key">
+    <h4>📜 Bunyi Hukum Pascal</h4>
+    <p style="text-align:center;font-size:1.1rem;font-weight:700;color:var(--primary-dark)"><em>"Tekanan yang diberikan pada zat cair dalam ruang tertutup diteruskan ke segala arah dengan sama besar."</em></p>
+  </div>
+
+  <p>Hukum ini berarti: jika Anda memberikan tekanan pada satu bagian zat cair dalam wadah tertutup, tekanan tersebut akan diteruskan ke setiap bagian zat cair dan dinding wadah dengan besar yang sama.</p>
+
+  <h3>12.3.1 Persamaan Hukum Pascal</h3>
+  <p>Berdasarkan Hukum Pascal, jika dua penampang berbeda luasnya (A<sub>1</sub> dan A<sub>2</sub>) dihubungkan oleh zat cair dalam ruang tertutup, maka:</p>
+  <div class="formula">P<sub>1</sub> = P<sub>2</sub> → F<sub>1</sub>/A<sub>1</sub> = F<sub>2</sub>/A<sub>2</sub></div>
+  <p>dengan: <em>F<sub>1</sub></em> = gaya pada penampang kecil (N), <em>A<sub>1</sub></em> = luas penampang kecil (m²), <em>F<sub>2</sub></em> = gaya pada penampang besar (N), <em>A<sub>2</sub></em> = luas penampang besar (m²).</p>
+
+  <h3>12.3.2 Aplikasi Hukum Pascal</h3>
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Aplikasi</th><th>Prinsip Kerja</th><th>Keuntungan</th></tr>
+    <tr><td><strong>Dongkrak hidrolik</strong></td><td>Gaya kecil pada penampang kecil diteruskan menjadi gaya besar pada penampang besar</td><td>Dapat mengangkat mobil dengan gaya tangan manusia</td></tr>
+    <tr><td><strong>Rem hidrolik (mobil/motor)</strong></td><td>Tekanan dari pedal rem diteruskan melalui minyak rem ke kaliper rem di setiap roda</td><td>Pengereman merata dan efektif di semua roda</td></tr>
+    <tr><td><strong>Alat pengangkat mobil (car lift)</strong></td><td>Kompresor memberikan tekanan pada minyak hidrolik untuk mengangkat mobil</td><td>Mekanik dapat bekerja di bawah mobil dengan mudah</td></tr>
+    <tr><td><strong>Mesin press hidrolik</strong></td><td>Tekanan tinggi untuk menekan, mencetak, atau membentuk logam</td><td>Dapat menghasilkan gaya ribuan Newton</td></tr>
+    <tr><td><strong>Suntikan medis</strong></td><td>Tekanan pada plunger diteruskan ke jarum untuk menyemprotkan obat</td><td>Kontrol presisi dalam pemberian obat</td></tr>
+  </table>
+  </div>
+
+  <h3>Contoh Soal Hukum Pascal</h3>
+  <p><strong>Contoh 5.</strong> Sebuah dongkrak hidrolik memiliki penampang kecil dengan luas 10 cm² dan penampang besar dengan luas 200 cm². Jika gaya 50 N diberikan pada penampang kecil, berapakah gaya yang dihasilkan pada penampang besar?</p>
+  <p><em>Jawab:</em> F<sub>1</sub>/A<sub>1</sub> = F<sub>2</sub>/A<sub>2</sub> → 50/10 = F<sub>2</sub>/200 → F<sub>2</sub> = (50 × 200)/10 = <strong>1.000 N</strong>. Gaya 50 N diperbesar menjadi 1.000 N — 20 kali lipat!</p>
+
+  <p><strong>Contoh 6.</strong> Sebuah mobil dengan berat 15.000 N akan diangkat dengan dongkrak hidrolik. Jika luas penampang besar 500 cm² dan luas penampang kecil 10 cm², berapakah gaya minimum yang harus diberikan pada penampang kecil?</p>
+  <p><em>Jawab:</em> F<sub>1</sub>/A<sub>1</sub> = F<sub>2</sub>/A<sub>2</sub> → F<sub>1</sub>/10 = 15.000/500 → F<sub>1</sub> = (15.000 × 10)/500 = <strong>300 N</strong>. Hanya dengan gaya 300 N (setara mengangkat beban 30 kg), mobil seberat 15.000 N dapat diangkat!</p>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 3: Rem Hidrolik pada Mobil</h4>
+    <p>Saat Anda menginjak pedal rem mobil, gaya dari kaki Anda (relatif kecil) diteruskan melalui minyak rem ke kaliper rem di setiap roda. Karena luas penampang kaliper rem lebih besar daripada luas penampang master silinder, gaya yang dihasilkan di kaliper rem jauh lebih besar — cukup untuk menjepit cakram rem dan menghentikan mobil yang bergerak cepat.</p>
+    <p>Inilah keunggulan rem hidrolik dibandingkan rem mekanik: tekanan diteruskan secara merata ke semua roda, pengereman lebih halus, dan gaya yang dibutuhkan dari pengemudi relatif kecil. Namun, rem hidrolik memerlukan perawatan rutin — jika ada kebocoran minyak rem, sistem rem akan gagal berfungsi!</p>
+    <p class="hasil">Pembelajaran: Hukum Pascal memungkinkan kita "memperbesar" gaya dengan mudah. Ini adalah salah satu aplikasi fisika paling penting dalam teknologi transportasi modern.</p>
+  </div>
+</section>
+
+<section id="sub4">
+  <h2>12.4 Tekanan pada Dinding Bejana</h2>
+
+  <p>Selain tekanan pada dasar bejana, zat cair juga memberikan tekanan pada <strong>dinding bejana</strong>. Tekanan ini juga bergantung pada kedalaman — semakin dalam, semakin besar tekanan pada dinding.</p>
+
+  <h3>12.4.1 Bukti Eksperimental: Botol Berlubang</h3>
+  <p>Jika Anda melubangi sebuah botol plastik pada berbagai ketinggian, lalu mengisinya dengan air, Anda akan mengamati:</p>
+  <ul>
+    <li>Lubang di bagian <strong>bawah</strong> (kedalaman besar): air menyemprot <strong>paling jauh</strong> karena tekanan terbesar.</li>
+    <li>Lubang di bagian <strong>atas</strong> (kedalaman kecil): air menyemprot <strong>paling dekat</strong> karena tekanan terkecil.</li>
+    <li>Lubang di bagian <strong>tengah</strong>: air menyemprot dengan jarak sedang.</li>
+  </ul>
+  <p>Eksperimen sederhana ini membuktikan bahwa <strong>tekanan hidrostatis meningkat seiring kedalaman</strong> — prinsip yang sama yang menjelaskan mengapa bendungan dibuat semakin tebal ke bawah.</p>
+
+  <h3>12.4.2 Bentuk Bejana dan Tekanan</h3>
+  <p>Menariknya, tekanan hidrostatis pada suatu kedalaman <strong>tidak bergantung pada bentuk bejana</strong>. Baik bejana berbentuk silinder, kerucut, atau tidak beraturan, tekanan pada kedalaman yang sama akan sama besar. Ini disebut <strong>Paradoks Hidrostatis</strong>.</p>
+
+  <div class="box tip">
+    <h4>💡 Paradoks Hidrostatis</h4>
+    <p>Meskipun tiga bejana dengan bentuk berbeda (silinder, kerucut terbalik, dan bentuk tidak beraturan) berisi air dengan volume berbeda, tekanan pada dasar ketiga bejana akan <strong>sama</strong> jika ketinggian airnya sama. Ini karena tekanan hidrostatis hanya bergantung pada kedalaman (h), bukan pada volume atau bentuk bejana.</p>
+    <p>P<sub>h</sub> = ρ × g × h → hanya bergantung pada ρ, g, dan h.</p>
+  </div>
+</section>
+
+<section id="sub5">
+  <h2>12.5 Tekanan Hidrostatis dalam Kehidupan Sehari-hari dan Tanda Kebesaran Allah</h2>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Bidang</th><th>Aplikasi Tekanan Hidrostatis</th><th>Prinsip yang Diterapkan</th></tr>
+    <tr><td>Rekayasa sipil</td><td>Desain bendungan, tanggul, terowongan bawah laut</td><td>P<sub>h</sub> = ρgh → dinding semakin tebal ke bawah</td></tr>
+    <tr><td>Kedokteran</td><td>Infus cairan, tekanan darah, suntikan</td><td>Ketinggian botol infus menentukan tekanan cairan yang masuk</td></tr>
+    <tr><td>Penyelaman</td><td>Kapal selam, ROV (Remotely Operated Vehicle)</td><td>Dinding kuat untuk menahan tekanan tinggi di kedalaman</td></tr>
+    <tr><td>Otomotif</td><td>Rem hidrolik, power steering, suspensi hidrolik</td><td>Hukum Pascal: F<sub>1</sub>/A<sub>1</sub> = F<sub>2</sub>/A<sub>2</sub></td></tr>
+    <tr><td>Industri</td><td>Dongkrak hidrolik, mesin press, alat berat (ekskavator)</td><td>Hukum Pascal untuk memperbesar gaya</td></tr>
+    <tr><td>Alam</td><td>Arus laut dalam, ventilasi hidrotermal, mata air</td><td>Perbedaan tekanan menggerakkan sirkulasi air</td></tr>
+    <tr><td>Rumah tangga</td><td>Keran air, shower, tangki air atap</td><td>Ketinggian tangki menentukan tekanan air di keran</td></tr>
+  </table>
+  </div>
+
+  <div class="box dalil">
+    <h4>🕌 Ayat Al-Qur'an tentang Air dan Kehidupan</h4>
+    <div class="arab">وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ ۖ أَفَلَا يُؤْمِنُونَ</div>
+    <p class="translit">"Wa ja'alnā minal-mā'i kulla syai'in ḥayy. Afalā yu'minūn."</p>
+    <p><em>"Dan Kami jadikan dari air segala sesuatu yang hidup. Maka mengapa mereka tidak beriman?"</em> — QS. Al-Anbiya [21]: 30</p>
+    <p>Ayat ini menegaskan bahwa air adalah sumber kehidupan. Tanpa air, tidak ada kehidupan di bumi. Sifat-sifat air — termasuk tekanan hidrostatis yang memungkinkan sirkulasi air di laut, sungai, dan dalam tanah — adalah bagian dari sistem kehidupan yang Allah ciptakan dengan sempurna.</p>
+
+    <div class="arab">وَأَنْزَلْنَا مِنَ السَّمَاءِ مَاءً بِقَدَرٍ فَأَسْكَنَّاهُ فِي الْأَرْضِ ۖ وَإِنَّا عَلَىٰ ذَهَابٍ بِهِ لَقَادِرُونَ</div>
+    <p><em>"Dan Kami turunkan air dari langit menurut suatu ukuran; lalu Kami jadikan air itu menetap di bumi, dan sesungguhnya Kami benar-benar berkuasa menghilangkannya."</em> — QS. Al-Mu'minun [23]: 18</p>
+    <p>Ayat ini menyebut air diturunkan "menurut ukuran" (<em>biqadar</em>) — termasuk tekanan, volume, dan distribusinya. Air yang "menetap di bumi" mengisi sungai, danau, laut, dan akuifer bawah tanah, semuanya dengan tekanan yang terukur dan seimbang.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4>📜 Hadits tentang Air sebagai Anugerah</h4>
+    <p>النَّاسُ شُرَكَاءُ فِي ثَلَاثٍ: الْمَاءِ وَالْكَلَإِ وَالنَّارِ</p>
+    <p><em>"Manusia berserikat dalam tiga hal: air, padang rumput, dan api."</em> — HR. Abu Dawud no. 3477 (shahih)</p>
+    <p>Hadits ini menunjukkan bahwa air adalah hak bersama yang harus dijaga dan didistribusikan secara adil. Dalam konteks modern, ini relevan dengan manajemen sumber daya air, bendungan, dan irigasi — semua memerlukan pemahaman tentang tekanan hidrostatis untuk distribusi yang adil.</p>
+  </div>
+</section>
+
+<section id="sub6">
+  <h2>12.6 Eksperimen Sederhana: Mengamati Tekanan pada Zat Cair</h2>
+
+  <h3>Percobaan 1 — Botol Berlubang: Membuktikan Tekanan Hidrostatis Bergantung pada Kedalaman</h3>
+  <p><strong>Alat & Bahan:</strong> botol plastik bening (1,5 liter), paku, lakban, air, penggaris, baki.</p>
+  <ol>
+    <li>Lubangi botol dengan paku pada 3 ketinggian berbeda: dekat dasar (h = 20 cm), tengah (h = 10 cm), dekat atas (h = 3 cm).</li>
+    <li>Tutup semua lubang dengan lakban.</li>
+    <li>Isi botol dengan air hingga penuh.</li>
+    <li>Letakkan botol di atas baki, lalu lepaskan semua lakban secara bersamaan.</li>
+    <li>Amati: air dari lubang bawah menyemprot paling jauh, lubang atas paling dekat!</li>
+    <li><strong>Kesimpulan:</strong> tekanan hidrostatis meningkat seiring kedalaman. P<sub>h</sub> = ρgh terbukti!</li>
+  </ol>
+
+  <h3>Percobaan 2 — Dongkrak Hidrolik Sederhana dengan Suntikan</h3>
+  <p><strong>Alat & Bahan:</strong> 2 suntikan plastik berbeda ukuran (5 mL dan 20 mL), selang plastik kecil, air berwarna, beban kecil (buku).</p>
+  <ol>
+    <li>Hubungkan kedua suntikan dengan selang plastik. Isi dengan air berwarna.</li>
+    <li>Letakkan beban (buku) di atas suntikan besar (20 mL).</li>
+    <li>Tekan suntikan kecil (5 mL) dengan jari. Amati: beban terangkat!</li>
+    <li>Ukur gaya yang dibutuhkan untuk mengangkat beban. Bandingkan dengan berat beban.</li>
+    <li><strong>Kesimpulan:</strong> Hukum Pascal bekerja! Gaya kecil pada penampang kecil diperbesar menjadi gaya besar pada penampang besar.</li>
+  </ol>
+
+  <h3>Percobaan 3 — Mengukur Tekanan Hidrostatis dengan Manometer Sederhana</h3>
+  <p><strong>Alat & Bahan:</strong> selang plastik transparan berbentuk U, air berwarna, penggaris, botol tinggi.</p>
+  <ol>
+    <li>Isi selang U dengan air berwarna hingga setengahnya.</li>
+    <li>Celupkan salah satu ujung selang ke dalam botol berisi air pada kedalaman berbeda (5 cm, 10 cm, 15 cm).</li>
+    <li>Amati perbedaan ketinggian air di kedua kaki selang U.</li>
+    <li>Semakin dalam pencelupan, semakin besar perbedaan ketinggian air di selang U!</li>
+    <li><strong>Kesimpulan:</strong> perbedaan ketinggian air di manometer sebanding dengan tekanan hidrostatis.</li>
+  </ol>
+
+  <div class="box warn">
+    <h4>⚠️ Kesalahan yang Sering Terjadi</h4>
+    <ul>
+      <li>Menganggap tekanan hidrostatis bergantung pada volume air — padahal hanya bergantung pada kedalaman (h).</li>
+      <li>Lupa mengonversi satuan: cm harus diubah ke meter (1 cm = 0,01 m) sebelum menghitung tekanan.</li>
+      <li>Menganggap tekanan di dasar bejana bergantung pada bentuk bejana — padahal tidak (Paradoks Hidrostatis).</li>
+      <li>Tidak membedakan tekanan hidrostatis (P<sub>h</sub>) dengan tekanan total (P<sub>total</sub> = P<sub>atm</sub> + P<sub>h</sub>).</li>
+      <li>Menggunakan massa jenis yang salah — air tawar (1.000 kg/m³) berbeda dengan air laut (1.025 kg/m³).</li>
+      <li>Tidak memperhatikan keselamatan saat eksperimen dengan air dan listrik — jauhkan peralatan elektronik dari air!</li>
+      <li>Menganggap Hukum Pascal berlaku untuk zat cair dalam wadah terbuka — padahal hanya berlaku untuk wadah <em>tertutup</em>.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Kesimpulan</h2>
+  <ol>
+    <li><strong>Tekanan hidrostatis</strong> adalah tekanan yang ditimbulkan oleh berat zat cair pada suatu kedalaman. Rumus: P<sub>h</sub> = ρ × g × h, dengan ρ = massa jenis, g = gravitasi, h = kedalaman.</li>
+    <li>Tekanan hidrostatis <strong>berbanding lurus</strong> dengan massa jenis zat cair, percepatan gravitasi, dan kedalaman. Semakin dalam, semakin besar tekanan.</li>
+    <li><strong>Tekanan total</strong> pada suatu titik dalam zat cair adalah jumlah tekanan atmosfer dan tekanan hidrostatis: P<sub>total</sub> = P<sub>atm</sub> + ρgh. Di permukaan laut, P<sub>atm</sub> ≈ 100 kPa.</li>
+    <li><strong>Hukum Pascal</strong> menyatakan bahwa tekanan pada zat cair dalam ruang tertutup diteruskan ke segala arah dengan sama besar. Persamaan: F<sub>1</sub>/A<sub>1</sub> = F<sub>2</sub>/A<sub>2</sub>.</li>
+    <li>Aplikasi Hukum Pascal: dongkrak hidrolik, rem hidrolik, alat pengangkat mobil, mesin press hidrolik, suntikan medis.</li>
+    <li>Tekanan pada dinding bejana juga bergantung pada kedalaman — lubang di bagian bawah botol menyemprotkan air lebih jauh daripada lubang di bagian atas.</li>
+    <li>Al-Qur'an menyebut air sebagai sumber kehidupan (QS. Al-Anbiya: 30) dan diturunkan "menurut ukuran" (QS. Al-Mu'minun: 18). Memahami tekanan hidrostatis adalah bentuk tafakkur terhadap ciptaan Allah yang sempurna.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Daftar Pustaka</h2>
+  <ol>
+    <li>Al-Qur'an al-Karim. QS. Al-Anbiya [21]: 30; QS. Al-Mu'minun [23]: 18; QS. Qaf [50]: 9; QS. An-Nur [24]: 45.</li>
+    <li>Imam Abu Dawud. <em>Sunan Abu Dawud</em>, Kitab al-Aqdiyah, no. 3477.</li>
+    <li>Kanginan, M. (2017). <em>Ilmu Pengetahuan Alam SMP/MTs Kelas VIII</em>. Jakarta: Erlangga.</li>
+    <li>Giancoli, D. C. (2014). <em>Physics: Principles with Applications</em> (7th ed.). Boston: Pearson.</li>
+    <li>Halliday, D., Resnick, R., &amp; Walker, J. (2014). <em>Fundamentals of Physics</em> (10th ed.). Hoboken: Wiley.</li>
+    <li>Hewitt, P. G. (2010). <em>Conceptual Physics</em> (11th ed.). San Francisco: Pearson.</li>
+    <li>Serway, R. A., &amp; Jewett, J. W. (2018). <em>Physics for Scientists and Engineers</em> (10th ed.). Boston: Cengage.</li>
+    <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2022). <em>Buku Panduan Guru Ilmu Pengetahuan Alam untuk SMP/MTs Kelas VIII</em>. Jakarta: Pusat Kurikulum dan Perbukuan.</li>
+    <li>Hasanah, U. (2026). <em>Ilmu Pengetahuan Alam: Getaran, Gelombang, Bunyi, Cahaya, Bumi, Cuaca, dan Tekanan</em>. Batusangkar: SMP IT ABI Center.</li>
+  </ol>
+</section>
+
+<div class="foot-nav">
+  <a href="index.html">← Kembali ke Daftar Bab</a> |
+  <a href="#top">↑ Ke Atas</a> |
+  <a href="13.html">Pertemuan 13: Hukum Pascal →</a>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<div class="ujian" id="ujian">
+  <h2>📋 Uji Formatif 12: Tekanan pada Zat Cair</h2>
+  <div class="meta">
+    📝 <strong>Bagian A:</strong> Pilihan Ganda (10 soal × skor 10 = 100) &nbsp;•&nbsp; ✍️ <strong>Bagian B:</strong> Essay (5 soal × skor 20 = 100)<br>
+    📚 <strong>Materi:</strong> Tekanan hidrostatis, rumus P = ρgh, Hukum Pascal, aplikasi dongkrak hidrolik & rem hidrolik<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </div>
+
+  <form id="formUjian" action="https://formsubmit.co/uswatun.hasanah92679@guru.smp.belajar.id" method="POST">
+    <input type="hidden" name="_subject" id="fSubject" value="">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="Mata Pelajaran" value="IPA — Pertemuan 12: Tekanan pada Zat Cair">
+    <input type="hidden" name="Skor Bagian A (PG)" id="fSkorPG" value="">
+    <input type="hidden" name="Status Bagian B (Essay)" value="Menunggu penilaian guru">
+    <input type="hidden" name="Waktu Kirim" id="fWaktuKirim" value="">
+    <input type="hidden" name="Rangkuman Jawaban PG" id="fRangkumanPG" value="">
+
+    <div class="field"><label>📋 Data Siswa</label></div>
+    <div class="field"><label>Nama Lengkap *</label><input type="text" name="Nama Lengkap" id="dNama" placeholder="Contoh: Aisyah Nur Ramadhani" required></div>
+    <div class="field"><label>NIS / NISN *</label><input type="text" name="NIS/NISN" id="dNis" placeholder="Nomor induk siswa" required></div>
+    <div class="field"><label>No. Absen</label><input type="number" name="No. Absen" id="dAbsen" min="1" placeholder="Contoh: 12"></div>
+    <div class="field"><label>Kelas *</label>
+      <select name="Kelas" id="dKelas" required>
+        <option value="">— Pilih Kelas —</option>
+        <option value="VII">VII (Tujuh)</option>
+        <option value="VIII" selected>VIII (Delapan)</option>
+        <option value="IX">IX (Sembilan)</option>
+      </select>
+    </div>
+    <div class="field"><label>Semester *</label>
+      <select name="Semester" id="dSem" required>
+        <option value="">— Pilih Semester —</option>
+        <option value="Ganjil">Ganjil</option>
+        <option value="Genap">Genap</option>
+      </select>
+    </div>
+    <div class="field"><label>📅 Tanggal Ujian *</label><input type="date" name="Tanggal Ujian" id="dTanggal" required></div>
+    <div class="field"><label>Sekolah</label><input type="text" name="Sekolah" value="SMP IT ABI Center" readonly></div>
+
+    <div class="field"><label>📋 Bagian A — Pilihan Ganda (pilih satu jawaban tiap soal)</label></div>
+
+    <div class="soal"><div class="q">1. Tekanan hidrostatis adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 1" value="a"><span>a. Tekanan yang ditimbulkan oleh berat zat cair pada suatu kedalaman</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="b"><span>b. Tekanan atmosfer di permukaan laut</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="c"><span>c. Tekanan yang diberikan oleh gaya eksternal pada zat cair</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="d"><span>d. Tekanan udara dalam ruang tertutup</span></label></div>
+
+    <div class="soal"><div class="q">2. Rumus tekanan hidrostatis yang benar adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 2" value="a"><span>a. P = F / A</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="b"><span>b. P = ρ × g × h</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="c"><span>c. P = m × g</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="d"><span>d. P = V / t</span></label></div>
+
+    <div class="soal"><div class="q">3. Seorang penyelam berada pada kedalaman 10 m di air tawar (ρ = 1.000 kg/m³, g = 10 m/s²). Berapakah tekanan hidrostatis yang dialami?</div>
+      <label class="opsi"><input type="radio" name="Soal 3" value="a"><span>a. 1.000 Pa</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="b"><span>b. 10.000 Pa</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="c"><span>c. 100.000 Pa</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="d"><span>d. 1.000.000 Pa</span></label></div>
+
+    <div class="soal"><div class="q">4. Mengapa bendungan dibuat semakin tebal ke arah bawah?</div>
+      <label class="opsi"><input type="radio" name="Soal 4" value="a"><span>a. Karena tekanan hidrostatis meningkat seiring kedalaman</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="b"><span>b. Karena tekanan hidrostatis menurun seiring kedalaman</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="c"><span>c. Karena tekanan atmosfer meningkat di dasar bendungan</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="d"><span>d. Karena massa jenis air meningkat di dasar bendungan</span></label></div>
+
+    <div class="soal"><div class="q">5. Hukum Pascal menyatakan bahwa...</div>
+      <label class="opsi"><input type="radio" name="Soal 5" value="a"><span>a. Tekanan pada zat cair dalam ruang terbuka diteruskan ke segala arah</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="b"><span>b. Tekanan pada zat cair dalam ruang tertutup diteruskan ke segala arah dengan sama besar</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="c"><span>c. Gaya apung sama dengan berat zat cair yang dipindahkan</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="d"><span>d. Tekanan berbanding terbalik dengan volume zat cair</span></label></div>
+
+    <div class="soal"><div class="q">6. Sebuah dongkrak hidrolik memiliki penampang kecil (A<sub>1</sub> = 10 cm²) dan penampang besar (A<sub>2</sub> = 200 cm²). Jika gaya 100 N diberikan pada penampang kecil, berapakah gaya yang dihasilkan pada penampang besar?</div>
+      <label class="opsi"><input type="radio" name="Soal 6" value="a"><span>a. 500 N</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="b"><span>b. 1.000 N</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="c"><span>c. 2.000 N</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="d"><span>d. 20.000 N</span></label></div>
+
+    <div class="soal"><div class="q">7. Berikut ini yang merupakan aplikasi Hukum Pascal adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 7" value="a"><span>a. Balon udara panas</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="b"><span>b. Kapal selam</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="c"><span>c. Rem hidrolik pada mobil</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="d"><span>d. Termometer raksa</span></label></div>
+
+    <div class="soal"><div class="q">8. Jika botol plastik dilubangi pada berbagai ketinggian dan diisi air, lubang yang menyemprotkan air paling jauh adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 8" value="a"><span>a. Lubang di bagian atas (kedalaman kecil)</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="b"><span>b. Lubang di bagian tengah</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="c"><span>c. Lubang di bagian bawah (kedalaman besar)</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="d"><span>d. Semua lubang menyemprot dengan jarak sama</span></label></div>
+
+    <div class="soal"><div class="q">9. Massa jenis air laut lebih besar daripada air tawar. Pada kedalaman yang sama, tekanan hidrostatis di air laut akan...</div>
+      <label class="opsi"><input type="radio" name="Soal 9" value="a"><span>a. Lebih kecil daripada di air tawar</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="b"><span>b. Sama dengan di air tawar</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="c"><span>c. Lebih besar daripada di air tawar</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="d"><span>d. Tidak dapat ditentukan</span></label></div>
+
+    <div class="soal"><div class="q">10. Tekanan total pada kedalaman 5 m di air tawar (P<sub>atm</sub> = 100.000 Pa, ρ = 1.000 kg/m³, g = 10 m/s²) adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 10" value="a"><span>a. 50.000 Pa</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="b"><span>b. 100.000 Pa</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="c"><span>c. 150.000 Pa</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="d"><span>d. 200.000 Pa</span></label></div>
+
+    <div class="field"><label>✍️ Bagian B — Essay (jawab dengan uraian sendiri)</label></div>
+
+    <div class="soal"><div class="q">1. Jelaskan pengertian tekanan hidrostatis dan tuliskan rumusnya! Sebutkan tiga faktor yang memengaruhi tekanan hidrostatis dan jelaskan bagaimana masing-masing faktor memengaruhi besar tekanan!</div>
+      <textarea name="Essay 1" id="e1" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">2. Seorang penyelam berada pada kedalaman 15 m di air laut (ρ = 1.025 kg/m³, g = 10 m/s², P<sub>atm</sub> = 100.000 Pa). Hitunglah: (a) tekanan hidrostatis, dan (b) tekanan total yang dialami penyelam! Jelaskan mengapa penyelam dalam memerlukan peralatan khusus!</div>
+      <textarea name="Essay 2" id="e2" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">3. Jelaskan bunyi Hukum Pascal dan tuliskan persamaannya! Berikan 3 contoh aplikasi Hukum Pascal dalam kehidupan sehari-hari dan jelaskan cara kerja masing-masing aplikasi!</div>
+      <textarea name="Essay 3" id="e3" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">4. Sebuah dongkrak hidrolik memiliki penampang kecil dengan luas 5 cm² dan penampang besar dengan luas 250 cm². Jika mobil dengan berat 20.000 N akan diangkat, berapakah gaya minimum yang harus diberikan pada penampang kecil? Jelaskan mengapa dongkrak hidrolik sangat membantu dalam kehidupan sehari-hari!</div>
+      <textarea name="Essay 4" id="e4" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">5. Renungkan QS. Al-Anbiya ayat 30: "Dan Kami jadikan dari air segala sesuatu yang hidup." Bagaimana pemahaman Anda tentang tekanan hidrostatis dan sifat-sifat air dapat memperkuat keimanan terhadap kebesaran Allah SWT? Berikan minimal 2 contoh bagaimana tekanan hidrostatis bermanfaat bagi kehidupan manusia!</div>
+      <textarea name="Essay 5" id="e5" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="status" id="statusMsg"></div>
+
+    <div class="hasil-box" id="hasilBox">
+      <div style="font-weight:700;color:var(--primary-dark)">📊 Hasil Uji Formatif</div>
+      <div class="big" id="skorPG">0</div>
+      <div id="skorDetail">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru</div>
+    </div>
+
+    <div class="btn-row no-print">
+      <button type="button" class="btn-submit" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn-pdf" onclick="window.print()">📥 UNDUH PDF LENGKAP (Cetak/Simpan PDF)</button>
+      <button type="button" class="btn-score" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn-mail" onclick="kirimEmailGuru()">✉️ KIRIM EMAIL GURU</button>
+      <button type="button" class="btn-reset" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+  </form>
+</div>
+
+</div><!-- /container -->
+
+<footer class="page">
+  © 2026 Uswatun Hasanah, S.Pd., Gr — SMP IT ABI Center<br>
+  📧 <a href="mailto:uswatun.hasanah92679@guru.smp.belajar.id" style="color:var(--accent)">uswatun.hasanah92679@guru.smp.belajar.id</a>
+</footer>
+
+<script>
+/* ============================================================
+   FUNGSI UJI FORMATIF — TEKANAN PADA ZAT CAIR
+   ============================================================ */
+const KUNCI = { "Soal 1":"a","Soal 2":"b","Soal 3":"c","Soal 4":"a","Soal 5":"b",
+                "Soal 6":"c","Soal 7":"c","Soal 8":"c","Soal 9":"c","Soal 10":"c" };
+const form = document.getElementById('formUjian');
+
+function tampilkanStatus(msg){
+  const s = document.getElementById('statusMsg');
+  s.textContent = msg; s.style.display = 'block';
+  s.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function hitungSkor(){
+  let benar = 0, rangkuman = [];
+  for (const q in KUNCI){
+    const sel = form.querySelector('input[name="'+q+'"]:checked');
+    const val = sel ? sel.value : '(kosong)';
+    if (sel && sel.value === KUNCI[q]) benar++;
+    rangkuman.push(q.replace('Soal ','') + ':' + val);
+  }
+  return { skor: benar * 10, rangkuman: rangkuman.join(' | ') };
+}
+
+function kirimJawaban(){
+  const nama = document.getElementById('dNama').value.trim();
+  const nis  = document.getElementById('dNis').value.trim();
+  const kelas= document.getElementById('dKelas').value;
+  const sem  = document.getElementById('dSem').value;
+  const tgl  = document.getElementById('dTanggal').value;
+  if(!nama || !nis || !kelas || !sem || !tgl){
+    tampilkanStatus('⚠️ Mohon lengkapi semua data siswa (Nama, NIS/NISN, Kelas, Semester, Tanggal Ujian) terlebih dahulu!'); return;
+  }
+  for (const q in KUNCI){
+    if (!form.querySelector('input[name="'+q+'"]:checked')){
+      tampilkanStatus('⚠️ Soal pilihan ganda nomor ' + q.replace('Soal ','') + ' belum dijawab!'); return;
+    }
+  }
+  for (let i=1;i<=5;i++){
+    if (!document.getElementById('e'+i).value.trim()){
+      tampilkanStatus('⚠️ Essay nomor ' + i + ' belum dijawab! Mohon isi semua 5 soal essay.'); return;
+    }
+  }
+  const { skor, rangkuman } = hitungSkor();
+  document.getElementById('skorPG').textContent = skor;
+  document.getElementById('skorDetail').textContent =
+    'Bagian A (PG): ' + skor + '/100 | Bagian B (Essay): dinilai oleh guru';
+  document.getElementById('hasilBox').scrollIntoView({behavior:'smooth'});
+
+  document.getElementById('fSkorPG').value = skor + '/100';
+  document.getElementById('fRangkumanPG').value = rangkuman;
+  document.getElementById('fWaktuKirim').value = new Date().toLocaleString('id-ID');
+  document.getElementById('fSubject').value =
+    'Hasil Uji Formatif 12 - Tekanan pada Zat Cair | ' + nama + ' (Kelas ' + kelas + ') | Skor PG: ' + skor + '/100';
+
+  try { localStorage.setItem('ujf12_tekanan_cair', JSON.stringify({nama:nama, skor:skor})); } catch(e){}
+  setTimeout(()=> form.submit(), 1200);
+}
+
+function unduhSkor(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const tgl = document.getElementById('dTanggal').value || '-';
+  const isi =
+'==============================================\n' +
+' HASIL UJI FORMATIF 12 — TEKANAN PADA ZAT CAIR\n' +
+' Buku: ILMU PENGETAHUAN ALAM — SMP IT ABI Center\n' +
+'==============================================\n' +
+' Nama        : ' + nama + '\n' +
+' Kelas       : ' + kelas + '\n' +
+' Tanggal     : ' + tgl + '\n' +
+'----------------------------------------------\n' +
+' Bagian A (PG)     : ' + skor + ' / 100\n' +
+' Bagian B (Essay)  : dinilai oleh guru\n' +
+'----------------------------------------------\n' +
+' Catatan: Skor PG dihitung otomatis dari 10 soal.\n' +
+' Nilai akhir = (PG + Essay) / 2\n' +
+'==============================================\n';
+  const blob = new Blob([isi], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'Skor-Uji-Formatif-12-TekananZatCair.txt';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+function kirimEmailGuru(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const body =
+    'Assalamu\'alaikum Wr. Wb.%0D%0A%0D%0A' +
+    'Yth. Ibu Uswatun Hasanah, S.Pd., Gr%0D%0A%0D%0A' +
+    'Berikut hasil Uji Formatif 12 (Tekanan pada Zat Cair):%0D%0A%0D%0A' +
+    'Nama   : ' + encodeURIComponent(nama) + '%0D%0A' +
+    'Kelas  : ' + kelas + '%0D%0A' +
+    'Skor PG: ' + skor + '/100%0D%0A%0D%0A' +
+    'Jawaban lengkap telah dikirim melalui form uji formatif.%0D%0A%0D%0A' +
+    'Wassalamu\'alaikum Wr. Wb.';
+  window.location.href = 'mailto:uswatun.hasanah92679@guru.smp.belajar.id?subject=' +
+    encodeURIComponent('Hasil Uji Formatif 12 - Tekanan Zat Cair - ' + nama) + '&body=' + body;
+}
+
+function mulaiUlang(){
+  if (confirm('Yakin ingin mengosongkan semua jawaban dan memulai ulang ujian?')){
+    form.reset();
+    document.getElementById('skorPG').textContent = '0';
+    document.getElementById('skorDetail').textContent = 'Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru';
+    document.getElementById('statusMsg').style.display = 'none';
+    document.getElementById('ujian').scrollIntoView({behavior:'smooth'});
+  }
+}
+
+window.addEventListener('DOMContentLoaded', ()=>{
+  document.getElementById('dTanggal').valueAsDate = new Date();
+  try {
+    const last = JSON.parse(localStorage.getItem('ujf12_tekanan_cair') || 'null');
+    if (last && last.skor !== undefined){
+      document.getElementById('skorDetail').textContent =
+        'Bagian A (PG): ' + last.skor + '/100 | Bagian B (Essay): dinilai oleh guru (percobaan ' + (last.nama||'-') + ' lalu)';
+    }
+  } catch(e){}
+});
+</script>
+
+</body>
+</html>

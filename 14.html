@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="id" id="top">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 14: Tekanan pada Zat Gas — ILMU PENGETAHUAN ALAM | Uswatun Hasanah, S.Pd., Gr</title>
+<meta name="description" content="Materi Tekanan pada Zat Gas: tekanan atmosfer, barometer Torricelli, Hukum Boyle (P₁V₁ = P₂V₂), aplikasi pompa, suntikan, pernapasan, dan fenomena ketinggian — Buku IPA SMP IT ABI Center.">
+<style>
+  :root{--primary:#0e7c66;--primary-dark:#0a5a4a;--ink:#14312a;--accent:#f2a541;--bg:#f6faf8;--card:#fff;--line:#dce9e4;--soft:#eef6f2}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+  img{max-width:100%}
+  a{text-decoration:none;color:var(--primary)}
+  .container{max-width:960px;margin:0 auto;padding:0 20px}
+  section{margin-bottom:44px}
+  h2{color:var(--primary-dark);font-size:1.6rem;margin-bottom:14px;border-bottom:3px solid var(--accent);display:inline-block;padding-bottom:6px}
+  h3{color:var(--primary);font-size:1.25rem;margin:26px 0 10px}
+  h4{color:var(--primary-dark);margin:18px 0 8px}
+  p{margin-bottom:12px;text-align:justify}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+
+  nav{position:sticky;top:0;z-index:50;background:var(--primary-dark);box-shadow:0 2px 10px rgba(0,0,0,.2)}
+  .nav-in{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 20px}
+  .brand{color:#fff;font-weight:700}
+  .brand span{color:var(--accent)}
+  .nav-links{display:flex;flex-wrap:wrap;gap:4px}
+  .nav-links a{color:#dff0ea;padding:7px 12px;border-radius:8px;font-size:.9rem}
+  .nav-links a:hover{background:rgba(255,255,255,.15)}
+
+  .hero{background:linear-gradient(135deg,#4c1d95,#8b5cf6);color:#fff;padding:56px 20px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--accent);color:#3a2405;font-weight:700;padding:6px 18px;border-radius:20px;margin-bottom:14px}
+  .hero h1{font-size:2.3rem;margin-bottom:10px}
+  .hero p{max-width:680px;margin:0 auto 22px;color:#ede9fe}
+  .hero-btns a{display:inline-block;margin:5px 6px;padding:12px 22px;border-radius:10px;font-weight:700;transition:.25s}
+  .btn-back{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn-start{background:var(--accent);color:#3a2405}
+  .btn-next{background:#fff;color:#4c1d95}
+  .hero-btns a:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+
+  .box{border-radius:12px;padding:20px 24px;margin:22px 0;border-left:6px solid var(--primary);background:var(--card);box-shadow:0 4px 14px rgba(0,0,0,.05)}
+  .box.key{border-left-color:var(--primary-dark);background:#e7f4ef}
+  .box.case{border-left-color:var(--accent);background:#fdf6ea}
+  .box.refleksi{border-left-color:#7b5ea7;background:#f4effa}
+  .box.tip{border-left-color:#2e8b57;background:#ecf7f0}
+  .box.warn{border-left-color:#c0392b;background:#fdeeec}
+  .box.dalil{border-left-color:#0e7c66;background:#e7f4ef}
+  .box.video{border-left-color:#b03060;background:#fbf0f5;text-align:center}
+  .box h4{margin-top:0}
+  .box .hasil{font-weight:700;color:var(--primary-dark);margin-top:10px}
+  .arab{font-family:'Traditional Arabic','Scheherazade New','Amiri',serif;font-size:1.7rem;line-height:2.1;text-align:right;direction:rtl;color:var(--primary-dark);background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 20px;margin:12px 0}
+  .translit{font-style:italic;color:#5b7a72;font-size:.95rem}
+  .sumber{font-size:.85rem;color:#7a9a90;margin-top:8px}
+
+  .tbl-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.06);font-size:.93rem}
+  th{background:var(--primary-dark);color:#fff;padding:11px 14px;text-align:left}
+  td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#f4faf7}
+  tr:last-child td{border-bottom:none}
+  .formula{background:#fff;border:1px dashed var(--primary);border-radius:10px;padding:14px 18px;text-align:center;font-size:1.25rem;margin:14px 0;font-weight:700;color:var(--primary-dark)}
+
+  .ujian{background:#4c1d95;border-radius:18px;color:#fff;padding:34px 26px;margin-top:50px}
+  .ujian h2{color:#fff;border-color:var(--accent)}
+  .ujian .meta{background:rgba(255,255,255,.1);border-radius:10px;padding:12px 16px;font-size:.9rem;margin-bottom:20px}
+  .field{background:rgba(255,255,255,.07);border-radius:10px;padding:12px 16px;margin-bottom:14px}
+  .field label{display:block;font-weight:700;margin-bottom:6px;font-size:.92rem}
+  .field input,.field select,.field textarea{width:100%;padding:11px 13px;border:none;border-radius:8px;font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink)}
+  .field textarea{min-height:90px;resize:vertical}
+  .soal{background:rgba(255,255,255,.07);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+  .soal .q{font-weight:700;margin-bottom:10px}
+  .opsi{display:block;padding:8px 12px;margin:5px 0;border-radius:8px;cursor:pointer;transition:.2s;background:rgba(255,255,255,.06)}
+  .opsi:hover{background:rgba(255,255,255,.18)}
+  .opsi input{margin-right:10px;accent-color:var(--accent)}
+  .opsi input:checked + span{color:var(--accent);font-weight:700}
+  .status{display:none;background:#ffe9e9;color:#8a1f1f;border-radius:10px;padding:12px 16px;margin:14px 0;font-weight:600}
+  .hasil-box{background:#fff;color:var(--ink);border-radius:12px;padding:22px;text-align:center;margin:18px 0}
+  .hasil-box .big{font-size:2.6rem;font-weight:800;color:var(--primary)}
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+  .btn-row button,.btn-row a{border:none;cursor:pointer;padding:13px 20px;border-radius:10px;font-weight:700;font-size:.92rem;transition:.2s;display:inline-block}
+  .btn-submit{background:var(--accent);color:#3a2405}
+  .btn-pdf{background:#fff;color:var(--primary-dark)}
+  .btn-score{background:#dff0ea;color:var(--primary-dark)}
+  .btn-mail{background:#cfe8ff;color:#0a3a5a}
+  .btn-reset{background:#ffb3ab;color:#5a0f0f}
+  .btn-row button:hover,.btn-row a:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.3)}
+
+  .foot-nav{text-align:center;margin:40px 0;font-size:.95rem}
+  .foot-nav a{margin:0 10px;font-weight:600}
+  footer.page{background:#0b2c25;color:#bfe3d8;text-align:center;padding:26px 20px;font-size:.88rem}
+
+  @media(max-width:640px){.hero h1{font-size:1.6rem}.arab{font-size:1.35rem}}
+  @media print{
+    nav,.hero-btns,.btn-row,.no-print,.status{display:none!important}
+    body{background:#fff}
+    .hero{background:#fff;color:#000;padding:20px}
+    .hero p{color:#333}
+    .ujian{background:#fff;color:#000;border:2px solid #000}
+    .ujian h2{color:#000}
+    .field,.soal{background:#f2f2f2}
+    .field label,.soal .q{color:#000}
+    .opsi{color:#000}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <div class="brand">📘 IPA <span>ABI Center</span></div>
+    <div class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="index.html#respon">Respon</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <span class="badge">Bab 4 — Tekanan dalam Kehidupan • Pertemuan 14</span>
+  <h1>Tekanan pada Zat Gas</h1>
+  <p>Memahami tekanan gas — dari tekanan atmosfer yang menopang kehidupan, Hukum Boyle yang mengatur pompa dan paru-paru, hingga mengapa air mendidih lebih cepat di puncak gunung.</p>
+  <div class="hero-btns">
+    <a class="btn-back" href="index.html">← Kembali ke Daftar Bab</a>
+    <a class="btn-start" href="#pendahuluan">Mulai Membaca</a>
+    <a class="btn-next" href="15.html">Pertemuan Berikutnya →</a>
+  </div>
+</header>
+
+<div class="container">
+
+<section id="pendahuluan">
+  <h2>Pendahuluan</h2>
+  <p>Pernahkah Anda memperhatikan mengapa telinga terasa "penuh" saat naik pesawat atau mendaki gunung? Mengapa air mendidih lebih cepat di dataran tinggi (seperti Dieng atau Puncak Jaya) dibandingkan di pantai? Mengapa pompa ban sepeda bisa mengisi udara ke dalam ban? Mengapa paru-paru kita bisa mengembang dan mengempis saat bernapas? Semua fenomena ini berkaitan dengan <strong>tekanan pada zat gas</strong>.</p>
+  <p>Pada Pertemuan 11, 12, dan 13, Anda telah mempelajari tekanan pada zat padat, zat cair, dan Hukum Pascal. Sekarang, di Pertemuan 14 ini, kita akan mempelajari tekanan pada wujud materi yang paling "bebas" — <strong>zat gas</strong>. Gas memiliki karakteristik unik: partikel-partikelnya bergerak bebas ke segala arah, dapat dimampatkan (kompresibel), dan selalu mengisi seluruh ruang yang ditempatinya. Sifat-sifat inilah yang membuat tekanan gas berperilaku berbeda dari tekanan zat padat dan zat cair.</p>
+  <p>Secara ilmiah, <strong>tekanan gas</strong> terjadi karena partikel-partikel gas yang bergerak bebas terus-menerus menumbuk dinding wadah. Setiap tumbukan menghasilkan gaya kecil, dan jumlah seluruh tumbukan per satuan luas dinding wadah itulah yang kita sebut <em>tekanan gas</em>. Tekanan gas dipengaruhi oleh tiga faktor utama: <strong>volume</strong>, <strong>suhu</strong>, dan <strong>jumlah partikel gas</strong>.</p>
+  <p>Pertemuan ini akan fokus pada <strong>Hukum Boyle</strong> — hukum yang ditemukan oleh Robert Boyle (1627–1691), ilmuwan Irlandia, yang menyatakan bahwa pada suhu tetap, tekanan gas berbanding terbalik dengan volumenya. Hukum ini menjadi dasar kerja pompa, suntikan, paru-paru manusia, dan berbagai alat teknologi modern.</p>
+  <p>Secara spiritual, Al-Qur'an telah mengisyaratkan hubungan antara ketinggian tempat dan tekanan udara dalam firman-Nya: <em>"Barangsiapa yang Allah menghendaki akan memberikan kepadanya petunjuk, Dia melapangkan dadanya untuk (menerima) Islam. Dan barangsiapa yang dikehendaki Allah kesesatannya, Dia menjadikan dadanya sesak lagi sempit, seolah-olah ia sedang mendaki langit."</em> (QS. Al-An'am: 125). Ayat ini secara menakjubkan menggambarkan sensasi sesak napas di ketinggian — sebuah fakta ilmiah yang baru dibuktikan berabad-abad kemudian!</p>
+
+  <div class="box video">
+    <h4>🎬 Video: Tekanan Gas dan Hukum Boyle</h4>
+    <p>Simak video ini untuk melihat demonstrasi Hukum Boyle dengan suntikan, percobaan Torricelli (barometer raksa), dan aplikasi tekanan gas dalam kehidupan sehari-hari.</p>
+    <p class="sumber">Sumber: YouTube / Kanal Pendidikan IPA</p>
+  </div>
+
+  <div class="box key">
+    <h4>🔑 Konsep Kunci</h4>
+    <p><strong>Tekanan gas:</strong> gaya per satuan luas yang dihasilkan oleh tumbukan partikel gas terhadap dinding wadah.</p>
+    <p><strong>Tekanan atmosfer:</strong> tekanan yang disebabkan oleh berat kolom udara di atas suatu titik. Di permukaan laut ≈ 1 atm = 76 cmHg = 101.325 Pa.</p>
+    <p><strong>Barometer:</strong> alat untuk mengukur tekanan atmosfer (ditemukan Torricelli, 1643).</p>
+    <p><strong>Hukum Boyle:</strong> pada suhu tetap, tekanan gas berbanding terbalik dengan volumenya. Rumus: P₁V₁ = P₂V₂.</p>
+    <p><strong>Manometer:</strong> alat untuk mengukur tekanan gas dalam ruang tertutup.</p>
+  </div>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 1: Percobaan Torricelli (1643) — Menemukan Tekanan Atmosfer</h4>
+    <p>Pada tahun 1643, <strong>Evangelista Torricelli</strong> (1608–1647), fisikawan Italia dan murid Galileo, melakukan eksperimen revolusioner. Ia mengisi tabung kaca sepanjang 1 meter dengan raksa (merkuri), lalu membalikkannya ke dalam wadah berisi raksa. Ia mengamati bahwa raksa dalam tabung turun hingga ketinggian <strong>76 cm</strong> dan berhenti — tidak jatuh seluruhnya!</p>
+    <p>Torricelli menyimpulkan: ada <em>sesuatu</em> yang menekan permukaan raksa di wadah dari luar, sehingga raksa dalam tabung tidak jatuh seluruhnya. "Sesuatu" itu adalah <strong>tekanan atmosfer</strong> — berat kolom udara di atas kita! Ketinggian 76 cm raksa menjadi standar pengukuran tekanan atmosfer hingga kini: <strong>1 atm = 76 cmHg</strong>.</p>
+    <p class="hasil">Pembelajaran: Tekanan atmosfer adalah nyata dan dapat diukur. Penemuan Torricelli membuka jalan bagi meteorologi modern dan pemahaman tentang udara sebagai materi yang memiliki berat.</p>
+  </div>
+
+  <div class="box refleksi">
+    <h4>💭 Refleksi untuk Peserta Didik</h4>
+    <p>Perhatikan firman Allah: <em>"Dan Dialah yang meniupkan angin sebagai pembawa berita gembira sebelum kedatangan rahmat-Nya (hujan)."</em> (QS. Al-A'raf: 57). Angin adalah udara yang bergerak — dan udara bergerak karena perbedaan tekanan. Udara mengalir dari daerah bertekanan tinggi ke rendah, membawa awan, hujan, dan kesejukan. Memahami tekanan gas adalah memahami cara Allah "meniupkan" angin sebagai rahmat-Nya bagi seluruh makhluk.</p>
+  </div>
+</section>
+
+<section id="sub1">
+  <h2>14.1 Tekanan Gas dan Tekanan Atmosfer</h2>
+
+  <p><strong>Tekanan gas</strong> terjadi karena partikel-partikel gas yang bergerak bebas dan acak terus-menerus menumbuk dinding wadah. Setiap tumbukan menghasilkan gaya kecil; jumlah seluruh tumbukan per satuan luas dinding wadah itulah yang disebut tekanan gas.</p>
+
+  <h3>14.1.1 Tekanan Atmosfer (Tekanan Udara)</h3>
+  <p><strong>Tekanan atmosfer</strong> adalah tekanan yang ditimbulkan oleh berat kolom udara di atas suatu titik di permukaan bumi. Meskipun udara terasa "ringan", sebenarnya udara memiliki massa dan berat. Kolom udara yang membentang dari permukaan bumi hingga tepi atmosfer (± 100 km) memberikan tekanan yang sangat besar pada kita.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Satuan</th><th>Nilai di Permukaan Laut</th><th>Keterangan</th></tr>
+    <tr><td>Atmosfer (atm)</td><td>1 atm</td><td>Satuan standar tekanan atmosfer</td></tr>
+    <tr><td>Centimeter raksa (cmHg)</td><td>76 cmHg</td><td>Berdasarkan percobaan Torricelli</td></tr>
+    <tr><td>Pascal (Pa)</td><td>101.325 Pa ≈ 100 kPa</td><td>Satuan SI</td></tr>
+    <tr><td>Bar</td><td>1,013 bar</td><td>Sering digunakan dalam meteorologi</td></tr>
+    <tr><td>mmHg (Torr)</td><td>760 mmHg</td><td>Sama dengan cmHg dalam satuan mm</td></tr>
+  </table>
+  </div>
+
+  <h3>14.1.2 Mengapa Kita Tidak Merasakan Tekanan Atmosfer?</h3>
+  <p>Tekanan atmosfer di permukaan laut sekitar <strong>101.325 Pa</strong> — setara dengan beban 10 ton di atas tubuh kita! Mengapa kita tidak merasa tertekan? Jawabannya: <strong>tekanan di dalam tubuh kita (darah, cairan sel) sama besarnya dengan tekanan atmosfer dari luar</strong>. Kedua tekanan ini saling menyeimbangkan, sehingga kita tidak merasakan apa-apa.</p>
+  <p>Namun, ketika kita naik ke tempat tinggi (gunung, pesawat), tekanan atmosfer berkurang sementara tekanan dalam tubuh tetap. Ketidakseimbangan ini menyebabkan telinga "penuh", hidung mimisan, atau bahkan sesak napas.</p>
+
+  <h3>14.1.3 Pengaruh Ketinggian terhadap Tekanan Atmosfer</h3>
+  <p>Tekanan atmosfer <strong>berkurang seiring kenaikan ketinggian</strong>, karena kolom udara di atas kita semakin pendek (lebih sedikit udara yang menekan).</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Ketinggian</th><th>Tekanan Atmosfer</th><th>Titik Didih Air</th><th>Dampak pada Tubuh</th></tr>
+    <tr><td>Permukaan laut (0 m)</td><td>1 atm = 76 cmHg</td><td>100°C</td><td>Normal</td></tr>
+    <tr><td>Bandung (768 m)</td><td>≈ 0,92 atm</td><td>≈ 97°C</td><td>Normal</td></tr>
+    <tr><td>Dieng (2.000 m)</td><td>≈ 0,79 atm</td><td>≈ 93°C</td><td>Sedikit sesak bagi yang tidak terbiasa</td></tr>
+    <tr><td>Puncak Jaya (4.884 m)</td><td>≈ 0,55 atm</td><td>≈ 85°C</td><td>Sesak napas, perlu adaptasi</td></tr>
+    <tr><td>Puncak Everest (8.848 m)</td><td>≈ 0,33 atm</td><td>≈ 71°C</td><td>Sangat berbahaya tanpa oksigen tambahan</td></tr>
+    <tr><td>Pesawat (10.000 m)</td><td>≈ 0,26 atm</td><td>≈ 68°C</td><td>Kabin dipressurisasi ke ≈ 2.400 m</td></tr>
+  </table>
+  </div>
+
+  <div class="box tip">
+    <h4>💡 Aturan Praktis: Setiap Naik 100 m, Tekanan Turun ≈ 1 cmHg</h4>
+    <p>Di dekat permukaan bumi, setiap kenaikan ketinggian 100 meter, tekanan atmosfer berkurang sekitar 1 cmHg (atau ≈ 1,3 kPa). Ini adalah aturan praktis untuk memperkirakan tekanan di berbagai ketinggian.</p>
+  </div>
+</section>
+
+<section id="sub2">
+  <h2>14.2 Alat Ukur Tekanan Gas</h2>
+
+  <p>Untuk mengukur tekanan gas, digunakan berbagai jenis alat tergantung pada kebutuhan:</p>
+
+  <h3>14.2.1 Barometer (Pengukur Tekanan Atmosfer)</h3>
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Jenis Barometer</th><th>Prinsip Kerja</th><th>Kelebihan</th><th>Kekurangan</th></tr>
+    <tr><td><strong>Barometer Raksa (Torricelli)</strong></td><td>Ketinggian kolom raksa dalam tabung hampa menunjukkan tekanan atmosfer</td><td>Sangat akurat, menjadi standar</td><td>Raksa beracun, alat besar dan rapuh</td></tr>
+    <tr><td><strong>Barometer Aneroid</strong></td><td>Menggunakan kotak logam hampa udara yang mengembang/mengempis sesuai tekanan</td><td>Praktis, portabel, tidak menggunakan cairan</td><td>Kurang akurat daripada barometer raksa</td></tr>
+    <tr><td><strong>Barometer Digital</strong></td><td>Menggunakan sensor elektronik (piezoelektrik)</td><td>Sangat presisi, dapat dicatat otomatis</td><td>Memerlukan listrik/baterai</td></tr>
+  </table>
+  </div>
+
+  <h3>14.2.2 Manometer (Pengukur Tekanan Gas dalam Ruang Tertutup)</h3>
+  <p><strong>Manometer</strong> digunakan untuk mengukur tekanan gas dalam ruang tertutup (seperti tekanan ban, tekanan tabung gas, tekanan dalam labu kimia). Ada dua jenis utama:</p>
+  <ul>
+    <li><strong>Manometer terbuka:</strong> salah satu ujung tabung U terbuka ke atmosfer. Selisih ketinggian cairan menunjukkan selisih tekanan gas dengan atmosfer.</li>
+    <li><strong>Manometer tertutup:</strong> kedua ujung tabung U tertutup, salah satunya berisi gas yang diukur.</li>
+  </ul>
+
+  <div class="formula">P<sub>gas</sub> = P<sub>atm</sub> ± ρgh &nbsp;&nbsp; (tergantung posisi cairan manometer)</div>
+
+  <h3>14.2.3 Alat Ukur Tekanan dalam Kehidupan Sehari-hari</h3>
+  <ul>
+    <li><strong>Barometer aneroid kecil:</strong> di dalam jam tangan, ponsel (sensor tekanan untuk GPS ketinggian).</li>
+    <li><strong>Pressure gauge:</strong> pada tabung gas LPG, kompresor, ban kendaraan.</li>
+    <li><strong>Sphygmomanometer (tensimeter):</strong> mengukur tekanan darah (dalam mmHg).</li>
+    <li><strong>Altimeter:</strong> mengukur ketinggian berdasarkan tekanan atmosfer (digunakan pendaki gunung, pilot).</li>
+  </ul>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 2: Mengapa Pesawat Perlu "Pressurization"?</h4>
+    <p>Pesawat komersial terbang pada ketinggian 10.000 meter, di mana tekanan atmosfer hanya ≈ 0,26 atm — terlalu rendah untuk manusia bernapas normal. Jika kabin pesawat tidak dipressurisasi, penumpang akan pingsan dalam hitungan menit karena kekurangan oksigen (<em>hypoxia</em>).</p>
+    <p>Solusinya: kabin pesawat <strong>dipressurisasi</strong> ke tekanan setara ketinggian 2.400 meter (≈ 0,75 atm). Inilah sebabnya saat pesawat naik, telinga terasa "penuh" — tekanan di kabin berubah lebih cepat daripada tekanan di telinga tengah. Menelan atau menguap membantu menyamakan tekanan melalui saluran Eustachius.</p>
+    <p class="hasil">Pembelajaran: Teknologi pressurization kabin pesawat adalah aplikasi langsung dari pemahaman tekanan gas. Tanpa ilmu ini, penerbangan komersial tidak mungkin ada.</p>
+  </div>
+</section>
+
+<section id="sub3">
+  <h2>14.3 Hukum Boyle: Tekanan dan Volume Gas</h2>
+
+  <p><strong>Robert Boyle</strong> (1627–1691), ilmuwan Irlandia yang sering disebut "bapak kimia modern", pada tahun 1662 menemukan hubungan antara tekanan dan volume gas. Melalui serangkaian eksperimen dengan tabung J berisi raksa, ia menyimpulkan:</p>
+
+  <div class="box key">
+    <h4>📜 Bunyi Hukum Boyle</h4>
+    <p style="text-align:center;font-size:1.1rem;font-weight:700;color:var(--primary-dark)"><em>"Pada suhu tetap, tekanan gas dalam ruang tertutup berbanding terbalik dengan volumenya."</em></p>
+  </div>
+
+  <p>Artinya: jika volume gas diperkecil, tekanannya akan membesar; jika volume diperbesar, tekanannya mengecil — asalkan suhu dan jumlah partikel gas tetap.</p>
+
+  <div class="formula">P₁ × V₁ = P₂ × V₂ &nbsp;&nbsp; atau &nbsp;&nbsp; P ∝ 1/V</div>
+  <p>dengan: <em>P₁</em> = tekanan awal, <em>V₁</em> = volume awal, <em>P₂</em> = tekanan akhir, <em>V₂</em> = volume akhir.</p>
+
+  <h3>14.3.1 Syarat Berlaku Hukum Boyle</h3>
+  <ul>
+    <li><strong>Suhu gas tetap (isotermal):</strong> tidak ada perubahan suhu selama proses.</li>
+    <li><strong>Jumlah partikel gas tetap:</strong> tidak ada gas yang masuk atau keluar.</li>
+    <li><strong>Gas dalam ruang tertutup.</strong></li>
+  </ul>
+
+  <h3>Contoh Soal dan Pembahasan</h3>
+  <p><strong>Contoh 1.</strong> Gas dalam silinder memiliki volume 2 liter dan tekanan 1 atm. Jika volume diperkecil menjadi 1 liter (suhu tetap), berapakah tekanan gas sekarang?</p>
+  <p><em>Jawab:</em> P₁V₁ = P₂V₂ → 1 × 2 = P₂ × 1 → P₂ = <strong>2 atm</strong>. Volume diperkecil 2× → tekanan menjadi 2×.</p>
+
+  <p><strong>Contoh 2.</strong> Gas dengan volume 500 cm³ bertekanan 2 atm. Jika tekanan diperbesar menjadi 5 atm (suhu tetap), berapakah volume gas sekarang?</p>
+  <p><em>Jawab:</em> P₁V₁ = P₂V₂ → 2 × 500 = 5 × V₂ → V₂ = 1.000/5 = <strong>200 cm³</strong>.</p>
+
+  <p><strong>Contoh 3 (kontekstual).</strong> Seorang penyelam menghirup udara 1 liter di permukaan laut (1 atm). Jika ia menyelam ke kedalaman di mana tekanan menjadi 3 atm, berapakah volume udara yang sama di paru-parunya?</p>
+  <p><em>Jawab:</em> P₁V₁ = P₂V₂ → 1 × 1 = 3 × V₂ → V₂ = <strong>0,33 liter</strong>. Udara di paru-paru menyusut 3× — inilah sebabnya penyelam tidak boleh menahan napas saat naik ke permukaan (udara akan mengembang 3× dan merusak paru-paru)!</p>
+
+  <div class="box tip">
+    <h4>💡 Tips Mengingat Hukum Boyle</h4>
+    <ul>
+      <li>Ingat: <strong>"P dan V berbanding terbalik"</strong> — seperti jungkat-jungkit, satu naik yang lain turun.</li>
+      <li>Analogi: balon yang diperas — volume kecil, tekanan besar, balon bisa pecah.</li>
+      <li>Selalu pastikan satuan P dan V sama di kedua sisi persamaan.</li>
+      <li>Suhu HARUS tetap — jika suhu berubah, gunakan Hukum Gabungan Gas (P₁V₁/T₁ = P₂V₂/T₂).</li>
+    </ul>
+  </div>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 3: Bahaya Menahan Napas Saat Naik dari Menyelam</h4>
+    <p>Seorang penyelam menghirup udara penuh di kedalaman 20 meter (tekanan ≈ 3 atm). Jika ia menahan napas dan naik cepat ke permukaan (1 atm), udara di paru-parunya akan mengembang 3× lipat sesuai Hukum Boyle. Paru-paru manusia tidak dapat menampung ekspansi ini — akibatnya paru-paru bisa <strong>robek (pulmonary barotrauma)</strong>, udara masuk ke pembuluh darah (<em>air embolism</em>), dan bisa fatal!</p>
+    <p>Inilah sebabnya aturan paling penting dalam menyelam: <strong>"Never hold your breath"</strong> (jangan pernah menahan napas). Selam selalu dengan napas normal, dan naik perlahan dengan <em>safety stop</em>.</p>
+    <p class="hasil">Pembelajaran: Hukum Boyle bukan hanya teori di buku — ia menyangkut keselamatan nyawa. Pemahaman fisika yang benar dapat mencegah kecelakaan fatal.</p>
+  </div>
+</section>
+
+<section id="sub4">
+  <h2>14.4 Aplikasi Hukum Boyle dalam Kehidupan</h2>
+
+  <p>Hukum Boyle diterapkan dalam berbagai aspek kehidupan sehari-hari dan teknologi:</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Aplikasi</th><th>Prinsip Hukum Boyle</th><th>Penjelasan</th></tr>
+    <tr><td><strong>Pompa sepeda/motor</strong></td><td>Volume diperkecil → tekanan membesar → udara masuk ke ban</td><td>Saat piston ditekan, volume ruang pompa mengecil, tekanan udara meningkat, katup satu arah membuka, udara masuk ke ban</td></tr>
+    <tr><td><strong>Suntikan medis</strong></td><td>Plunger ditarik → volume besar → tekanan kecil → cairan masuk; plunger ditekan → volume kecil → tekanan besar → cairan keluar</td><td>Prinsip yang sama dengan pompa, tetapi untuk cairan</td></tr>
+    <tr><td><strong>Pernapasan manusia</strong></td><td>Otot diafragma berkontraksi → rongga dada membesar → volume paru-paru besar → tekanan kecil → udara masuk (inspirasi); diafragma relaksasi → volume kecil → tekanan besar → udara keluar (ekspirasi)</td><td>Proses pernapasan mengikuti Hukum Boyle!</td></tr>
+    <tr><td><strong>Botol minum anak (dot)</strong></td><td>Bayi menghisap → volume mulut besar → tekanan kecil → susu masuk</td><td>Prinsip yang sama dengan sedotan</td></tr>
+    <tr><td><strong>Sedotan minuman</strong></td><td>Kita menghisap → volume rongga mulut besar → tekanan kecil → minuman naik ke mulut</td><td>Tekanan atmosfer di permukaan minuman mendorong cairan naik</td></tr>
+    <tr><td><strong>Kompresor udara</strong></td><td>Memampatkan udara ke volume kecil → tekanan tinggi → disimpan dalam tabung</td><td>Digunakan di bengkel, rumah sakit, industri</td></tr>
+    <tr><td><strong>Tabung gas LPG/oksigen</strong></td><td>Gas dimampatkan ke volume kecil → tekanan tinggi → disimpan dalam tabung baja</td><td>1 kg LPG dalam tabung 3 kg = gas yang dimampatkan</td></tr>
+    <tr><td><strong>Balon udara</strong></td><td>Udara dipanaskan → volume membesar → massa jenis berkurang → balon naik</td><td>Meskipun lebih terkait Hukum Charles, prinsip tekanan gas tetap relevan</td></tr>
+  </table>
+  </div>
+
+  <h3>14.4.1 Proses Pernapasan Manusia dan Hukum Boyle</h3>
+  <p>Pernapasan manusia adalah aplikasi Hukum Boyle paling menakjubkan. Prosesnya:</p>
+  <ol>
+    <li><strong>Inspirasi (menarik napas):</strong> Otot diafragma berkontraksi (mendatar) dan otot antar tulang rusuk berkontraksi → rongga dada membesar → volume paru-paru membesar → tekanan di dalam paru-paru <em>lebih kecil</em> dari atmosfer → udara luar masuk.</li>
+    <li><strong>Ekspirasi (menghembuskan napas):</strong> Diafragma relaksasi (melengkung ke atas) dan otot antar tulang rusuk relaksasi → rongga dada mengecil → volume paru-paru mengecil → tekanan di dalam paru-paru <em>lebih besar</em> dari atmosfer → udara keluar.</li>
+  </ol>
+
+  <div class="formula">Inspirasi: V↑ → P↓ → udara masuk &nbsp;&nbsp; | &nbsp;&nbsp; Ekspirasi: V↓ → P↑ → udara keluar</div>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 4: Mengapa Air Mendidih Lebih Cepat di Puncak Gunung?</h4>
+    <p>Di puncak Gunung Semeru (3.676 m), air mendidih pada suhu ≈ 88°C, bukan 100°C seperti di pantai. Mengapa? Karena <strong>tekanan atmosfer lebih rendah</strong> di ketinggian. Air mendidih ketika tekanan uap air sama dengan tekanan atmosfer di sekitarnya. Di puncak gunung, tekanan atmosfer lebih rendah, sehingga air "lebih mudah" mendidih — tetapi suhunya lebih rendah.</p>
+    <p>Akibatnya: memasak nasi di dataran tinggi memerlukan waktu lebih lama atau <em>pressure cooker</em> (panci bertekanan). Pressure cooker bekerja dengan prinsip sebaliknya: meningkatkan tekanan di dalam panci sehingga air mendidih di suhu lebih tinggi (hingga 120°C), mempercepat proses memasak.</p>
+    <p class="hasil">Pembelajaran: Tekanan gas memengaruhi titik didih zat cair. Ini adalah aplikasi penting dalam memasak, industri makanan, dan sterilisasi alat medis.</p>
+  </div>
+</section>
+
+<section id="sub5">
+  <h2>14.5 Tekanan Gas dalam Kehidupan Sehari-hari dan Tanda Kebesaran Allah</h2>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Bidang</th><th>Aplikasi Tekanan Gas</th><th>Prinsip yang Diterapkan</th></tr>
+    <tr><td>Kesehatan</td><td>Alat bantu napas (ventilator), tabung oksigen, tensimeter</td><td>Hukum Boyle, tekanan atmosfer</td></tr>
+    <tr><td>Transportasi</td><td>Ban kendaraan, rem pneumatik (bus/truk), suspensi udara</td><td>Gas dimampatkan dalam volume kecil</td></tr>
+    <tr><td>Penerbangan</td><td>Pressurization kabin, altimeter, instrumen penerbangan</td><td>Perubahan tekanan terhadap ketinggian</td></tr>
+    <tr><td>Masak rumah tangga</td><td>Pressure cooker, kompor gas, kulkas</td><td>Tekanan memengaruhi titik didih; gas dimampatkan</td></tr>
+    <tr><td>Industri</td><td>Kompresor, las oxy-acetylene, spray cat</td><td>Gas bertekanan tinggi</td></tr>
+    <tr><td>Olahraga</td><td>Bola sepak/basket/voli, tabung selam (SCUBA)</td><td>Gas dimampatkan dalam volume tetap</td></tr>
+    <tr><td>Alam</td><td>Angin, awan, hujan, siklus udara</td><td>Perbedaan tekanan menggerakkan udara</td></tr>
+  </table>
+  </div>
+
+  <div class="box dalil">
+    <h4>🕌 Ayat Al-Qur'an tentang Tekanan Udara dan Ketinggian</h4>
+    <div class="arab">فَمَنْ يُرِدِ اللَّهُ أَنْ يَهْدِيَهُ يَشْرَحْ صَدْرَهُ لِلْإِسْلَامِ ۖ وَمَنْ يُرِدْ أَنْ يُضِلَّهُ يَجْعَلْ صَدْرَهُ ضَيِّقًا حَرَجًا كَأَنَّمَا يَصَّعَّدُ فِي السَّمَاءِ</div>
+    <p class="translit">"Faman yuridillāhu an yahdiyahu yasyraḥ ṣadrahu lil-islām. Wa man yurid an yuḍillahū yaj'al ṣadrahu ḍayyiqan ḥarajan ka-annamā yaṣṣa''adu fis-samā'."</p>
+    <p><em>"Barangsiapa yang Allah menghendaki akan memberikan kepadanya petunjuk, Dia melapangkan dadanya untuk (menerima) Islam. Dan barangsiapa yang dikehendaki Allah kesesatannya, Dia menjadikan dadanya sesak lagi sempit, seolah-olah ia sedang mendaki langit."</em> — QS. Al-An'am [6]: 125</p>
+    <p>Ayat ini secara menakjubkan menggambarkan <strong>sensasi sesak napas di ketinggian</strong> — sebuah fakta ilmiah yang baru dibuktikan berabad-abad setelah Al-Qur'an diturunkan. Saat manusia "mendaki langit" (naik ke ketinggian), tekanan udara berkurang, oksigen menipis, dan dada terasa sesak. Ini adalah salah satu mukjizat ilmiah Al-Qur'an yang mengagumkan.</p>
+
+    <div class="arab">وَأَرْسَلْنَا الرِّيَاحَ لَوَاقِحَ فَأَنْزَلْنَا مِنَ السَّمَاءِ مَاءً فَأَسْقَيْنَاكُمُوهُ</div>
+    <p><em>"Dan Kami telah meniupkan angin untuk mengawinkan (tumbuhan-tumbuhan) dan Kami turunkan hujan dari langit, lalu Kami beri minum kamu dengan air itu."</em> — QS. Al-Hijr [15]: 22</p>
+    <p>Angin (<em>ar-riyāḥ</em>) bergerak karena perbedaan tekanan udara. Allah "mengirimkan" angin sebagai pembawa berita gembira (hujan) dan pengawin tumbuhan. Memahami tekanan gas adalah memahami cara Allah mengatur sirkulasi udara dan air di bumi.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4>📜 Hadits tentang Angin dan Rahmat Allah</h4>
+    <p>نُصِرْتُ بِالصَّبَا، وَأُهْلِكَتْ عَادٌ بِالدَّبُورِ</p>
+    <p><em>"Aku (Nabi Muhammad) dibantu dengan angin shaba (timur), dan kaum 'Ad dibinasakan dengan angin dabur (barat)."</em> — HR. Bukhari no. 3125 &amp; Muslim no. 898</p>
+    <p>Hadits ini menunjukkan bahwa angin — yang bergerak karena perbedaan tekanan — adalah salah satu "tentara" Allah yang dapat membawa rahmat (membantu) atau azab (menghancurkan). Kaum 'Ad dibinasakan oleh angin topan yang sangat kencang (QS. Al-Haqqah: 6-7) — fenomena yang kini kita pahami sebagai badai dengan perbedaan tekanan ekstrem.</p>
+  </div>
+</section>
+
+<section id="sub6">
+  <h2>14.6 Eksperimen Sederhana: Mengamati Tekanan Gas</h2>
+
+  <h3>Percobaan 1 — Membuktikan Hukum Boyle dengan Suntikan</h3>
+  <p><strong>Alat & Bahan:</strong> suntikan plastik besar (50 mL) tanpa jarum, sumbat karet/lilin, penggaris.</p>
+  <ol>
+    <li>Tarik plunger suntikan hingga volumenya 40 mL.</li>
+    <li>Tutup ujung suntikan rapat dengan sumbat karet atau lilin malam.</li>
+    <li>Tekan plunger perlahan. Amati: semakin ditekan, semakin sulit! Volume mengecil, tekanan membesar.</li>
+    <li>Tandai posisi plunger setiap 5 mL (40, 35, 30, 25, 20 mL) dan rasakan "tahanan" yang semakin kuat.</li>
+    <li>Lepaskan plunger — ia akan kembali ke posisi semula karena tekanan gas di dalam mendorongnya keluar.</li>
+    <li><strong>Kesimpulan:</strong> volume kecil → tekanan besar (Hukum Boyle terbukti!).</li>
+  </ol>
+
+  <h3>Percobaan 2 — Sedotan dan Tekanan Atmosfer</h3>
+  <p><strong>Alat & Bahan:</strong> gelas berisi air, 2 sedotan, plastisin/lilin.</p>
+  <ol>
+    <li>Minum air dengan sedotan seperti biasa — air naik ke mulut Anda.</li>
+    <li>Sekarang, ambil sedotan kedua, lubangi tengahnya dengan jarum, atau biarkan satu ujung sedotan terbuka di luar gelas.</li>
+    <li>Coba minum lagi — air tidak naik! Mengapa?</li>
+    <li><strong>Penjelasan:</strong> saat Anda menghisap, tekanan di mulut berkurang. Tekanan atmosfer di permukaan air mendorong air naik melalui sedotan. Jika ada lubang, tekanan atmosfer masuk melalui lubang dan mendorong air tetap di tempat.</li>
+    <li><strong>Kesimpulan:</strong> yang membuat air naik bukan "hisapan" Anda, melainkan <em>tekanan atmosfer</em> yang mendorong air!</li>
+  </ol>
+
+  <h3>Percobaan 3 — Kaleng Penyok oleh Tekanan Atmosfer</h3>
+  <p><strong>Alat & Bahan:</strong> kaleng minuman kosong (aluminium), kompor/panci, air, sarung tangan oven, baskom berisi air dingin.</p>
+  <ol>
+    <li>Tuang sedikit air (± 20 mL) ke dalam kaleng kosong.</li>
+    <li>Panaskan kaleng di atas kompor hingga air mendidih dan uap keluar dari mulut kaleng (± 1-2 menit).</li>
+    <li>Dengan sarung tangan, cepat-cepat balik kaleng dan celupkan mulutnya ke baskom berisi air dingin.</li>
+    <li>Amati: kaleng <strong>penyok dengan keras</strong> dalam sekejap!</li>
+    <li><strong>Penjelasan:</strong> uap air di dalam kaleng menggantikan udara. Saat kaleng didinginkan, uap mengembun menjadi air → volume gas di dalam mengecil drastis → tekanan di dalam turun → tekanan atmosfer di luar (yang jauh lebih besar) meremukkan kaleng!</li>
+    <li><strong>Kesimpulan:</strong> tekanan atmosfer sangat besar — cukup untuk meremukkan kaleng aluminium!</li>
+  </ol>
+
+  <div class="box warn">
+    <h4>⚠️ Kesalahan yang Sering Terjadi</h4>
+    <ul>
+      <li>Menganggap Hukum Boyle berlaku untuk semua kondisi — padahal hanya berlaku jika <em>suhu dan jumlah gas tetap</em>.</li>
+      <li>Lupa mengonversi satuan: atm, cmHg, Pa harus disamakan sebelum menghitung.</li>
+      <li>Menganggap tekanan atmosfer sama di semua tempat — padahal berkurang seiring ketinggian.</li>
+      <li>Menganggap udara tidak memiliki berat — padahal 1 m³ udara beratnya ≈ 1,2 kg!</li>
+      <li>Tidak memperhatikan keselamatan saat eksperimen dengan api dan kaleng panas — gunakan sarung tangan dan dampingan orang dewasa!</li>
+      <li>Mengabaikan fakta bahwa Hukum Boyle adalah pendekatan — gas nyata sedikit menyimpang pada tekanan sangat tinggi atau suhu sangat rendah.</li>
+      <li>Menganggap titik didih air selalu 100°C — padahal bergantung pada tekanan atmosfer (berkurang di ketinggian).</li>
+      <li>Tidak memahami bahwa yang membuat sedotan bekerja adalah tekanan atmosfer, bukan "hisapan" mulut.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Kesimpulan</h2>
+  <ol>
+    <li><strong>Tekanan gas</strong> terjadi karena partikel gas yang bergerak bebas menumbuk dinding wadah. Tekanan atmosfer di permukaan laut ≈ 1 atm = 76 cmHg = 101.325 Pa.</li>
+    <li><strong>Barometer</strong> (ditemukan Torricelli, 1643) mengukur tekanan atmosfer; <strong>manometer</strong> mengukur tekanan gas dalam ruang tertutup.</li>
+    <li>Tekanan atmosfer <strong>berkurang seiring kenaikan ketinggian</strong> — setiap naik 100 m, tekanan turun ≈ 1 cmHg. Inilah sebabnya air mendidih di suhu lebih rendah di dataran tinggi.</li>
+    <li><strong>Hukum Boyle</strong> (1662): pada suhu tetap, tekanan gas berbanding terbalik dengan volumenya. Rumus: <em>P₁V₁ = P₂V₂</em>.</li>
+    <li>Aplikasi Hukum Boyle: pompa ban, suntikan, pernapasan manusia (inspirasi-ekspirasi), sedotan, kompresor, tabung gas, pressure cooker.</li>
+    <li>Pernapasan manusia mengikuti Hukum Boyle: diafragma berkontraksi → volume paru-paru membesar → tekanan mengecil → udara masuk (inspirasi); dan sebaliknya untuk ekspirasi.</li>
+    <li>Al-Qur'an telah mengisyaratkan hubungan antara ketinggian dan sesak napas dalam QS. Al-An'am: 125, serta peran angin (perbedaan tekanan) dalam QS. Al-Hijr: 22. Memahami tekanan gas adalah tafakkur terhadap pengaturan Allah yang sempurna atas alam semesta.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Daftar Pustaka</h2>
+  <ol>
+    <li>Al-Qur'an al-Karim. QS. Al-An'am [6]: 125; QS. Al-Hijr [15]: 22; QS. Al-A'raf [7]: 57; QS. Al-Haqqah [69]: 6-7.</li>
+    <li>Imam al-Bukhari. <em>Shahih al-Bukhari</em>, Kitab al-Jihad, no. 3125. Imam Muslim. <em>Shahih Muslim</em>, Kitab al-Jihad, no. 898.</li>
+    <li>Kanginan, M. (2017). <em>Ilmu Pengetahuan Alam SMP/MTs Kelas VIII</em>. Jakarta: Erlangga.</li>
+    <li>Giancoli, D. C. (2014). <em>Physics: Principles with Applications</em> (7th ed.). Boston: Pearson.</li>
+    <li>Halliday, D., Resnick, R., &amp; Walker, J. (2014). <em>Fundamentals of Physics</em> (10th ed.). Hoboken: Wiley.</li>
+    <li>Hewitt, P. G. (2010). <em>Conceptual Physics</em> (11th ed.). San Francisco: Pearson.</li>
+    <li>Boyle, R. (1662). <em>A Defence of the Doctrine Touching the Spring and Weight of the Air</em>. Oxford.</li>
+    <li>Torricelli, E. (1644). <em>Opera Geometrica</em>. Florence.</li>
+    <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2022). <em>Buku Panduan Guru Ilmu Pengetahuan Alam untuk SMP/MTs Kelas VIII</em>. Jakarta: Pusat Kurikulum dan Perbukuan.</li>
+    <li>Hasanah, U. (2026). <em>Ilmu Pengetahuan Alam: Getaran, Gelombang, Bunyi, Cahaya, Bumi, Cuaca, dan Tekanan</em>. Batusangkar: SMP IT ABI Center.</li>
+  </ol>
+</section>
+
+<div class="foot-nav">
+  <a href="index.html">← Kembali ke Daftar Bab</a> |
+  <a href="#top">↑ Ke Atas</a> |
+  <a href="15.html">Pertemuan 15: Tekanan pada Makhluk Hidup →</a>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<div class="ujian" id="ujian">
+  <h2>📋 Uji Formatif 14: Tekanan pada Zat Gas</h2>
+  <div class="meta">
+    📝 <strong>Bagian A:</strong> Pilihan Ganda (10 soal × skor 10 = 100) &nbsp;•&nbsp; ✍️ <strong>Bagian B:</strong> Essay (5 soal × skor 20 = 100)<br>
+    📚 <strong>Materi:</strong> Tekanan atmosfer, barometer, Hukum Boyle (P₁V₁ = P₂V₂), aplikasi pompa & pernapasan, pengaruh ketinggian<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </div>
+
+  <form id="formUjian" action="https://formsubmit.co/uswatun.hasanah92679@guru.smp.belajar.id" method="POST">
+    <input type="hidden" name="_subject" id="fSubject" value="">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="Mata Pelajaran" value="IPA — Pertemuan 14: Tekanan pada Zat Gas">
+    <input type="hidden" name="Skor Bagian A (PG)" id="fSkorPG" value="">
+    <input type="hidden" name="Status Bagian B (Essay)" value="Menunggu penilaian guru">
+    <input type="hidden" name="Waktu Kirim" id="fWaktuKirim" value="">
+    <input type="hidden" name="Rangkuman Jawaban PG" id="fRangkumanPG" value="">
+
+    <div class="field"><label>📋 Data Siswa</label></div>
+    <div class="field"><label>Nama Lengkap *</label><input type="text" name="Nama Lengkap" id="dNama" placeholder="Contoh: Aisyah Nur Ramadhani" required></div>
+    <div class="field"><label>NIS / NISN *</label><input type="text" name="NIS/NISN" id="dNis" placeholder="Nomor induk siswa" required></div>
+    <div class="field"><label>No. Absen</label><input type="number" name="No. Absen" id="dAbsen" min="1" placeholder="Contoh: 12"></div>
+    <div class="field"><label>Kelas *</label>
+      <select name="Kelas" id="dKelas" required>
+        <option value="">— Pilih Kelas —</option>
+        <option value="VII">VII (Tujuh)</option>
+        <option value="VIII" selected>VIII (Delapan)</option>
+        <option value="IX">IX (Sembilan)</option>
+      </select>
+    </div>
+    <div class="field"><label>Semester *</label>
+      <select name="Semester" id="dSem" required>
+        <option value="">— Pilih Semester —</option>
+        <option value="Ganjil">Ganjil</option>
+        <option value="Genap">Genap</option>
+      </select>
+    </div>
+    <div class="field"><label>📅 Tanggal Ujian *</label><input type="date" name="Tanggal Ujian" id="dTanggal" required></div>
+    <div class="field"><label>Sekolah</label><input type="text" name="Sekolah" value="SMP IT ABI Center" readonly></div>
+
+    <div class="field"><label>📋 Bagian A — Pilihan Ganda (pilih satu jawaban tiap soal)</label></div>
+
+    <div class="soal"><div class="q">1. Tekanan atmosfer di permukaan laut adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 1" value="a"><span>a. 76 Pa</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="b"><span>b. 1.013 Pa</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="c"><span>c. 101.325 Pa</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="d"><span>d. 1.013.250 Pa</span></label></div>
+
+    <div class="soal"><div class="q">2. Persamaan Hukum Boyle yang benar adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 2" value="a"><span>a. P₁V₁ = P₂V₂</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="b"><span>a. P = ρ × g × h</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="c"><span>c. P = F / A</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="d"><span>d. F₁/A₁ = F₂/A₂</span></label></div>
+
+    <div class="soal"><div class="q">3. Alat yang digunakan untuk mengukur tekanan atmosfer adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 3" value="a"><span>a. Termometer</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="b"><span>b. Barometer</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="c"><span>c. Hygrometer</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="d"><span>d. Anemometer</span></label></div>
+
+    <div class="soal"><div class="q">4. Gas dalam ruang tertutup memiliki volume 4 liter dan tekanan 2 atm. Jika volume diperkecil menjadi 2 liter (suhu tetap), berapakah tekanan gas sekarang?</div>
+      <label class="opsi"><input type="radio" name="Soal 4" value="a"><span>a. 1 atm</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="b"><span>b. 2 atm</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="c"><span>c. 4 atm</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="d"><span>d. 8 atm</span></label></div>
+
+    <div class="soal"><div class="q">5. Berikut ini yang merupakan aplikasi Hukum Boyle dalam kehidupan sehari-hari adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 5" value="a"><span>a. Bendungan yang tebal di bagian bawah</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="b"><span>b. Dongkrak hidrolik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="c"><span>c. Pompa sepeda</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="d"><span>d. Kapal selam</span></label></div>
+
+    <div class="soal"><div class="q">6. Di puncak gunung yang tinggi, tekanan atmosfer dibandingkan di permukaan laut adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 6" value="a"><span>a. Lebih rendah</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="b"><span>b. Sama</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="c"><span>c. Lebih tinggi</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="d"><span>d. Tidak dapat ditentukan</span></label></div>
+
+    <div class="soal"><div class="q">7. Barometer Torricelli menggunakan raksa karena...</div>
+      <label class="opsi"><input type="radio" name="Soal 7" value="a"><span>a. Raksa murah dan mudah didapat</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="b"><span>b. Raksa memiliki massa jenis tinggi sehingga kolomnya tidak terlalu panjang</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="c"><span>c. Raksa berwarna menarik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="d"><span>d. Raksa mudah menguap</span></label></div>
+
+    <div class="soal"><div class="q">8. Manometer digunakan untuk mengukur...</div>
+      <label class="opsi"><input type="radio" name="Soal 8" value="a"><span>a. Suhu gas</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="b"><span>b. Volume gas</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="c"><span>c. Tekanan gas dalam ruang tertutup</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="d"><span>d. Massa jenis gas</span></label></div>
+
+    <div class="soal"><div class="q">9. Gas dengan tekanan 1 atm dan volume 6 liter dimampatkan hingga tekanannya menjadi 3 atm (suhu tetap). Berapakah volume gas sekarang?</div>
+      <label class="opsi"><input type="radio" name="Soal 9" value="a"><span>a. 18 liter</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="b"><span>b. 6 liter</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="c"><span>c. 3 liter</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="d"><span>d. 2 liter</span></label></div>
+
+    <div class="soal"><div class="q">10. Proses pernapasan manusia (inspirasi dan ekspirasi) bekerja berdasarkan prinsip...</div>
+      <label class="opsi"><input type="radio" name="Soal 10" value="a"><span>a. Hukum Pascal</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="b"><span>b. Hukum Boyle</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="c"><span>c. Hukum Archimedes</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="d"><span>d. Hukum Newton</span></label></div>
+
+    <div class="field"><label>✍️ Bagian B — Essay (jawab dengan uraian sendiri)</label></div>
+
+    <div class="soal"><div class="q">1. Jelaskan pengertian tekanan gas dan tekanan atmosfer! Mengapa kita tidak merasakan tekanan atmosfer yang besarnya ≈ 101.325 Pa? Bagaimana tekanan atmosfer berubah terhadap ketinggian?</div>
+      <textarea name="Essay 1" id="e1" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">2. Jelaskan percobaan Torricelli (1643) dan bagaimana percobaan tersebut membuktikan adanya tekanan atmosfer! Mengapa Torricelli menggunakan raksa, bukan air? Berapakah ketinggian kolom raksa yang menunjukkan tekanan 1 atm?</div>
+      <textarea name="Essay 2" id="e2" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">3. Jelaskan bunyi Hukum Boyle dan tuliskan persamaannya! Sebutkan syarat-syarat berlakunya Hukum Boyle! Berikan 3 contoh aplikasi Hukum Boyle dalam kehidupan sehari-hari dan jelaskan cara kerjanya!</div>
+      <textarea name="Essay 3" id="e3" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">4. Gas dalam silinder memiliki volume 8 liter dan tekanan 1,5 atm. Jika volume gas diperkecil menjadi 3 liter (suhu tetap), berapakah tekanan gas sekarang? Jelaskan langkah-langkah perhitungan Anda menggunakan Hukum Boyle!</div>
+      <textarea name="Essay 4" id="e4" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">5. Renungkan QS. Al-An'am ayat 125 tentang dada yang sesak "seolah-olah mendaki langit"! Bagaimana pemahaman Anda tentang tekanan atmosfer dan Hukum Boyle dapat memperkuat keimanan terhadap kebesaran Allah SWT? Jelaskan juga mengapa air mendidih di suhu lebih rendah di puncak gunung dan bagaimana hal ini memengaruhi kehidupan masyarakat dataran tinggi!</div>
+      <textarea name="Essay 5" id="e5" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="status" id="statusMsg"></div>
+
+    <div class="hasil-box" id="hasilBox">
+      <div style="font-weight:700;color:var(--primary-dark)">📊 Hasil Uji Formatif</div>
+      <div class="big" id="skorPG">0</div>
+      <div id="skorDetail">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru</div>
+    </div>
+
+    <div class="btn-row no-print">
+      <button type="button" class="btn-submit" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn-pdf" onclick="window.print()">📥 UNDUH PDF LENGKAP (Cetak/Simpan PDF)</button>
+      <button type="button" class="btn-score" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn-mail" onclick="kirimEmailGuru()">✉️ KIRIM EMAIL GURU</button>
+      <button type="button" class="btn-reset" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+  </form>
+</div>
+
+</div><!-- /container -->
+
+<footer class="page">
+  © 2026 Uswatun Hasanah, S.Pd., Gr — SMP IT ABI Center<br>
+  📧 <a href="mailto:uswatun.hasanah92679@guru.smp.belajar.id" style="color:var(--accent)">uswatun.hasanah92679@guru.smp.belajar.id</a>
+</footer>
+
+<script>
+/* ============================================================
+   FUNGSI UJI FORMATIF — TEKANAN PADA ZAT GAS
+   ============================================================ */
+const KUNCI = { "Soal 1":"c","Soal 2":"a","Soal 3":"b","Soal 4":"c","Soal 5":"c",
+                "Soal 6":"a","Soal 7":"b","Soal 8":"c","Soal 9":"d","Soal 10":"b" };
+const form = document.getElementById('formUjian');
+
+function tampilkanStatus(msg){
+  const s = document.getElementById('statusMsg');
+  s.textContent = msg; s.style.display = 'block';
+  s.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function hitungSkor(){
+  let benar = 0, rangkuman = [];
+  for (const q in KUNCI){
+    const sel = form.querySelector('input[name="'+q+'"]:checked');
+    const val = sel ? sel.value : '(kosong)';
+    if (sel && sel.value === KUNCI[q]) benar++;
+    rangkuman.push(q.replace('Soal ','') + ':' + val);
+  }
+  return { skor: benar * 10, rangkuman: rangkuman.join(' | ') };
+}
+
+function kirimJawaban(){
+  const nama = document.getElementById('dNama').value.trim();
+  const nis  = document.getElementById('dNis').value.trim();
+  const kelas= document.getElementById('dKelas').value;
+  const sem  = document.getElementById('dSem').value;
+  const tgl  = document.getElementById('dTanggal').value;
+  if(!nama || !nis || !kelas || !sem || !tgl){
+    tampilkanStatus('⚠️ Mohon lengkapi semua data siswa (Nama, NIS/NISN, Kelas, Semester, Tanggal Ujian) terlebih dahulu!'); return;
+  }
+  for (const q in KUNCI){
+    if (!form.querySelector('input[name="'+q+'"]:checked')){
+      tampilkanStatus('⚠️ Soal pilihan ganda nomor ' + q.replace('Soal ','') + ' belum dijawab!'); return;
+    }
+  }
+  for (let i=1;i<=5;i++){
+    if (!document.getElementById('e'+i).value.trim()){
+      tampilkanStatus('⚠️ Essay nomor ' + i + ' belum dijawab! Mohon isi semua 5 soal essay.'); return;
+    }
+  }
+  const { skor, rangkuman } = hitungSkor();
+  document.getElementById('skorPG').textContent = skor;
+  document.getElementById('skorDetail').textContent =
+    'Bagian A (PG): ' + skor + '/100 | Bagian B (Essay): dinilai oleh guru';
+  document.getElementById('hasilBox').scrollIntoView({behavior:'smooth'});
+
+  document.getElementById('fSkorPG').value = skor + '/100';
+  document.getElementById('fRangkumanPG').value = rangkuman;
+  document.getElementById('fWaktuKirim').value = new Date().toLocaleString('id-ID');
+  document.getElementById('fSubject').value =
+    'Hasil Uji Formatif 14 - Tekanan pada Zat Gas | ' + nama + ' (Kelas ' + kelas + ') | Skor PG: ' + skor + '/100';
+
+  try { localStorage.setItem('ujf14_tekanan_gas', JSON.stringify({nama:nama, skor:skor})); } catch(e){}
+  setTimeout(()=> form.submit(), 1200);
+}
+
+function unduhSkor(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const tgl = document.getElementById('dTanggal').value || '-';
+  const isi =
+'==============================================\n' +
+' HASIL UJI FORMATIF 14 — TEKANAN PADA ZAT GAS\n' +
+' Buku: ILMU PENGETAHUAN ALAM — SMP IT ABI Center\n' +
+'==============================================\n' +
+' Nama        : ' + nama + '\n' +
+' Kelas       : ' + kelas + '\n' +
+' Tanggal     : ' + tgl + '\n' +
+'----------------------------------------------\n' +
+' Bagian A (PG)     : ' + skor + ' / 100\n' +
+' Bagian B (Essay)  : dinilai oleh guru\n' +
+'----------------------------------------------\n' +
+' Catatan: Skor PG dihitung otomatis dari 10 soal.\n' +
+' Nilai akhir = (PG + Essay) / 2\n' +
+'==============================================\n';
+  const blob = new Blob([isi], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'Skor-Uji-Formatif-14-TekananZatGas.txt';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+function kirimEmailGuru(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const body =
+    'Assalamu\'alaikum Wr. Wb.%0D%0A%0D%0A' +
+    'Yth. Ibu Uswatun Hasanah, S.Pd., Gr%0D%0A%0D%0A' +
+    'Berikut hasil Uji Formatif 14 (Tekanan pada Zat Gas):%0D%0A%0D%0A' +
+    'Nama   : ' + encodeURIComponent(nama) + '%0D%0A' +
+    'Kelas  : ' + kelas + '%0D%0A' +
+    'Skor PG: ' + skor + '/100%0D%0A%0D%0A' +
+    'Jawaban lengkap telah dikirim melalui form uji formatif.%0D%0A%0D%0A' +
+    'Wassalamu\'alaikum Wr. Wb.';
+  window.location.href = 'mailto:uswatun.hasanah92679@guru.smp.belajar.id?subject=' +
+    encodeURIComponent('Hasil Uji Formatif 14 - Tekanan Zat Gas - ' + nama) + '&body=' + body;
+}
+
+function mulaiUlang(){
+  if (confirm('Yakin ingin mengosongkan semua jawaban dan memulai ulang ujian?')){
+    form.reset();
+    document.getElementById('skorPG').textContent = '0';
+    document.getElementById('skorDetail').textContent = 'Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru';
+    document.getElementById('statusMsg').style.display = 'none';
+    document.getElementById('ujian').scrollIntoView({behavior:'smooth'});
+  }
+}
+
+window.addEventListener('DOMContentLoaded', ()=>{
+  document.getElementById('dTanggal').valueAsDate = new Date();
+  try {
+    const last = JSON.parse(localStorage.getItem('ujf14_tekanan_gas') || 'null');
+    if (last && last.skor !== undefined){
+      document.getElementById('skorDetail').textContent =
+        'Bagian A (PG): ' + last.skor + '/100 | Bagian B (Essay): dinilai oleh guru (percobaan ' + (last.nama||'-') + ' lalu)';
+    }
+  } catch(e){}
+});
+</script>
+
+</body>
+</html>

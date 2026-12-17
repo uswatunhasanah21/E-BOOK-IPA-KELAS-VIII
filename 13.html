@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="id" id="top">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 13: Hukum Pascal — ILMU PENGETAHUAN ALAM | Uswatun Hasanah, S.Pd., Gr</title>
+<meta name="description" content="Materi Hukum Pascal: bunyi hukum, persamaan F₁/A₁ = F₂/A₂, keuntungan mekanik, aplikasi dongkrak hidrolik, rem hidrolik, alat berat, mesin press, dan penerapannya — Buku IPA SMP IT ABI Center.">
+<style>
+  :root{--primary:#0e7c66;--primary-dark:#0a5a4a;--ink:#14312a;--accent:#f2a541;--bg:#f6faf8;--card:#fff;--line:#dce9e4;--soft:#eef6f2}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+  img{max-width:100%}
+  a{text-decoration:none;color:var(--primary)}
+  .container{max-width:960px;margin:0 auto;padding:0 20px}
+  section{margin-bottom:44px}
+  h2{color:var(--primary-dark);font-size:1.6rem;margin-bottom:14px;border-bottom:3px solid var(--accent);display:inline-block;padding-bottom:6px}
+  h3{color:var(--primary);font-size:1.25rem;margin:26px 0 10px}
+  h4{color:var(--primary-dark);margin:18px 0 8px}
+  p{margin-bottom:12px;text-align:justify}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+
+  nav{position:sticky;top:0;z-index:50;background:var(--primary-dark);box-shadow:0 2px 10px rgba(0,0,0,.2)}
+  .nav-in{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 20px}
+  .brand{color:#fff;font-weight:700}
+  .brand span{color:var(--accent)}
+  .nav-links{display:flex;flex-wrap:wrap;gap:4px}
+  .nav-links a{color:#dff0ea;padding:7px 12px;border-radius:8px;font-size:.9rem}
+  .nav-links a:hover{background:rgba(255,255,255,.15)}
+
+  .hero{background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff;padding:56px 20px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--accent);color:#3a2405;font-weight:700;padding:6px 18px;border-radius:20px;margin-bottom:14px}
+  .hero h1{font-size:2.3rem;margin-bottom:10px}
+  .hero p{max-width:680px;margin:0 auto 22px;color:#ccfbf1}
+  .hero-btns a{display:inline-block;margin:5px 6px;padding:12px 22px;border-radius:10px;font-weight:700;transition:.25s}
+  .btn-back{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn-start{background:var(--accent);color:#3a2405}
+  .btn-next{background:#fff;color:#0f766e}
+  .hero-btns a:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+
+  .box{border-radius:12px;padding:20px 24px;margin:22px 0;border-left:6px solid var(--primary);background:var(--card);box-shadow:0 4px 14px rgba(0,0,0,.05)}
+  .box.key{border-left-color:var(--primary-dark);background:#e7f4ef}
+  .box.case{border-left-color:var(--accent);background:#fdf6ea}
+  .box.refleksi{border-left-color:#7b5ea7;background:#f4effa}
+  .box.tip{border-left-color:#2e8b57;background:#ecf7f0}
+  .box.warn{border-left-color:#c0392b;background:#fdeeec}
+  .box.dalil{border-left-color:#0e7c66;background:#e7f4ef}
+  .box.video{border-left-color:#b03060;background:#fbf0f5;text-align:center}
+  .box h4{margin-top:0}
+  .box .hasil{font-weight:700;color:var(--primary-dark);margin-top:10px}
+  .arab{font-family:'Traditional Arabic','Scheherazade New','Amiri',serif;font-size:1.7rem;line-height:2.1;text-align:right;direction:rtl;color:var(--primary-dark);background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 20px;margin:12px 0}
+  .translit{font-style:italic;color:#5b7a72;font-size:.95rem}
+  .sumber{font-size:.85rem;color:#7a9a90;margin-top:8px}
+
+  .tbl-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.06);font-size:.93rem}
+  th{background:var(--primary-dark);color:#fff;padding:11px 14px;text-align:left}
+  td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#f4faf7}
+  tr:last-child td{border-bottom:none}
+  .formula{background:#fff;border:1px dashed var(--primary);border-radius:10px;padding:14px 18px;text-align:center;font-size:1.25rem;margin:14px 0;font-weight:700;color:var(--primary-dark)}
+
+  .ujian{background:#0f766e;border-radius:18px;color:#fff;padding:34px 26px;margin-top:50px}
+  .ujian h2{color:#fff;border-color:var(--accent)}
+  .ujian .meta{background:rgba(255,255,255,.1);border-radius:10px;padding:12px 16px;font-size:.9rem;margin-bottom:20px}
+  .field{background:rgba(255,255,255,.07);border-radius:10px;padding:12px 16px;margin-bottom:14px}
+  .field label{display:block;font-weight:700;margin-bottom:6px;font-size:.92rem}
+  .field input,.field select,.field textarea{width:100%;padding:11px 13px;border:none;border-radius:8px;font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink)}
+  .field textarea{min-height:90px;resize:vertical}
+  .soal{background:rgba(255,255,255,.07);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+  .soal .q{font-weight:700;margin-bottom:10px}
+  .opsi{display:block;padding:8px 12px;margin:5px 0;border-radius:8px;cursor:pointer;transition:.2s;background:rgba(255,255,255,.06)}
+  .opsi:hover{background:rgba(255,255,255,.18)}
+  .opsi input{margin-right:10px;accent-color:var(--accent)}
+  .opsi input:checked + span{color:var(--accent);font-weight:700}
+  .status{display:none;background:#ffe9e9;color:#8a1f1f;border-radius:10px;padding:12px 16px;margin:14px 0;font-weight:600}
+  .hasil-box{background:#fff;color:var(--ink);border-radius:12px;padding:22px;text-align:center;margin:18px 0}
+  .hasil-box .big{font-size:2.6rem;font-weight:800;color:var(--primary)}
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+  .btn-row button,.btn-row a{border:none;cursor:pointer;padding:13px 20px;border-radius:10px;font-weight:700;font-size:.92rem;transition:.2s;display:inline-block}
+  .btn-submit{background:var(--accent);color:#3a2405}
+  .btn-pdf{background:#fff;color:var(--primary-dark)}
+  .btn-score{background:#dff0ea;color:var(--primary-dark)}
+  .btn-mail{background:#cfe8ff;color:#0a3a5a}
+  .btn-reset{background:#ffb3ab;color:#5a0f0f}
+  .btn-row button:hover,.btn-row a:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.3)}
+
+  .foot-nav{text-align:center;margin:40px 0;font-size:.95rem}
+  .foot-nav a{margin:0 10px;font-weight:600}
+  footer.page{background:#0b2c25;color:#bfe3d8;text-align:center;padding:26px 20px;font-size:.88rem}
+
+  @media(max-width:640px){.hero h1{font-size:1.6rem}.arab{font-size:1.35rem}}
+  @media print{
+    nav,.hero-btns,.btn-row,.no-print,.status{display:none!important}
+    body{background:#fff}
+    .hero{background:#fff;color:#000;padding:20px}
+    .hero p{color:#333}
+    .ujian{background:#fff;color:#000;border:2px solid #000}
+    .ujian h2{color:#000}
+    .field,.soal{background:#f2f2f2}
+    .field label,.soal .q{color:#000}
+    .opsi{color:#000}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <div class="brand">📘 IPA <span>ABI Center</span></div>
+    <div class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="index.html#respon">Respon</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <span class="badge">Bab 4 — Tekanan dalam Kehidupan • Pertemuan 13</span>
+  <h1>Hukum Pascal</h1>
+  <p>Mendalami Hukum Pascal — dari penemuan Blaise Pascal abad ke-17 hingga aplikasi modern seperti dongkrak hidrolik, rem cakram, alat berat, dan mesin press yang menggerakkan peradaban industri.</p>
+  <div class="hero-btns">
+    <a class="btn-back" href="index.html">← Kembali ke Daftar Bab</a>
+    <a class="btn-start" href="#pendahuluan">Mulai Membaca</a>
+    <a class="btn-next" href="14.html">Pertemuan Berikutnya →</a>
+  </div>
+</header>
+
+<div class="container">
+
+<section id="pendahuluan">
+  <h2>Pendahuluan</h2>
+  <p>Pada Pertemuan 12, Anda telah mengenal sekilas tentang Hukum Pascal saat mempelajari tekanan pada zat cair. Sekarang, di Pertemuan 13 ini, kita akan <strong>mendalami Hukum Pascal secara komprehensif</strong> — dari sejarah penemuannya, rumus matematisnya, keuntungan mekanik yang dihasilkannya, hingga aplikasi-aplikasi canggih dalam teknologi modern.</p>
+  <p><strong>Blaise Pascal</strong> (1623–1662) adalah seorang matematikawan, fisikawan, dan filsuf Prancis yang pada tahun 1647 melakukan serangkaian eksperimen dengan zat cair dalam ruang tertutup. Ia menemukan bahwa ketika tekanan diberikan pada zat cair dalam wadah tertutup, tekanan tersebut diteruskan ke <em>setiap bagian zat cair dan dinding wadah</em> dengan besar yang sama. Penemuan revolusioner ini kemudian dikenal sebagai <strong>Hukum Pascal</strong>.</p>
+  <p>Mengapa Hukum Pascal begitu penting? Karena hukum ini memungkinkan kita <strong>"memperbesar" gaya</strong> dengan mudah. Dengan gaya kecil dari tangan manusia, kita dapat mengangkat mobil seberat 2 ton, menghentikan kereta berkecepatan 100 km/jam, atau menekan logam menjadi bentuk yang diinginkan. Inilah yang disebut <strong>keuntungan mekanik</strong> — kemampuan alat untuk melipatgandakan gaya input menjadi gaya output yang jauh lebih besar.</p>
+  <p>Dalam kehidupan sehari-hari, Hukum Pascal hadir di mana-mana: rem hidrolik pada mobil dan motor yang Anda tumpangi, dongkrak di bengkel yang mengangkat mobil untuk ganti ban, alat berat (ekskavator, bulldozer) yang membangun jalan dan gedung, mesin press di pabrik yang membentuk logam, hingga kursi gigi di dokter yang dapat dinaik-turunkan dengan lembut. Semua ini bekerja berdasarkan prinsip yang sama: tekanan diteruskan sama besar ke segala arah.</p>
+  <p>Secara spiritual, Hukum Pascal mengajarkan kita tentang <strong>keadilan distribusi</strong> — tekanan yang diberikan pada satu titik diteruskan secara adil ke semua titik lain tanpa berkurang. Ini adalah metafora indah tentang bagaimana kebaikan, ilmu, dan berkah seharusnya didistribusikan: merata, adil, dan tanpa pilih kasih. Al-Qur'an pun mengajarkan: <em>"Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa."</em> (QS. Al-Maidah: 2).</p>
+  <p>Dalam pertemuan ini, Anda akan mempelajari: bunyi Hukum Pascal, persamaan matematisnya, konsep keuntungan mekanik, aplikasi dalam teknologi (dongkrak hidrolik, rem hidrolik, alat berat, mesin press), sistem hidrolik kompleks, serta eksperimen sederhana untuk membuktikan hukum ini. Pemahaman ini akan menjadi fondasi bagi materi tekanan pada zat gas (Pertemuan 14) dan tekanan pada makhluk hidup (Pertemuan 15).</p>
+
+  <div class="box video">
+    <h4>🎬 Video: Hukum Pascal dan Aplikasi Teknologi Hidrolik</h4>
+    <p>Simak video ini untuk melihat demonstrasi Hukum Pascal dengan suntikan, cara kerja dongkrak hidrolik, sistem rem cakram pada mobil, dan alat berat yang menggunakan prinsip hidrolik.</p>
+    <p class="sumber">Sumber: YouTube / Kanal Pendidikan IPA &amp; Teknik</p>
+  </div>
+
+  <div class="box key">
+    <h4>🔑 Konsep Kunci</h4>
+    <p><strong>Hukum Pascal:</strong> tekanan yang diberikan pada zat cair dalam ruang tertutup diteruskan ke segala arah dengan sama besar.</p>
+    <p><strong>Persamaan Hukum Pascal:</strong> P₁ = P₂ → F₁/A₁ = F₂/A₂</p>
+    <p><strong>Keuntungan Mekanik (KM):</strong> perbandingan gaya output terhadap gaya input. KM = F₂/F₁ = A₂/A₁</p>
+    <p><strong>Sistem hidrolik:</strong> sistem yang menggunakan zat cair (biasanya minyak hidrolik) untuk mentransmisikan gaya dan gerakan.</p>
+    <p><strong>Fluida kerja:</strong> zat cair yang digunakan dalam sistem hidrolik (minyak hidrolik, air, oli).</p>
+  </div>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 1: Blaise Pascal dan Eksperimen "Pascal's Barrel" (1647)</h4>
+    <p>Untuk membuktikan hukumnya, Blaise Pascal melakukan eksperimen dramatis yang dikenal sebagai <strong>"Pascal's Barrel"</strong> (Tong Pascal). Ia mengambil sebuah tong kayu yang kuat, mengisi penuh dengan air, lalu menutup rapat. Di bagian atas tong, ia memasang pipa panjang dan sempit (diameter kecil) setinggi 10 meter.</p>
+    <p>Ketika Pascal menuangkan air ke dalam pipa hingga penuh, tekanan di dalam pipa menjadi sangat besar (karena tinggi kolom air 10 m). Menurut Hukum Pascal, tekanan besar ini diteruskan ke <em>seluruh bagian tong</em>. Hasilnya: tong kayu yang kuat itu <strong>pecah berantakan</strong>! Hanya dengan sedikit air di pipa sempit, Pascal mampu menghancurkan tong besar.</p>
+    <p>Eksperimen ini membuktikan bahwa tekanan tidak bergantung pada volume zat cair, tetapi pada <em>tinggi kolom</em> dan <em>luas penampang</em>. Inilah dasar dari dongkrak hidrolik modern: gaya kecil pada luas kecil menghasilkan tekanan besar yang diteruskan ke luas besar, menghasilkan gaya output yang sangat besar.</p>
+    <p class="hasil">Pembelajaran: Hukum Pascal memungkinkan "penggandaan gaya" melalui perbedaan luas penampang. Ini adalah prinsip fundamental dalam rekayasa hidrolik modern.</p>
+  </div>
+
+  <div class="box refleksi">
+    <h4>💭 Refleksi untuk Peserta Didik</h4>
+    <p>Perhatikan firman Allah: <em>"Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan pelanggaran."</em> (QS. Al-Maidah: 2). Hukum Pascal mengajarkan bahwa tekanan yang diberikan di satu titik diteruskan ke semua titik lain — seperti kebaikan yang kita lakukan di satu tempat, dampaknya terasa di banyak tempat lain. Seorang guru yang mengajar dengan ikhlas di kelas kecil, dampaknya terasa di ratusan siswa yang tersebar di berbagai tempat. Inilah "Hukum Pascal sosial" — kebaikan yang didistribusikan merata.</p>
+  </div>
+</section>
+
+<section id="sub1">
+  <h2>13.1 Bunyi Hukum Pascal dan Persamaan Matematis</h2>
+
+  <p><strong>Hukum Pascal</strong> ditemukan oleh <strong>Blaise Pascal</strong> (1623–1662), ilmuwan Prancis yang juga dikenal sebagai penemu mesin hitung mekanis pertama (Pascaline) dan kontributor teori probabilitas.</p>
+
+  <div class="box key">
+    <h4>📜 Bunyi Hukum Pascal</h4>
+    <p style="text-align:center;font-size:1.1rem;font-weight:700;color:var(--primary-dark)"><em>"Tekanan yang diberikan pada zat cair dalam ruang tertutup diteruskan ke segala arah dengan sama besar."</em></p>
+  </div>
+
+  <h3>13.1.1 Syarat Berlaku Hukum Pascal</h3>
+  <p>Hukum Pascal hanya berlaku jika memenuhi syarat-syarat berikut:</p>
+  <ul>
+    <li><strong>Zat cair dalam ruang tertutup:</strong> wadah harus tertutup rapat agar tekanan tidak bocor ke luar.</li>
+    <li><strong>Zat cair tidak dapat dimampatkan (inkompresibel):</strong> volume zat cair tidak berubah saat diberi tekanan (berbeda dengan gas yang kompresibel).</li>
+    <li><strong>Sistem dalam keadaan setimbang:</strong> tidak ada aliran zat cair yang signifikan saat tekanan diberikan.</li>
+  </ul>
+
+  <h3>13.1.2 Persamaan Matematis Hukum Pascal</h3>
+  <p>Jika dua penampang berbeda luasnya (A₁ dan A₂) dihubungkan oleh zat cair dalam ruang tertutup, maka tekanan di kedua penampang sama besar:</p>
+  <div class="formula">P₁ = P₂ &nbsp;&nbsp;&nbsp; → &nbsp;&nbsp;&nbsp; F₁/A₁ = F₂/A₂</div>
+  <p>dengan:</p>
+  <ul>
+    <li><em>F₁</em> = gaya pada penampang kecil (N)</li>
+    <li><em>A₁</em> = luas penampang kecil (m²)</li>
+    <li><em>F₂</em> = gaya pada penampang besar (N)</li>
+    <li><em>A₂</em> = luas penampang besar (m²)</li>
+  </ul>
+
+  <p>Dari persamaan ini, kita dapat mencari gaya output (F₂) jika gaya input (F₁) dan luas kedua penampang diketahui:</p>
+  <div class="formula">F₂ = F₁ × (A₂/A₁)</div>
+
+  <h3>Contoh Soal dan Pembahasan</h3>
+  <p><strong>Contoh 1.</strong> Sebuah dongkrak hidrolik memiliki penampang kecil dengan luas 5 cm² dan penampang besar dengan luas 200 cm². Jika gaya 100 N diberikan pada penampang kecil, berapakah gaya yang dihasilkan pada penampang besar?</p>
+  <p><em>Diketahui:</em> A₁ = 5 cm²; A₂ = 200 cm²; F₁ = 100 N. &nbsp; <em>Jawab:</em> F₂ = F₁ × (A₂/A₁) = 100 × (200/5) = 100 × 40 = <strong>4.000 N</strong>. Gaya 100 N diperbesar menjadi 4.000 N — 40 kali lipat!</p>
+
+  <p><strong>Contoh 2.</strong> Sebuah mobil dengan berat 16.000 N akan diangkat dengan dongkrak hidrolik. Jika luas penampang besar 400 cm² dan luas penampang kecil 10 cm², berapakah gaya minimum yang harus diberikan pada penampang kecil?</p>
+  <p><em>Jawab:</em> F₁ = F₂ × (A₁/A₂) = 16.000 × (10/400) = 16.000 × 0,025 = <strong>400 N</strong>. Hanya dengan gaya 400 N (setara mengangkat beban 40 kg), mobil seberat 16.000 N dapat diangkat!</p>
+
+  <p><strong>Contoh 3 (kontekstual).</strong> Seorang mekanik menggunakan dongkrak hidrolik untuk mengangkat motor (berat 2.000 N). Jika ia memberikan gaya 50 N pada penampang kecil, berapakah perbandingan luas penampang besar terhadap kecil yang diperlukan?</p>
+  <p><em>Jawab:</em> A₂/A₁ = F₂/F₁ = 2.000/50 = <strong>40</strong>. Luas penampang besar harus 40 kali lebih besar dari penampang kecil.</p>
+
+  <div class="box tip">
+    <h4>💡 Tips Mengingat Persamaan Hukum Pascal</h4>
+    <ul>
+      <li>Ingat: <strong>"F berbanding lurus dengan A"</strong> — gaya besar butuh luas besar, gaya kecil cukup dengan luas kecil.</li>
+      <li>Gunakan analogi: seperti jungkat-jungkit — anak kecil (gaya kecil) dapat mengangkat anak besar (gaya besar) jika duduk lebih jauh dari titik tumpuh (luas besar).</li>
+      <li>Selalu konversi satuan luas ke m² sebelum menghitung: 1 cm² = 0,0001 m².</li>
+    </ul>
+  </div>
+</section>
+
+<section id="sub2">
+  <h2>13.2 Keuntungan Mekanik (Mechanical Advantage)</h2>
+
+  <p><strong>Keuntungan Mekanik (KM)</strong> adalah perbandingan antara gaya output (gaya yang dihasilkan) dengan gaya input (gaya yang diberikan). KM menunjukkan seberapa besar alat dapat "memperbesar" gaya.</p>
+
+  <div class="formula">KM = F₂/F₁ = A₂/A₁</div>
+
+  <p>Semakin besar KM, semakin besar gaya output yang dihasilkan dari gaya input yang sama. Namun, ada <strong>trade-off</strong>: gaya output yang besar harus "membayar" dengan <em>jarak tempuh yang lebih pendek</em>. Ini sesuai dengan <strong>Hukum Kekekalan Energi</strong> — energi tidak dapat diciptakan, hanya diubah bentuknya.</p>
+
+  <h3>13.2.1 Hubungan Gaya dan Jarak</h3>
+  <p>Dalam sistem hidrolik, berlaku:</p>
+  <div class="formula">F₁ × d₁ = F₂ × d₂</div>
+  <p>dengan: <em>d₁</em> = jarak tempuh penampang kecil (m), <em>d₂</em> = jarak tempuh penampang besar (m).</p>
+  <p>Artinya: jika gaya output (F₂) lebih besar dari gaya input (F₁), maka jarak tempuh output (d₂) akan <em>lebih pendek</em> dari jarak input (d₁). Inilah sebabnya dongkrak hidrolik memerlukan <strong>manyakan pompa</strong> (gerakan bolak-balik) untuk mengangkat beban tinggi — setiap pompa hanya mengangkat beban sedikit, tetapi dengan gaya besar.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Perbandingan Luas (A₂/A₁)</th><th>Keuntungan Mekanik</th><th>Gaya Output (jika F₁ = 100 N)</th><th>Jarak Output (jika d₁ = 10 cm)</th></tr>
+    <tr><td>10</td><td>10</td><td>1.000 N</td><td>1 cm</td></tr>
+    <tr><td>20</td><td>20</td><td>2.000 N</td><td>0,5 cm</td></tr>
+    <tr><td>50</td><td>50</td><td>5.000 N</td><td>0,2 cm</td></tr>
+    <tr><td>100</td><td>100</td><td>10.000 N</td><td>0,1 cm</td></tr>
+  </table>
+  </div>
+
+  <h3>Contoh Soal Keuntungan Mekanik</h3>
+  <p><strong>Contoh 4.</strong> Sebuah dongkrak hidrolik memiliki KM = 25. Jika gaya input 80 N, berapakah gaya output? Jika penampang kecil bergerak 20 cm, berapa jarak tempuh penampang besar?</p>
+  <p><em>Jawab:</em> F₂ = KM × F₁ = 25 × 80 = <strong>2.000 N</strong>. &nbsp; d₂ = d₁/KM = 20/25 = <strong>0,8 cm</strong>.</p>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 2: Dongkrak Hidrolik di Bengkel</h4>
+    <p>Di sebuah bengkel, mekanik menggunakan dongkrak hidrolik untuk mengangkat mobil sedan (berat 12.000 N). Dongkrak memiliki penampang kecil diameter 2 cm dan penampang besar diameter 20 cm.</p>
+    <p><em>Perhitungan:</em> A₁ = π × 1² = 3,14 cm²; A₂ = π × 10² = 314 cm². KM = A₂/A₁ = 314/3,14 = <strong>100</strong>. Gaya input yang dibutuhkan: F₁ = F₂/KM = 12.000/100 = <strong>120 N</strong> (setara mengangkat beban 12 kg).</p>
+    <p>Namun, untuk mengangkat mobil setinggi 20 cm, penampang kecil harus bergerak: d₁ = d₂ × KM = 20 × 100 = <strong>2.000 cm = 20 m</strong>! Inilah sebabnya dongkrak hidrolik memerlukan <em>pompa bolak-balik</em> — setiap pompa mengangkat mobil sedikit saja (misal 0,5 cm), tetapi setelah 40 kali pompa, mobil terangkat 20 cm.</p>
+    <p class="hasil">Pembelajaran: Keuntungan mekanik yang besar memerlukan trade-off jarak. Inilah prinsip "tidak ada makan siang gratis" dalam fisika — energi selalu kekal.</p>
+  </div>
+</section>
+
+<section id="sub3">
+  <h2>13.3 Aplikasi Hukum Pascal dalam Teknologi</h2>
+
+  <p>Hukum Pascal adalah salah satu hukum fisika yang paling banyak diaplikasikan dalam teknologi modern. Berikut adalah aplikasi-aplikasi utamanya:</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Aplikasi</th><th>Prinsip Kerja</th><th>Keuntungan Mekanik</th><th>Contoh Penggunaan</th></tr>
+    <tr><td><strong>Dongkrak hidrolik</strong></td><td>Gaya kecil pada penampang kecil → tekanan → gaya besar pada penampang besar</td><td>20–100</td><td>Mengangkat mobil di bengkel, mengganti ban di jalan</td></tr>
+    <tr><td><strong>Rem hidrolik (cakram)</strong></td><td>Tekanan dari pedal rem diteruskan melalui minyak rem ke kaliper di setiap roda</td><td>5–20</td><td>Rem mobil, motor, sepeda gunung, pesawat</td></tr>
+    <tr><td><strong>Alat pengangkat mobil (car lift)</strong></td><td>Kompresor memberikan tekanan pada minyak hidrolik untuk mengangkat mobil</td><td>50–200</td><td>Bengkel modern, tempat cuci mobil</td></tr>
+    <tr><td><strong>Mesin press hidrolik</strong></td><td>Tekanan tinggi untuk menekan, mencetak, atau membentuk logam</td><td>100–1.000</td><td>Pabrik otomotif, pembuatan koin, stamping logam</td></tr>
+    <tr><td><strong>Alat berat (ekskavator, bulldozer)</strong></td><td>Silinder hidrolik menggerakkan lengan, bucket, dan blade</td><td>10–50</td><td>Konstruksi, pertambangan, pertanian</td></tr>
+    <tr><td><strong>Kursi gigi (dental chair)</strong></td><td>Pompa hidrolik menaikkan/menurunkan kursi dengan lembut</td><td>5–15</td><td>Klinik gigi, salon kecantikan</td></tr>
+    <tr><td><strong>Pompa hidrolik pesawat</strong></td><td>Menggerakkan landing gear, flap, dan rem pesawat</td><td>20–100</td><td>Pesawat terbang komersial</td></tr>
+    <tr><td><strong>Suntikan medis</strong></td><td>Tekanan pada plunger diteruskan ke jarum untuk menyemprotkan obat</td><td>1–5</td><td>Injeksi obat, vaksin, anestesi</td></tr>
+  </table>
+  </div>
+
+  <h3>13.3.1 Cara Kerja Dongkrak Hidrolik</h3>
+  <ol>
+    <li>Gaya input (F₁) diberikan pada penampang kecil (A₁) melalui tuas pompa.</li>
+    <li>Tekanan P = F₁/A₁ terbentuk di dalam silinder kecil.</li>
+    <li>Menurut Hukum Pascal, tekanan P diteruskan ke silinder besar (A₂).</li>
+    <li>Gaya output F₂ = P × A₂ = F₁ × (A₂/A₁) dihasilkan di silinder besar.</li>
+    <li>Beban (mobil, mesin) terangkat oleh gaya F₂.</li>
+    <li>Katup pelepas dibuka untuk menurunkan beban secara terkontrol.</li>
+  </ol>
+
+  <h3>13.3.2 Cara Kerja Rem Hidrolik (Cakram)</h3>
+  <ol>
+    <li>Pengemudi menginjak pedal rem → gaya F₁ pada master silinder (A₁ kecil).</li>
+    <li>Tekanan P = F₁/A₁ terbentuk di dalam minyak rem.</li>
+    <li>Tekanan diteruskan melalui pipa rem ke kaliper rem di setiap roda (A₂ besar).</li>
+    <li>Gaya F₂ = P × A₂ menekan kampas rem ke cakram.</li>
+    <li>Gesekan antara kampas dan cakram memperlambat/menghentikan roda.</li>
+    <li>Keunggulan: pengereman <em>merata</em> di semua roda, gaya pedal ringan, respons cepat.</li>
+  </ol>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 3: Alat Berat Ekskavator — Raksasa Hidrolik</h4>
+    <p>Ekskavator (alat gali) adalah contoh sempurna aplikasi Hukum Pascal dalam skala besar. Lengan ekskavator digerakkan oleh <strong>silinder hidrolik</strong> — tabung berisi minyak hidrolik dengan piston di dalamnya. Ketika pompa hidrolik (yang digerakkan mesin diesel) memberikan tekanan tinggi (hingga 200 bar = 20.000.000 Pa!), piston terdorong dan lengan ekskavator bergerak.</p>
+    <p>Dengan tekanan 200 bar dan piston berdiameter 10 cm (luas ≈ 0,00785 m²), gaya yang dihasilkan adalah: F = P × A = 20.000.000 × 0,00785 = <strong>157.000 N ≈ 16 ton</strong>! Inilah sebabnya ekskavator dapat mengangkat batu besar, menggali tanah keras, dan merobohkan bangunan dengan mudah.</p>
+    <p class="hasil">Pembelajaran: Hukum Pascal memungkinkan mesin kecil (pompa) menghasilkan gaya raksasa (16 ton) melalui tekanan hidrolik. Ini adalah tulang punggung industri konstruksi modern.</p>
+  </div>
+</section>
+
+<section id="sub4">
+  <h2>13.4 Sistem Hidrolik Kompleks</h2>
+
+  <p>Dalam aplikasi industri, sistem hidrolik tidak sesederhana dua silinder yang dihubungkan. Sistem hidrolik modern terdiri dari beberapa komponen yang bekerja bersama:</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Komponen</th><th>Fungsi</th><th>Analogi</th></tr>
+    <tr><td><strong>Pompa hidrolik</strong></td><td>Mengubah energi mekanik (dari motor/mesin) menjadi energi hidrolik (tekanan)</td><td>"Jantung" sistem — memompa fluida</td></tr>
+    <tr><td><strong>Fluida kerja (minyak hidrolik)</strong></td><td>Medium penyalur tekanan; juga melumasi dan mendinginkan sistem</td><td>"Darah" sistem</td></tr>
+    <tr><td><strong>Katup kontrol</strong></td><td>Mengatur arah, tekanan, dan laju aliran fluida</td><td>"Katup jantung" — mengatur aliran</td></tr>
+    <tr><td><strong>Silinder hidrolik (aktuator)</strong></td><td>Mengubah energi hidrolik kembali menjadi energi mekanik (gerakan lurus)</td><td>"Otot" sistem</td></tr>
+    <tr><td><strong>Motor hidrolik</strong></td><td>Mengubah energi hidrolik menjadi gerakan putar</td><td>"Otot putar" — untuk roda, konveyor</td></tr>
+    <tr><td><strong>Reservoir (tangki)</strong></td><td>Menyimpan fluida kerja dan mendinginkannya</td><td>"Paru-paru" — tempat istirahat fluida</td></tr>
+    <tr><td><strong>Filter</strong></td><td>Menyaring kotoran dari fluida</td><td>"Ginjal" — menyaring kotoran</td></tr>
+  </table>
+  </div>
+
+  <h3>13.4.1 Jenis-Jenis Rangkaian Hidrolik</h3>
+  <ul>
+    <li><strong>Rangkaian terbuka (open circuit):</strong> fluida kembali ke reservoir setelah melalui aktuator. Umum pada alat berat.</li>
+    <li><strong>Rangkaian tertutup (closed circuit):</strong> fluida bersirkulasi terus-menerus antara pompa dan motor hidrolik. Umum pada transmisi hidrolik.</li>
+    <li><strong>Rangkaian seri:</strong> beberapa aktuator dihubungkan berurutan — tekanan sama,流量 berbeda.</li>
+    <li><strong>Rangkaian paralel:</strong> beberapa aktuator dihubungkan sejajar — tekanan sama, dapat bekerja bersamaan.</li>
+  </ul>
+
+  <div class="box tip">
+    <h4>💡 Mengapa Minyak Hidrolik, Bukan Air?</h4>
+    <p>Meskipun air juga zat cair, sistem hidrolik industri menggunakan <strong>minyak hidrolik</strong> karena:</p>
+    <ul>
+      <li><strong>Tidak menyebabkan karat</strong> — air menyebabkan korosi pada komponen logam.</li>
+      <li><strong>Titik didih tinggi</strong> — minyak tidak mendidih pada suhu operasi (air mendidih di 100°C).</li>
+      <li><strong>Titik beku rendah</strong> — minyak tidak membeku di suhu dingin (air membeku di 0°C).</li>
+      <li><strong>Pelumasan</strong> — minyak melumasi komponen yang bergerak, mengurangi gesekan.</li>
+      <li><strong>Stabilitas kimia</strong> — minyak tidak mudah terurai atau tumbuh bakteri.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="sub5">
+  <h2>13.5 Perbandingan Hukum Pascal dengan Prinsip Fisika Lain</h2>
+
+  <p>Untuk memahami Hukum Pascal secara utuh, penting untuk membandingkannya dengan prinsip-prinsip fisika lain yang terkait dengan tekanan dan fluida:</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Aspek</th><th>Hukum Pascal</th><th>Tekanan Hidrostatis</th><th>Hukum Archimedes</th><th>Hukum Bernoulli</th></tr>
+    <tr><td>Fokus</td><td>Penyaluran tekanan dalam ruang tertutup</td><td>Tekanan akibat berat zat cair</td><td>Gaya apung pada benda tercelup</td><td>Hubungan tekanan-kecepatan fluida mengalir</td></tr>
+    <tr><td>Rumus</td><td>F₁/A₁ = F₂/A₂</td><td>P = ρgh</td><td>F<sub>a</sub> = ρ<sub>cair</sub> × g × V<sub>tercelup</sub></td><td>P + ½ρv² + ρgh = konstan</td></tr>
+    <tr><td>Kondisi</td><td>Zat cair dalam ruang tertutup</td><td>Zat cair diam (statis)</td><td>Benda tercelup dalam zat cair</td><td>Fluida mengalir (dinamis)</td></tr>
+    <tr><td>Aplikasi</td><td>Dongkrak, rem hidrolik</td><td>Bendungan, kapal selam</td><td>Kapal, balon udara, hidrometer</td><td>Sayap pesawat, venturimeter</td></tr>
+    <tr><td>Penemu</td><td>Blaise Pascal (1647)</td><td>Simon Stevin (1586)</td><td>Archimedes (250 SM)</td><td>Daniel Bernoulli (1738)</td></tr>
+  </table>
+  </div>
+
+  <div class="box tip">
+    <h4>💡 Cara Membedakan Kapan Menggunakan Hukum Pascal</h4>
+    <ul>
+      <li>Gunakan <strong>Hukum Pascal</strong> jika soal melibatkan: dua penampang berbeda, dongkrak, rem hidrolik, alat pengangkat, atau "tekanan diteruskan".</li>
+      <li>Gunakan <strong>Tekanan Hidrostatis</strong> jika soal melibatkan: kedalaman, bendungan, penyelam, tekanan di dasar bejana.</li>
+      <li>Gunakan <strong>Hukum Archimedes</strong> jika soal melibatkan: benda terapung/melayang/tenggelam, gaya apung, kapal.</li>
+      <li>Gunakan <strong>Hukum Bernoulli</strong> jika soal melibatkan: fluida mengalir, kecepatan, sayap pesawat, venturimeter.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="sub6">
+  <h2>13.6 Hukum Pascal dalam Kehidupan Sehari-hari dan Tanda Kebesaran Allah</h2>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Bidang</th><th>Aplikasi Hukum Pascal</th><th>Dampak dalam Kehidupan</th></tr>
+    <tr><td>Transportasi</td><td>Rem hidrolik, power steering, suspensi</td><td>Kendaraan lebih aman, nyaman, dan mudah dikendalikan</td></tr>
+    <tr><td>Konstruksi</td><td>Ekskavator, bulldozer, crane hidrolik</td><td>Pembangunan infrastruktur lebih cepat dan efisien</td></tr>
+    <tr><td>Manufaktur</td><td>Mesin press, stamping, injection molding</td><td>Produksi massal barang-barang logam dan plastik</td></tr>
+    <tr><td>Kedokteran</td><td>Kursi gigi, meja operasi, alat injeksi</td><td>Prosedur medis lebih presisi dan nyaman</td></tr>
+    <tr><td>Penerbangan</td><td>Landing gear, flap, rem pesawat</td><td>Penerbangan lebih aman dan terkendali</td></tr>
+    <tr><td>Pertanian</td><td>Traktor, alat panen hidrolik</td><td>Mekanisasi pertanian, efisiensi tenaga kerja</td></tr>
+    <tr><td>Rumah tangga</td><td>Dongkrak mobil, kursi kantor hidrolik</td><td>Kemudahan perawatan kendaraan dan kenyamanan kerja</td></tr>
+  </table>
+  </div>
+
+  <div class="box dalil">
+    <h4>🕌 Ayat Al-Qur'an tentang Keadilan dan Distribusi</h4>
+    <div class="arab">يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنْفُسِكُمْ</div>
+    <p class="translit">"Yā ayyuhallażīna āmanū kūnū qawwāmīna bil-qisṭi syuhadā'a lillāhi wa lau 'alā anfusikum."</p>
+    <p><em>"Wahai orang-orang yang beriman! Jadilah kamu orang yang benar-benar penegak keadilan, menjadi saksi karena Allah biarpun terhadap dirimu sendiri."</em> — QS. An-Nisa [4]: 135</p>
+    <p>Hukum Pascal mengajarkan tentang <strong>distribusi tekanan yang adil</strong> — tekanan yang diberikan di satu titik diteruskan secara merata ke semua titik lain tanpa pilih kasih. Ini adalah metafora fisika tentang keadilan: kebaikan, ilmu, dan berkah seharusnya didistribusikan secara adil kepada semua orang, tidak hanya kepada segelintir pihak.</p>
+
+    <div class="arab">وَأَنْ لَيْسَ لِلْإِنْسَانِ إِلَّا مَا سَعَىٰ</div>
+    <p><em>"Dan bahwasanya seorang manusia tiada memperoleh selain apa yang telah diusahakannya."</em> — QS. An-Najm [53]: 39</p>
+    <p>Dalam sistem hidrolik, gaya output yang besar hanya dapat diperoleh jika kita memberikan gaya input — tidak ada "makan siang gratis". Ini selaras dengan prinsip Islam bahwa hasil hanya diperoleh melalui usaha (ikhtiar). Dongkrak hidrolik memudahkan kita mengangkat mobil, tetapi kita tetap harus memompa — tidak ada hasil tanpa usaha.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4>📜 Hadits tentang Tolong-Menolong dan Distribusi Kebaikan</h4>
+    <p>مَثَلُ الْمُؤْمِنِينَ فِي تَوَادِّهِمْ وَتَرَاحُمِهِمْ وَتَعَاطُفِهِمْ مَثَلُ الْجَسَدِ إِذَا اشْتَكَى مِنْهُ عُضْوٌ تَدَاعَى لَهُ سَائِرُ الْجَسَدِ بِالسَّهَرِ وَالْحُمَّى</p>
+    <p><em>"Perumpamaan orang-orang mukmin dalam hal saling mencintai, mengasihi, dan menyayangi adalah seperti satu tubuh. Apabila satu anggota tubuh sakit, maka seluruh tubuh akan ikut merasakan sakit dengan tidak bisa tidur dan demam."</em> — HR. Muslim no. 2586</p>
+    <p>Hadits ini menggambarkan konsep yang sangat mirip dengan Hukum Pascal: "tekanan" (rasa sakit) di satu anggota tubuh "diteruskan" ke seluruh tubuh. Inilah keindahan ciptaan Allah — sistem tubuh manusia bekerja seperti sistem hidrolik yang sempurna, mendistribusikan sinyal dan respons secara merata ke seluruh bagian.</p>
+  </div>
+</section>
+
+<section id="sub7">
+  <h2>13.7 Eksperimen Sederhana: Membuktikan Hukum Pascal</h2>
+
+  <h3>Percobaan 1 — Dongkrak Hidrolik Sederhana dengan Dua Suntikan</h3>
+  <p><strong>Alat & Bahan:</strong> 2 suntikan plastik berbeda ukuran (5 mL dan 20 mL), selang plastik transparan, air berwarna (beri pewarna makanan), beban (buku tebal atau batu), penggaris.</p>
+  <ol>
+    <li>Hubungkan kedua suntikan dengan selang plastik. Pastikan sambungan rapat (bisa dililit lakban).</li>
+    <li>Isi sistem dengan air berwarna hingga tidak ada gelembung udara.</li>
+    <li>Letakkan beban (buku) di atas suntikan besar (20 mL) — ini adalah "mobil" yang akan diangkat.</li>
+    <li>Tekan suntikan kecil (5 mL) dengan jari. Amati: beban terangkat!</li>
+    <li>Ukur gaya yang dibutuhkan (bisa ditimbang dengan neraca pegas) dan bandingkan dengan berat beban.</li>
+    <li>Hitung keuntungan mekanik: KM = A₂/A₁ = (diameter besar/diameter kecil)².</li>
+    <li><strong>Kesimpulan:</strong> Hukum Pascal bekerja! Gaya kecil pada penampang kecil diperbesar menjadi gaya besar pada penampang besar.</li>
+  </ol>
+
+  <h3>Percobaan 2 — "Pascal's Barrel" Mini</h3>
+  <p><strong>Alat & Bahan:</strong> balon karet, selang plastik panjang (2 meter), corong, air, ember.</p>
+  <ol>
+    <li>Pasangkan selang panjang pada mulut balon (ikat rapat dengan karet gelang).</li>
+    <li>Letakkan balon di atas meja, letakkan buku tebal di atas balon.</li>
+    <li>Naikkan ujung selang lainnya setinggi mungkin (bisa di tangga atau jendela lantai 2).</li>
+    <li>Tuang air perlahan melalui corong di ujung selang yang tinggi.</li>
+    <li>Amati: balon mengembang dan mengangkat buku! Hanya dengan sedikit air di selang sempit, balon besar dapat mengangkat beban.</li>
+    <li><strong>Kesimpulan:</strong> tekanan dari kolom air tinggi diteruskan ke seluruh balon — ini adalah versi mini dari "Pascal's Barrel".</li>
+  </ol>
+
+  <h3>Percobaan 3 — Mengukur Keuntungan Mekanik</h3>
+  <p><strong>Alat & Bahan:</strong> 2 suntikan (10 mL dan 50 mL), selang, air, neraca pegas, penggaris, beban standar (misal 500 g).</p>
+  <ol>
+    <li>Rakit sistem seperti Percobaan 1.</li>
+    <li>Letakkan beban 500 g di atas suntikan besar.</li>
+    <li>Gunakan neraca pegas untuk mengukur gaya yang dibutuhkan di suntikan kecil untuk mengangkat beban.</li>
+    <li>Hitung KM eksperimental: KM = berat beban / gaya input.</li>
+    <li>Bandingkan dengan KM teoretis: KM = A₂/A₁.</li>
+    <li><strong>Kesimpulan:</strong> KM eksperimental biasanya sedikit lebih kecil dari teoretis karena gesekan dan kebocoran — ini adalah "efisiensi" sistem hidrolik.</li>
+  </ol>
+
+  <div class="box warn">
+    <h4>⚠️ Kesalahan yang Sering Terjadi</h4>
+    <ul>
+      <li>Menganggap Hukum Pascal berlaku untuk zat cair dalam wadah terbuka — padahal hanya berlaku untuk wadah <em>tertutup</em>.</li>
+      <li>Lupa mengonversi satuan luas: cm² harus diubah ke m² (1 cm² = 0,0001 m²) sebelum menghitung tekanan.</li>
+      <li>Mengabaikan gesekan dalam perhitungan — dalam sistem nyata, ada kehilangan energi akibat gesekan pipa dan seal.</li>
+      <li>Menganggap gaya output bisa lebih besar tanpa batas — padahal dibatasi oleh kekuatan material (silinder bisa pecah jika tekanan terlalu tinggi).</li>
+      <li>Tidak memperhatikan adanya gelembung udara dalam sistem — udara dapat dimampatkan sehingga mengurangi efisiensi.</li>
+      <li>Menggunakan air sebagai fluida kerja pada sistem jangka panjang — air menyebabkan karat; gunakan minyak hidrolik.</li>
+      <li>Tidak memperhatikan keselamatan saat eksperimen dengan tekanan tinggi — sistem bisa meledak jika tekanan melebihi kapasitas!</li>
+      <li>Mengabaikan trade-off jarak — gaya besar selalu "membayar" dengan jarak tempuh yang lebih pendek.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Kesimpulan</h2>
+  <ol>
+    <li><strong>Hukum Pascal</strong> ditemukan oleh Blaise Pascal (1647): tekanan yang diberikan pada zat cair dalam ruang tertutup diteruskan ke segala arah dengan sama besar.</li>
+    <li>Persamaan Hukum Pascal: <em>P₁ = P₂ → F₁/A₁ = F₂/A₂</em>. Dari sini dapat diturunkan: F₂ = F₁ × (A₂/A₁).</li>
+    <li><strong>Keuntungan Mekanik (KM)</strong> = F₂/F₁ = A₂/A₁. Semakin besar perbandingan luas, semakin besar gaya output. Namun, ada trade-off: jarak output lebih pendek dari jarak input (F₁ × d₁ = F₂ × d₂).</li>
+    <li>Aplikasi Hukum Pascal: dongkrak hidrolik, rem hidrolik (cakram), alat pengangkat mobil, mesin press, alat berat (ekskavator, bulldozer), kursi gigi, pompa hidrolik pesawat, dan suntikan medis.</li>
+    <li>Sistem hidrolik kompleks terdiri dari: pompa, fluida kerja (minyak hidrolik), katup kontrol, silinder/motor hidrolik, reservoir, dan filter.</li>
+    <li>Hukum Pascal berbeda dengan tekanan hidrostatis (P = ρgh), Hukum Archimedes (gaya apung), dan Hukum Bernoulli (fluida mengalir) — masing-masing memiliki kondisi dan aplikasi tersendiri.</li>
+    <li>Al-Qur'an mengajarkan keadilan distribusi (QS. An-Nisa: 135) dan usaha untuk hasil (QS. An-Najm: 39) — selaras dengan prinsip Hukum Pascal tentang distribusi tekanan yang adil dan hubungan usaha-hasil. Hadits tentang "satu tubuh" (HR. Muslim: 2586) juga mencerminkan prinsip distribusi sinyal seperti sistem hidrolik.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Daftar Pustaka</h2>
+  <ol>
+    <li>Al-Qur'an al-Karim. QS. An-Nisa [4]: 135; QS. An-Najm [53]: 39; QS. Al-Maidah [5]: 2.</li>
+    <li>Imam Muslim ibn al-Hajjaj. <em>Shahih Muslim</em>, Kitab al-Birr wa al-Shilah, no. 2586.</li>
+    <li>Kanginan, M. (2017). <em>Ilmu Pengetahuan Alam SMP/MTs Kelas VIII</em>. Jakarta: Erlangga.</li>
+    <li>Giancoli, D. C. (2014). <em>Physics: Principles with Applications</em> (7th ed.). Boston: Pearson.</li>
+    <li>Halliday, D., Resnick, R., &amp; Walker, J. (2014). <em>Fundamentals of Physics</em> (10th ed.). Hoboken: Wiley.</li>
+    <li>Hewitt, P. G. (2010). <em>Conceptual Physics</em> (11th ed.). San Francisco: Pearson.</li>
+    <li>Merritt, H. E. (1967). <em>Hydraulic Control Systems</em>. New York: Wiley.</li>
+    <li>Pascal, B. (1663). <em>Traité de l'équilibre des liqueurs</em> (Treatise on the Equilibrium of Liquids). Paris.</li>
+    <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2022). <em>Buku Panduan Guru Ilmu Pengetahuan Alam untuk SMP/MTs Kelas VIII</em>. Jakarta: Pusat Kurikulum dan Perbukuan.</li>
+    <li>Hasanah, U. (2026). <em>Ilmu Pengetahuan Alam: Getaran, Gelombang, Bunyi, Cahaya, Bumi, Cuaca, dan Tekanan</em>. Batusangkar: SMP IT ABI Center.</li>
+  </ol>
+</section>
+
+<div class="foot-nav">
+  <a href="index.html">← Kembali ke Daftar Bab</a> |
+  <a href="#top">↑ Ke Atas</a> |
+  <a href="14.html">Pertemuan 14: Tekanan pada Zat Gas →</a>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<div class="ujian" id="ujian">
+  <h2>📋 Uji Formatif 13: Hukum Pascal</h2>
+  <div class="meta">
+    📝 <strong>Bagian A:</strong> Pilihan Ganda (10 soal × skor 10 = 100) &nbsp;•&nbsp; ✍️ <strong>Bagian B:</strong> Essay (5 soal × skor 20 = 100)<br>
+    📚 <strong>Materi:</strong> Bunyi Hukum Pascal, persamaan F₁/A₁ = F₂/A₂, keuntungan mekanik, aplikasi dongkrak & rem hidrolik, sistem hidrolik<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </div>
+
+  <form id="formUjian" action="https://formsubmit.co/uswatun.hasanah92679@guru.smp.belajar.id" method="POST">
+    <input type="hidden" name="_subject" id="fSubject" value="">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="Mata Pelajaran" value="IPA — Pertemuan 13: Hukum Pascal">
+    <input type="hidden" name="Skor Bagian A (PG)" id="fSkorPG" value="">
+    <input type="hidden" name="Status Bagian B (Essay)" value="Menunggu penilaian guru">
+    <input type="hidden" name="Waktu Kirim" id="fWaktuKirim" value="">
+    <input type="hidden" name="Rangkuman Jawaban PG" id="fRangkumanPG" value="">
+
+    <div class="field"><label>📋 Data Siswa</label></div>
+    <div class="field"><label>Nama Lengkap *</label><input type="text" name="Nama Lengkap" id="dNama" placeholder="Contoh: Aisyah Nur Ramadhani" required></div>
+    <div class="field"><label>NIS / NISN *</label><input type="text" name="NIS/NISN" id="dNis" placeholder="Nomor induk siswa" required></div>
+    <div class="field"><label>No. Absen</label><input type="number" name="No. Absen" id="dAbsen" min="1" placeholder="Contoh: 12"></div>
+    <div class="field"><label>Kelas *</label>
+      <select name="Kelas" id="dKelas" required>
+        <option value="">— Pilih Kelas —</option>
+        <option value="VII">VII (Tujuh)</option>
+        <option value="VIII" selected>VIII (Delapan)</option>
+        <option value="IX">IX (Sembilan)</option>
+      </select>
+    </div>
+    <div class="field"><label>Semester *</label>
+      <select name="Semester" id="dSem" required>
+        <option value="">— Pilih Semester —</option>
+        <option value="Ganjil">Ganjil</option>
+        <option value="Genap">Genap</option>
+      </select>
+    </div>
+    <div class="field"><label>📅 Tanggal Ujian *</label><input type="date" name="Tanggal Ujian" id="dTanggal" required></div>
+    <div class="field"><label>Sekolah</label><input type="text" name="Sekolah" value="SMP IT ABI Center" readonly></div>
+
+    <div class="field"><label>📋 Bagian A — Pilihan Ganda (pilih satu jawaban tiap soal)</label></div>
+
+    <div class="soal"><div class="q">1. Hukum Pascal ditemukan oleh ilmuwan Prancis bernama...</div>
+      <label class="opsi"><input type="radio" name="Soal 1" value="a"><span>a. Blaise Pascal</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="b"><span>b. Isaac Newton</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="c"><span>c. Archimedes</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="d"><span>d. Daniel Bernoulli</span></label></div>
+
+    <div class="soal"><div class="q">2. Persamaan Hukum Pascal yang benar adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 2" value="a"><span>a. F₁/A₁ = F₂/A₂</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="b"><span>b. P = ρ × g × h</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="c"><span>c. F = m × g</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="d"><span>d. P = F × A</span></label></div>
+
+    <div class="soal"><div class="q">3. Sebuah dongkrak hidrolik memiliki penampang kecil 10 cm² dan penampang besar 500 cm². Jika gaya 40 N diberikan pada penampang kecil, berapakah gaya output yang dihasilkan?</div>
+      <label class="opsi"><input type="radio" name="Soal 3" value="a"><span>a. 400 N</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="b"><span>b. 1.000 N</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="c"><span>c. 2.000 N</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="d"><span>d. 20.000 N</span></label></div>
+
+    <div class="soal"><div class="q">4. Berikut ini yang merupakan aplikasi Hukum Pascal adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 4" value="a"><span>a. Balon udara panas</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="b"><span>b. Kapal selam</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="c"><span>c. Dongkrak hidrolik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="d"><span>d. Termometer raksa</span></label></div>
+
+    <div class="soal"><div class="q">5. Keuntungan Mekanik (KM) dari sistem hidrolik dengan A₁ = 5 cm² dan A₂ = 250 cm² adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 5" value="a"><span>a. 5</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="b"><span>b. 25</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="c"><span>c. 50</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="d"><span>d. 250</span></label></div>
+
+    <div class="soal"><div class="q">6. Hukum Pascal hanya berlaku untuk...</div>
+      <label class="opsi"><input type="radio" name="Soal 6" value="a"><span>a. Zat cair dalam ruang tertutup</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="b"><span>b. Zat cair dalam ruang terbuka</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="c"><span>c. Gas dalam ruang terbuka</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="d"><span>d. Zat padat</span></label></div>
+
+    <div class="soal"><div class="q">7. Sebuah mobil dengan berat 10.000 N diangkat dengan dongkrak hidrolik. Jika KM = 100, berapakah gaya input minimum yang diperlukan?</div>
+      <label class="opsi"><input type="radio" name="Soal 7" value="a"><span>a. 10 N</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="b"><span>b. 100 N</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="c"><span>c. 1.000 N</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="d"><span>d. 10.000 N</span></label></div>
+
+    <div class="soal"><div class="q">7. Mengapa sistem hidrolik menggunakan minyak hidrolik, bukan air?</div>
+      <label class="opsi"><input type="radio" name="Soal 8" value="a"><span>a. Karena air lebih mahal daripada minyak</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="b"><span>b. Karena minyak tidak menyebabkan karat, memiliki titik didih tinggi, dan melumasi komponen</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="c"><span>c. Karena air tidak dapat mengalir dalam pipa</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="d"><span>d. Karena minyak lebih ringan dari air</span></label></div>
+
+    <div class="soal"><div class="q">9. Dalam sistem rem hidrolik mobil, komponen yang menerima tekanan dari pedal rem dan meneruskannya ke kaliper rem adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 9" value="a"><span>a. Cakram rem</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="b"><span>b. Master silinder dan minyak rem</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="c"><span>c. Kampas rem</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="d"><span>d. Roda gigi transmisi</span></label></div>
+
+    <div class="soal"><div class="q">10. Jika penampang kecil dongkrak bergerak 50 cm dan KM = 25, berapakah jarak tempuh penampang besar (beban terangkat)?</div>
+      <label class="opsi"><input type="radio" name="Soal 10" value="a"><span>a. 0,5 cm</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="b"><span>b. 1 cm</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="c"><span>c. 2 cm</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="d"><span>d. 25 cm</span></label></div>
+
+    <div class="field"><label>✍️ Bagian B — Essay (jawab dengan uraian sendiri)</label></div>
+
+    <div class="soal"><div class="q">1. Jelaskan bunyi Hukum Pascal dan tuliskan persamaan matematisnya! Sebutkan syarat-syarat agar Hukum Pascal berlaku dan jelaskan mengapa zat cair harus dalam ruang tertutup!</div>
+      <textarea name="Essay 1" id="e1" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">2. Sebuah dongkrak hidrolik memiliki penampang kecil dengan diameter 4 cm dan penampang besar dengan diameter 40 cm. Jika mobil dengan berat 20.000 N akan diangkat, hitunglah: (a) keuntungan mekanik, (b) gaya input minimum yang diperlukan, dan (c) jarak tempuh penampang kecil jika mobil harus diangkat setinggi 20 cm!</div>
+      <textarea name="Essay 2" id="e2" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">3. Jelaskan cara kerja rem hidrolik (cakram) pada mobil! Mengapa rem hidrolik lebih unggul daripada rem mekanik? Sebutkan minimal 3 keunggulan rem hidrolik!</div>
+      <textarea name="Essay 3" id="e3" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">4. Bandingkan Hukum Pascal dengan tekanan hidrostatis, Hukum Archimedes, dan Hukum Bernoulli! Kapan kita menggunakan masing-masing hukum tersebut? Berikan satu contoh soal untuk masing-masing hukum!</div>
+      <textarea name="Essay 4" id="e4" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">5. Renungkan QS. An-Nisa ayat 135 tentang keadilan dan HR. Muslim no. 2586 tentang "satu tubuh"! Bagaimana pemahaman Anda tentang Hukum Pascal (distribusi tekanan yang adil) dapat dikaitkan dengan konsep keadilan sosial dan tolong-menolong dalam Islam? Berikan minimal 2 contoh konkret bagaimana prinsip "distribusi merata" dapat diterapkan dalam kehidupan sehari-hari!</div>
+      <textarea name="Essay 5" id="e5" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="status" id="statusMsg"></div>
+
+    <div class="hasil-box" id="hasilBox">
+      <div style="font-weight:700;color:var(--primary-dark)">📊 Hasil Uji Formatif</div>
+      <div class="big" id="skorPG">0</div>
+      <div id="skorDetail">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru</div>
+    </div>
+
+    <div class="btn-row no-print">
+      <button type="button" class="btn-submit" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn-pdf" onclick="window.print()">📥 UNDUH PDF LENGKAP (Cetak/Simpan PDF)</button>
+      <button type="button" class="btn-score" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn-mail" onclick="kirimEmailGuru()">✉️ KIRIM EMAIL GURU</button>
+      <button type="button" class="btn-reset" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+  </form>
+</div>
+
+</div><!-- /container -->
+
+<footer class="page">
+  © 2026 Uswatun Hasanah, S.Pd., Gr — SMP IT ABI Center<br>
+  📧 <a href="mailto:uswatun.hasanah92679@guru.smp.belajar.id" style="color:var(--accent)">uswatun.hasanah92679@guru.smp.belajar.id</a>
+</footer>
+
+<script>
+/* ============================================================
+   FUNGSI UJI FORMATIF — HUKUM PASCAL
+   ============================================================ */
+const KUNCI = { "Soal 1":"a","Soal 2":"a","Soal 3":"c","Soal 4":"c","Soal 5":"c",
+                "Soal 6":"a","Soal 7":"b","Soal 8":"b","Soal 9":"b","Soal 10":"c" };
+const form = document.getElementById('formUjian');
+
+function tampilkanStatus(msg){
+  const s = document.getElementById('statusMsg');
+  s.textContent = msg; s.style.display = 'block';
+  s.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function hitungSkor(){
+  let benar = 0, rangkuman = [];
+  for (const q in KUNCI){
+    const sel = form.querySelector('input[name="'+q+'"]:checked');
+    const val = sel ? sel.value : '(kosong)';
+    if (sel && sel.value === KUNCI[q]) benar++;
+    rangkuman.push(q.replace('Soal ','') + ':' + val);
+  }
+  return { skor: benar * 10, rangkuman: rangkuman.join(' | ') };
+}
+
+function kirimJawaban(){
+  const nama = document.getElementById('dNama').value.trim();
+  const nis  = document.getElementById('dNis').value.trim();
+  const kelas= document.getElementById('dKelas').value;
+  const sem  = document.getElementById('dSem').value;
+  const tgl  = document.getElementById('dTanggal').value;
+  if(!nama || !nis || !kelas || !sem || !tgl){
+    tampilkanStatus('⚠️ Mohon lengkapi semua data siswa (Nama, NIS/NISN, Kelas, Semester, Tanggal Ujian) terlebih dahulu!'); return;
+  }
+  for (const q in KUNCI){
+    if (!form.querySelector('input[name="'+q+'"]:checked')){
+      tampilkanStatus('⚠️ Soal pilihan ganda nomor ' + q.replace('Soal ','') + ' belum dijawab!'); return;
+    }
+  }
+  for (let i=1;i<=5;i++){
+    if (!document.getElementById('e'+i).value.trim()){
+      tampilkanStatus('⚠️ Essay nomor ' + i + ' belum dijawab! Mohon isi semua 5 soal essay.'); return;
+    }
+  }
+  const { skor, rangkuman } = hitungSkor();
+  document.getElementById('skorPG').textContent = skor;
+  document.getElementById('skorDetail').textContent =
+    'Bagian A (PG): ' + skor + '/100 | Bagian B (Essay): dinilai oleh guru';
+  document.getElementById('hasilBox').scrollIntoView({behavior:'smooth'});
+
+  document.getElementById('fSkorPG').value = skor + '/100';
+  document.getElementById('fRangkumanPG').value = rangkuman;
+  document.getElementById('fWaktuKirim').value = new Date().toLocaleString('id-ID');
+  document.getElementById('fSubject').value =
+    'Hasil Uji Formatif 13 - Hukum Pascal | ' + nama + ' (Kelas ' + kelas + ') | Skor PG: ' + skor + '/100';
+
+  try { localStorage.setItem('ujf13_hukum_pascal', JSON.stringify({nama:nama, skor:skor})); } catch(e){}
+  setTimeout(()=> form.submit(), 1200);
+}
+
+function unduhSkor(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const tgl = document.getElementById('dTanggal').value || '-';
+  const isi =
+'==============================================\n' +
+' HASIL UJI FORMATIF 13 — HUKUM PASCAL\n' +
+' Buku: ILMU PENGETAHUAN ALAM — SMP IT ABI Center\n' +
+'==============================================\n' +
+' Nama        : ' + nama + '\n' +
+' Kelas       : ' + kelas + '\n' +
+' Tanggal     : ' + tgl + '\n' +
+'----------------------------------------------\n' +
+' Bagian A (PG)     : ' + skor + ' / 100\n' +
+' Bagian B (Essay)  : dinilai oleh guru\n' +
+'----------------------------------------------\n' +
+' Catatan: Skor PG dihitung otomatis dari 10 soal.\n' +
+' Nilai akhir = (PG + Essay) / 2\n' +
+'==============================================\n';
+  const blob = new Blob([isi], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'Skor-Uji-Formatif-13-HukumPascal.txt';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+function kirimEmailGuru(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const body =
+    'Assalamu\'alaikum Wr. Wb.%0D%0A%0D%0A' +
+    'Yth. Ibu Uswatun Hasanah, S.Pd., Gr%0D%0A%0D%0A' +
+    'Berikut hasil Uji Formatif 13 (Hukum Pascal):%0D%0A%0D%0A' +
+    'Nama   : ' + encodeURIComponent(nama) + '%0D%0A' +
+    'Kelas  : ' + kelas + '%0D%0A' +
+    'Skor PG: ' + skor + '/100%0D%0A%0D%0A' +
+    'Jawaban lengkap telah dikirim melalui form uji formatif.%0D%0A%0D%0A' +
+    'Wassalamu\'alaikum Wr. Wb.';
+  window.location.href = 'mailto:uswatun.hasanah92679@guru.smp.belajar.id?subject=' +
+    encodeURIComponent('Hasil Uji Formatif 13 - Hukum Pascal - ' + nama) + '&body=' + body;
+}
+
+function mulaiUlang(){
+  if (confirm('Yakin ingin mengosongkan semua jawaban dan memulai ulang ujian?')){
+    form.reset();
+    document.getElementById('skorPG').textContent = '0';
+    document.getElementById('skorDetail').textContent = 'Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru';
+    document.getElementById('statusMsg').style.display = 'none';
+    document.getElementById('ujian').scrollIntoView({behavior:'smooth'});
+  }
+}
+
+window.addEventListener('DOMContentLoaded', ()=>{
+  document.getElementById('dTanggal').valueAsDate = new Date();
+  try {
+    const last = JSON.parse(localStorage.getItem('ujf13_hukum_pascal') || 'null');
+    if (last && last.skor !== undefined){
+      document.getElementById('skorDetail').textContent =
+        'Bagian A (PG): ' + last.skor + '/100 | Bagian B (Essay): dinilai oleh guru (percobaan ' + (last.nama||'-') + ' lalu)';
+    }
+  } catch(e){}
+});
+</script>
+
+</body>
+</html>

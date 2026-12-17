@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="id" id="top">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 16: Ujian Akhir Semester — ILMU PENGETAHUAN ALAM | Uswatun Hasanah, S.Pd., Gr</title>
+<meta name="description" content="Ujian Akhir Semester (UAS) IPA Kelas VIII — Mencakup Getaran, Gelombang, Bunyi, Cahaya, Senyawa, Bumi, Gempa, Cuaca, dan Tekanan.">
+<style>
+  :root{--primary:#0e7c66;--primary-dark:#0a5a4a;--ink:#14312a;--accent:#f2a541;--bg:#f6faf8;--card:#fff;--line:#dce9e4;--soft:#eef6f2}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+  img{max-width:100%}
+  a{text-decoration:none;color:var(--primary)}
+  .container{max-width:960px;margin:0 auto;padding:0 20px}
+  section{margin-bottom:44px}
+  h2{color:var(--primary-dark);font-size:1.6rem;margin-bottom:14px;border-bottom:3px solid var(--accent);display:inline-block;padding-bottom:6px}
+  h3{color:var(--primary);font-size:1.25rem;margin:26px 0 10px}
+  h4{color:var(--primary-dark);margin:18px 0 8px}
+  p{margin-bottom:12px;text-align:justify}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+
+  nav{position:sticky;top:0;z-index:50;background:var(--primary-dark);box-shadow:0 2px 10px rgba(0,0,0,.2)}
+  .nav-in{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 20px}
+  .brand{color:#fff;font-weight:700}
+  .brand span{color:var(--accent)}
+  .nav-links{display:flex;flex-wrap:wrap;gap:4px}
+  .nav-links a{color:#dff0ea;padding:7px 12px;border-radius:8px;font-size:.9rem}
+  .nav-links a:hover{background:rgba(255,255,255,.15)}
+
+  .hero{background:linear-gradient(135deg,#7f1d1d,#b91c1c,#dc2626);color:#fff;padding:56px 20px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--accent);color:#3a2405;font-weight:700;padding:6px 18px;border-radius:20px;margin-bottom:14px}
+  .hero h1{font-size:2.3rem;margin-bottom:10px}
+  .hero p{max-width:680px;margin:0 auto 22px;color:#fee2e2}
+  .hero-btns a{display:inline-block;margin:5px 6px;padding:12px 22px;border-radius:10px;font-weight:700;transition:.25s}
+  .btn-back{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn-start{background:var(--accent);color:#3a2405}
+  .btn-next{background:#fff;color:#7f1d1d}
+  .hero-btns a:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+
+  .box{border-radius:12px;padding:20px 24px;margin:22px 0;border-left:6px solid var(--primary);background:var(--card);box-shadow:0 4px 14px rgba(0,0,0,.05)}
+  .box.key{border-left-color:var(--primary-dark);background:#e7f4ef}
+  .box.warn{border-left-color:#c0392b;background:#fdeeec}
+  .box.tip{border-left-color:#2e8b57;background:#ecf7f0}
+  .box h4{margin-top:0}
+
+  .tbl-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.06);font-size:.93rem}
+  th{background:var(--primary-dark);color:#fff;padding:11px 14px;text-align:left}
+  td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#f4faf7}
+  tr:last-child td{border-bottom:none}
+
+  .ujian{background:#7f1d1d;border-radius:18px;color:#fff;padding:34px 26px;margin-top:50px}
+  .ujian h2{color:#fff;border-color:var(--accent)}
+  .ujian .meta{background:rgba(255,255,255,.1);border-radius:10px;padding:12px 16px;font-size:.9rem;margin-bottom:20px}
+  .field{background:rgba(255,255,255,.07);border-radius:10px;padding:12px 16px;margin-bottom:14px}
+  .field label{display:block;font-weight:700;margin-bottom:6px;font-size:.92rem}
+  .field input,.field select,.field textarea{width:100%;padding:11px 13px;border:none;border-radius:8px;font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink)}
+  .field textarea{min-height:90px;resize:vertical}
+  .soal{background:rgba(255,255,255,.07);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+  .soal .q{font-weight:700;margin-bottom:10px}
+  .opsi{display:block;padding:8px 12px;margin:5px 0;border-radius:8px;cursor:pointer;transition:.2s;background:rgba(255,255,255,.06)}
+  .opsi:hover{background:rgba(255,255,255,.18)}
+  .opsi input{margin-right:10px;accent-color:var(--accent)}
+  .opsi input:checked + span{color:var(--accent);font-weight:700}
+  .opsi-bs{display:flex;gap:10px;margin-top:8px}
+  .opsi-bs label{flex:1;background:rgba(255,255,255,.06);padding:10px;border-radius:8px;text-align:center;cursor:pointer}
+  .opsi-bs input{display:none}
+  .opsi-bs input:checked + span{color:var(--accent);font-weight:700}
+  .opsi-bs label:has(input:checked){background:rgba(255,255,255,.18)}
+  .jodoh-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0;align-items:center}
+  .jodoh-row .kiri{background:rgba(255,255,255,.1);padding:10px;border-radius:8px;font-weight:600}
+  .jodoh-row select{width:100%;padding:10px;border-radius:8px;border:none;font-family:inherit}
+  .status{display:none;background:#ffe9e9;color:#8a1f1f;border-radius:10px;padding:12px 16px;margin:14px 0;font-weight:600}
+  .hasil-box{background:#fff;color:var(--ink);border-radius:12px;padding:22px;text-align:center;margin:18px 0}
+  .hasil-box .big{font-size:2.6rem;font-weight:800;color:var(--primary)}
+  .hasil-box .detail{margin-top:10px;font-size:.95rem}
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+  .btn-row button,.btn-row a{border:none;cursor:pointer;padding:13px 20px;border-radius:10px;font-weight:700;font-size:.92rem;transition:.2s;display:inline-block}
+  .btn-submit{background:var(--accent);color:#3a2405}
+  .btn-pdf{background:#fff;color:var(--primary-dark)}
+  .btn-score{background:#dff0ea;color:var(--primary-dark)}
+  .btn-mail{background:#cfe8ff;color:#0a3a5a}
+  .btn-reset{background:#ffb3ab;color:#5a0f0f}
+  .btn-row button:hover,.btn-row a:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.3)}
+
+  .foot-nav{text-align:center;margin:40px 0;font-size:.95rem}
+  .foot-nav a{margin:0 10px;font-weight:600}
+  footer.page{background:#0b2c25;color:#bfe3d8;text-align:center;padding:26px 20px;font-size:.88rem}
+
+  @media(max-width:640px){.hero h1{font-size:1.6rem}.jodoh-row{grid-template-columns:1fr}}
+  @media print{
+    nav,.hero-btns,.btn-row,.no-print,.status{display:none!important}
+    body{background:#fff}
+    .hero{background:#fff;color:#000;padding:20px}
+    .hero p{color:#333}
+    .ujian{background:#fff;color:#000;border:2px solid #000}
+    .ujian h2{color:#000}
+    .field,.soal{background:#f2f2f2}
+    .field label,.soal .q{color:#000}
+    .opsi{color:#000}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <div class="brand">📘 IPA <span>ABI Center</span></div>
+    <div class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="index.html#respon">Respon</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <span class="badge">🎓 UJIAN AKHIR SEMESTER • Bab 1–4 (Pertemuan 1–15)</span>
+  <h1>Ujian Akhir Semester (UAS)</h1>
+  <p>Mencakup seluruh materi: Getaran, Gelombang, Bunyi, Pemantulan Bunyi, Cahaya, Senyawa & Campuran, Struktur Bumi, Gempa Bumi, Cuaca, Tekanan Zat Padat, Tekanan Zat Cair, Hukum Pascal, Tekanan Zat Gas, dan Tekanan pada Makhluk Hidup. Kerjakan dengan teliti dan jujur!</p>
+  <div class="hero-btns">
+    <a class="btn-back" href="index.html">← Kembali ke Daftar Bab</a>
+    <a class="btn-start" href="#ujian">Mulai Mengerjakan</a>
+  </div>
+</header>
+
+<div class="container">
+
+<section id="petunjuk">
+  <h2>Petunjuk Pengerjaan</h2>
+  <div class="box key">
+    <h4>📋 Struktur Ujian</h4>
+    <table>
+      <tr><th>Bagian</th><th>Jumlah Soal</th><th>Bobot per Soal</th><th>Total Skor</th></tr>
+      <tr><td>A. Pilihan Ganda (PG)</td><td>25</td><td>2</td><td>50</td></tr>
+      <tr><td>B. Pilihan Ganda Kompleks (PGK)</td><td>10</td><td>2</td><td>20</td></tr>
+      <tr><td>C. Benar / Salah (B/S)</td><td>5</td><td>4</td><td>20</td></tr>
+      <tr><td>D. Menjodohkan</td><td>5 pasang</td><td>2</td><td>10</td></tr>
+      <tr><th colspan="3" style="text-align:right">TOTAL SKOR MAKSIMUM</th><th>100</th></tr>
+    </table>
+  </div>
+  <div class="box warn">
+    <h4>⚠️ Aturan Penting</h4>
+    <ul>
+      <li>Isi <strong>semua data siswa</strong> sebelum mengerjakan soal.</li>
+      <li><strong>Pilihan Ganda:</strong> pilih SATU jawaban paling tepat.</li>
+      <li><strong>Pilihan Ganda Kompleks:</strong> pilih SEMUA jawaban yang benar (bisa lebih dari satu). Skor penuh hanya jika semua jawaban benar tercentang dan tidak ada yang salah tercentang.</li>
+      <li><strong>Benar/Salah:</strong> pilih satu opsi untuk setiap pernyataan.</li>
+      <li><strong>Menjodohkan:</strong> pilih pasangan yang tepat dari dropdown di sebelah kanan.</li>
+      <li><strong>Essay:</strong> jawab dengan uraian sendiri, jelas, dan lengkap.</li>
+      <li>Waktu pengerjaan: <strong>120 menit</strong>.</li>
+      <li>Kerjakan dengan jujur. Keberkahan ilmu terletak pada kejujuran.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= UJIAN ================= -->
+<div class="ujian" id="ujian">
+  <h2>📝 UJIAN AKHIR SEMESTER — ILMU PENGETAHUAN ALAM</h2>
+  <div class="meta">
+    📚 <strong>Cakupan Materi:</strong> Pertemuan 1–15 (Bab 1: Getaran, Gelombang, Bunyi; Bab 2: Cahaya, Senyawa & Campuran; Bab 3: Bumi, Gempa, Cuaca; Bab 4: Tekanan Zat Padat, Cair, Gas, Makhluk Hidup)<br>
+    ⏱️ <strong>Alokasi Waktu:</strong> 120 menit &nbsp;•&nbsp; 📊 <strong>Total Skor:</strong> 100<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </div>
+
+  <form id="formUjian" action="https://formsubmit.co/uswatun.hasanah92679@guru.smp.belajar.id" method="POST">
+    <input type="hidden" name="_subject" id="fSubject" value="">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="Jenis Ujian" value="Ujian Akhir Semester (UAS)">
+    <input type="hidden" name="Mata Pelajaran" value="IPA — Kelas VIII">
+    <input type="hidden" name="Skor Bagian A (PG)" id="fSkorA" value="">
+    <input type="hidden" name="Skor Bagian B (PGK)" id="fSkorB" value="">
+    <input type="hidden" name="Skor Bagian C (B/S)" id="fSkorC" value="">
+    <input type="hidden" name="Skor Bagian D (Menjodohkan)" id="fSkorD" value="">
+    <input type="hidden" name="TOTAL SKOR" id="fTotal" value="">
+    <input type="hidden" name="Waktu Kirim" id="fWaktuKirim" value="">
+
+    <div class="field"><label>📋 Data Siswa</label></div>
+    <div class="field"><label>Nama Lengkap *</label><input type="text" name="Nama Lengkap" id="dNama" placeholder="Contoh: Aisyah Nur Ramadhani" required></div>
+    <div class="field"><label>NIS / NISN *</label><input type="text" name="NIS/NISN" id="dNis" placeholder="Nomor induk siswa" required></div>
+    <div class="field"><label>No. Absen</label><input type="number" name="No. Absen" id="dAbsen" min="1" placeholder="Contoh: 12"></div>
+    <div class="field"><label>Kelas *</label>
+      <select name="Kelas" id="dKelas" required>
+        <option value="">— Pilih Kelas —</option>
+        <option value="VII">VII (Tujuh)</option>
+        <option value="VIII" selected>VIII (Delapan)</option>
+        <option value="IX">IX (Sembilan)</option>
+      </select>
+    </div>
+    <div class="field"><label>Semester *</label>
+      <select name="Semester" id="dSem" required>
+        <option value="">— Pilih Semester —</option>
+        <option value="Ganjil">Ganjil</option>
+        <option value="Genap">Genap</option>
+      </select>
+    </div>
+    <div class="field"><label>📅 Tanggal Ujian *</label><input type="date" name="Tanggal Ujian" id="dTanggal" required></div>
+    <div class="field"><label>Sekolah</label><input type="text" name="Sekolah" value="SMP IT ABI Center" readonly></div>
+
+    <!-- ================= BAGIAN A: PILIHAN GANDA ================= -->
+    <div class="field"><label>📋 BAGIAN A — PILIHAN GANDA (25 soal × 2 poin = 50 poin)<br><small>Pilih SATU jawaban paling tepat untuk setiap soal.</small></label></div>
+
+    <div class="soal"><div class="q">1. [Pertemuan 1] Sebuah bandul berayun 30 kali dalam waktu 10 sekon. Frekuensi getaran bandul tersebut adalah...</div>
+      <label class="opsi"><input type="radio" name="A1" value="a"><span>a. 0,33 Hz</span></label>
+      <label class="opsi"><input type="radio" name="A1" value="b"><span>b. 3 Hz</span></label>
+      <label class="opsi"><input type="radio" name="A1" value="c"><span>c. 30 Hz</span></label>
+      <label class="opsi"><input type="radio" name="A1" value="d"><span>d. 300 Hz</span></label></div>
+
+    <div class="soal"><div class="q">2. [Pertemuan 1] Periode sebuah getaran adalah 0,04 sekon. Frekuensi getaran tersebut adalah...</div>
+      <label class="opsi"><input type="radio" name="A2" value="a"><span>a. 0,04 Hz</span></label>
+      <label class="opsi"><input type="radio" name="A2" value="b"><span>b. 4 Hz</span></label>
+      <label class="opsi"><input type="radio" name="A2" value="c"><span>c. 25 Hz</span></label>
+      <label class="opsi"><input type="radio" name="A2" value="d"><span>d. 250 Hz</span></label></div>
+
+    <div class="soal"><div class="q">3. [Pertemuan 2] Gelombang yang arah getarnya sejajar dengan arah rambatnya disebut...</div>
+      <label class="opsi"><input type="radio" name="A3" value="a"><span>a. Gelombang transversal</span></label>
+      <label class="opsi"><input type="radio" name="A3" value="b"><span>b. Gelombang longitudinal</span></label>
+      <label class="opsi"><input type="radio" name="A3" value="c"><span>c. Gelombang elektromagnetik</span></label>
+      <label class="opsi"><input type="radio" name="A3" value="d"><span>d. Gelombang mekanik</span></label></div>
+
+    <div class="soal"><div class="q">4. [Pertemuan 2] Sebuah gelombang memiliki panjang gelombang 4 m dan frekuensi 10 Hz. Cepat rambat gelombang tersebut adalah...</div>
+      <label class="opsi"><input type="radio" name="A4" value="a"><span>a. 2,5 m/s</span></label>
+      <label class="opsi"><input type="radio" name="A4" value="b"><span>b. 14 m/s</span></label>
+      <label class="opsi"><input type="radio" name="A4" value="c"><span>c. 40 m/s</span></label>
+      <label class="opsi"><input type="radio" name="A4" value="d"><span>d. 0,4 m/s</span></label></div>
+
+    <div class="soal"><div class="q">5. [Pertemuan 3] Bunyi dengan frekuensi di bawah 20 Hz disebut...</div>
+      <label class="opsi"><input type="radio" name="A5" value="a"><span>a. Audiosonik</span></label>
+      <label class="opsi"><input type="radio" name="A5" value="b"><span>b. Ultrasonik</span></label>
+      <label class="opsi"><input type="radio" name="A5" value="c"><span>c. Infrasonik</span></label>
+      <label class="opsi"><input type="radio" name="A5" value="d"><span>d. Supersonik</span></label></div>
+
+    <div class="soal"><div class="q">6. [Pertemuan 3] Bunyi TIDAK dapat merambat melalui...</div>
+      <label class="opsi"><input type="radio" name="A6" value="a"><span>a. Udara</span></label>
+      <label class="opsi"><input type="radio" name="A6" value="b"><span>b. Air</span></label>
+      <label class="opsi"><input type="radio" name="A6" value="c"><span>c. Ruang hampa</span></label>
+      <label class="opsi"><input type="radio" name="A6" value="d"><span>d. Baja</span></label></div>
+
+    <div class="soal"><div class="q">7. [Pertemuan 4] Bunyi pantul yang terdengar <em>bersamaan</em> dengan bunyi asli sehingga bunyi asli tidak jelas disebut...</div>
+      <label class="opsi"><input type="radio" name="A7" value="a"><span>a. Gema</span></label>
+      <label class="opsi"><input type="radio" name="A7" value="b"><span>b. Gaung (kerdam)</span></label>
+      <label class="opsi"><input type="radio" name="A7" value="c"><span>c. Resonansi</span></label>
+      <label class="opsi"><input type="radio" name="A7" value="d"><span>d. Interferensi</span></label></div>
+
+    <div class="soal"><div class="q">8. [Pertemuan 4] Seorang anak berteriak di depan tebing. Gema terdengar 2 sekon setelah teriakan. Jika cepat rambat bunyi di udara 340 m/s, jarak anak ke tebing adalah...</div>
+      <label class="opsi"><input type="radio" name="A8" value="a"><span>a. 170 m</span></label>
+      <label class="opsi"><input type="radio" name="A8" value="b"><span>b. 340 m</span></label>
+      <label class="opsi"><input type="radio" name="A8" value="c"><span>c. 510 m</span></label>
+      <label class="opsi"><input type="radio" name="A8" value="d"><span>d. 680 m</span></label></div>
+
+    <div class="soal"><div class="q">9. [Pertemuan 5] Cepat rambat cahaya di ruang hampa adalah...</div>
+      <label class="opsi"><input type="radio" name="A9" value="a"><span>a. 3 × 10⁶ m/s</span></label>
+      <label class="opsi"><input type="radio" name="A9" value="b"><span>b. 3 × 10⁷ m/s</span></label>
+      <label class="opsi"><input type="radio" name="A9" value="c"><span>c. 3 × 10⁸ m/s</span></label>
+      <label class="opsi"><input type="radio" name="A9" value="d"><span>d. 3 × 10⁹ m/s</span></label></div>
+
+    <div class="soal"><div class="q">10. [Pertemuan 5] Peristiwa terurainya cahaya putih menjadi warna-warna penyusunnya disebut...</div>
+      <label class="opsi"><input type="radio" name="A10" value="a"><span>a. Refleksi</span></label>
+      <label class="opsi"><input type="radio" name="A10" value="b"><span>b. Dispersi</span></label>
+      <label class="opsi"><input type="radio" name="A10" value="c"><span>c. Refraksi</span></label>
+      <label class="opsi"><input type="radio" name="A10" value="d"><span>d. Absorpsi</span></label></div>
+
+    <div class="soal"><div class="q">11. [Pertemuan 5] Serat optik bekerja berdasarkan prinsip...</div>
+      <label class="opsi"><input type="radio" name="A11" value="a"><span>a. Pemantulan sempurna (total internal reflection)</span></label>
+      <label class="opsi"><input type="radio" name="A11" value="b"><span>b. Dispersi cahaya</span></label>
+      <label class="opsi"><input type="radio" name="A11" value="c"><span>c. Penyerapan cahaya</span></label>
+      <label class="opsi"><input type="radio" name="A11" value="d"><span>d. Difraksi cahaya</span></label></div>
+
+    <div class="soal"><div class="q">12. [Pertemuan 6] Zat tunggal yang tidak dapat diuraikan lagi menjadi zat yang lebih sederhana dengan reaksi kimia biasa disebut...</div>
+      <label class="opsi"><input type="radio" name="A12" value="a"><span>a. Senyawa</span></label>
+      <label class="opsi"><input type="radio" name="A12" value="b"><span>b. Unsur</span></label>
+      <label class="opsi"><input type="radio" name="A12" value="c"><span>c. Campuran</span></label>
+      <label class="opsi"><input type="radio" name="A12" value="d"><span>d. Larutan</span></label></div>
+
+    <div class="soal"><div class="q">13. [Pertemuan 6] Lambang unsur untuk Besi dan Emas secara berturut-turut adalah...</div>
+      <label class="opsi"><input type="radio" name="A13" value="a"><span>a. BE dan EM</span></label>
+      <label class="opsi"><input type="radio" name="A13" value="b"><span>b. Bs dan Au</span></label>
+      <label class="opsi"><input type="radio" name="A13" value="c"><span>c. Fe dan Au</span></label>
+      <label class="opsi"><input type="radio" name="A13" value="d"><span>d. Fe dan Ag</span></label></div>
+
+    <div class="soal"><div class="q">14. [Pertemuan 6] Berikut ini yang merupakan contoh campuran heterogen adalah...</div>
+      <label class="opsi"><input type="radio" name="A14" value="a"><span>a. Larutan gula</span></label>
+      <label class="opsi"><input type="radio" name="A14" value="b"><span>b. Udara</span></label>
+      <label class="opsi"><input type="radio" name="A14" value="c"><span>c. Air garam</span></label>
+      <label class="opsi"><input type="radio" name="A14" value="d"><span>d. Air dan minyak</span></label></div>
+
+    <div class="soal"><div class="q">15. [Pertemuan 8] Lapisan bumi yang paling besar volumenya (mencakup 84% volume bumi) adalah...</div>
+      <label class="opsi"><input type="radio" name="A15" value="a"><span>a. Kerak</span></label>
+      <label class="opsi"><input type="radio" name="A15" value="b"><span>b. Mantel</span></label>
+      <label class="opsi"><input type="radio" name="A15" value="c"><span>c. Inti luar</span></label>
+      <label class="opsi"><input type="radio" name="A15" value="d"><span>d. Inti dalam</span></label></div>
+
+    <div class="soal"><div class="q">16. [Pertemuan 8] Batu bara tergolong sebagai batuan sedimen...</div>
+      <label class="opsi"><input type="radio" name="A16" value="a"><span>a. Klastik</span></label>
+      <label class="opsi"><input type="radio" name="A16" value="b"><span>b. Kimiawi</span></label>
+      <label class="opsi"><input type="radio" name="A16" value="c"><span>c. Organik</span></label>
+      <label class="opsi"><input type="radio" name="A16" value="d"><span>d. Metamorf</span></label></div>
+
+    <div class="soal"><div class="q">17. [Pertemuan 9] Titik di permukaan bumi yang tepat berada di atas hiposentrum disebut...</div>
+      <label class="opsi"><input type="radio" name="A17" value="a"><span>a. Hiposentrum</span></label>
+      <label class="opsi"><input type="radio" name="A17" value="b"><span>b. Episentrum</span></label>
+      <label class="opsi"><input type="radio" name="A17" value="c"><span>c. Fokus</span></label>
+      <label class="opsi"><input type="radio" name="A17" value="d"><span>d. Patahan</span></label></div>
+
+    <div class="soal"><div class="q">18. [Pertemuan 9] Gelombang seismik yang pertama kali tiba di seismograf dan dapat merambat melalui semua medium adalah...</div>
+      <label class="opsi"><input type="radio" name="A18" value="a"><span>a. Gelombang P (Primer)</span></label>
+      <label class="opsi"><input type="radio" name="A18" value="b"><span>b. Gelombang S (Sekunder)</span></label>
+      <label class="opsi"><input type="radio" name="A18" value="c"><span>c. Gelombang permukaan</span></label>
+      <label class="opsi"><input type="radio" name="A18" value="d"><span>d. Gelombang Love</span></label></div>
+
+    <div class="soal"><div class="q">19. [Pertemuan 10] Perbedaan utama antara cuaca dan iklim terletak pada...</div>
+      <label class="opsi"><input type="radio" name="A19" value="a"><span>a. Alat ukur yang digunakan</span></label>
+      <label class="opsi"><input type="radio" name="A19" value="b"><span>b. Skala waktu dan wilayah pengamatan</span></label>
+      <label class="opsi"><input type="radio" name="A19" value="c"><span>c. Unsur-unsur yang diukur</span></label>
+      <label class="opsi"><input type="radio" name="A19" value="d"><span>d. Ilmu yang mempelajarinya</span></label></div>
+
+    <div class="soal"><div class="q">20. [Pertemuan 10] Fenomena El Nino menyebabkan kondisi berikut di Indonesia, <strong>kecuali</strong>...</div>
+      <label class="opsi"><input type="radio" name="A20" value="a"><span>a. Musim kemarau lebih panjang</span></label>
+      <label class="opsi"><input type="radio" name="A20" value="b"><span>b. Kekeringan di berbagai daerah</span></label>
+      <label class="opsi"><input type="radio" name="A20" value="c"><span>c. Curah hujan sangat tinggi dan banjir</span></label>
+      <label class="opsi"><input type="radio" name="A20" value="d"><span>d. Gagal panen di sektor pertanian</span></label></div>
+
+    <div class="soal"><div class="q">21. [Pertemuan 11] Tekanan didefinisikan sebagai...</div>
+      <label class="opsi"><input type="radio" name="A21" value="a"><span>a. Gaya yang bekerja pada benda</span></label>
+      <label class="opsi"><input type="radio" name="A21" value="b"><span>b. Gaya yang bekerja tegak lurus per satuan luas permukaan</span></label>
+      <label class="opsi"><input type="radio" name="A21" value="c"><span>c. Massa benda per satuan volume</span></label>
+      <label class="opsi"><input type="radio" name="A21" value="d"><span>d. Energi yang dibutuhkan untuk memindahkan benda</span></label></div>
+
+    <div class="soal"><div class="q">22. [Pertemuan 11] Sebuah balok dengan berat 200 N diletakkan di atas meja. Luas permukaan balok yang menyentuh meja adalah 0,5 m². Berapakah tekanan yang diberikan balok pada meja?</div>
+      <label class="opsi"><input type="radio" name="A22" value="a"><span>a. 100 Pa</span></label>
+      <label class="opsi"><input type="radio" name="A22" value="b"><span>b. 200 Pa</span></label>
+      <label class="opsi"><input type="radio" name="A22" value="c"><span>c. 400 Pa</span></label>
+      <label class="opsi"><input type="radio" name="A22" value="d"><span>d. 1.000 Pa</span></label></div>
+
+    <div class="soal"><div class="q">23. [Pertemuan 12] Seorang penyelam berada pada kedalaman 10 m di air tawar (ρ = 1.000 kg/m³, g = 10 m/s²). Berapakah tekanan hidrostatis yang dialami?</div>
+      <label class="opsi"><input type="radio" name="A23" value="a"><span>a. 1.000 Pa</span></label>
+      <label class="opsi"><input type="radio" name="A23" value="b"><span>b. 10.000 Pa</span></label>
+      <label class="opsi"><input type="radio" name="A23" value="c"><span>c. 100.000 Pa</span></label>
+      <label class="opsi"><input type="radio" name="A23" value="d"><span>d. 1.000.000 Pa</span></label></div>
+
+    <div class="soal"><div class="q">24. [Pertemuan 13] Sebuah dongkrak hidrolik memiliki penampang kecil 10 cm² dan penampang besar 500 cm². Jika gaya 40 N diberikan pada penampang kecil, berapakah gaya output yang dihasilkan?</div>
+      <label class="opsi"><input type="radio" name="A24" value="a"><span>a. 400 N</span></label>
+      <label class="opsi"><input type="radio" name="A24" value="b"><span>b. 1.000 N</span></label>
+      <label class="opsi"><input type="radio" name="A24" value="c"><span>c. 2.000 N</span></label>
+      <label class="opsi"><input type="radio" name="A24" value="d"><span>d. 20.000 N</span></label></div>
+
+    <div class="soal"><div class="q">25. [Pertemuan 14] Gas dalam ruang tertutup memiliki volume 4 liter dan tekanan 2 atm. Jika volume diperkecil menjadi 2 liter (suhu tetap), berapakah tekanan gas sekarang?</div>
+      <label class="opsi"><input type="radio" name="A25" value="a"><span>a. 1 atm</span></label>
+      <label class="opsi"><input type="radio" name="A25" value="b"><span>b. 2 atm</span></label>
+      <label class="opsi"><input type="radio" name="A25" value="c"><span>c. 4 atm</span></label>
+      <label class="opsi"><input type="radio" name="A25" value="d"><span>d. 8 atm</span></label></div>
+
+    <!-- ================= BAGIAN B: PILIHAN GANDA KOMPLEKS ================= -->
+    <div class="field"><label>📋 BAGIAN B — PILIHAN GANDA KOMPLEKS (10 soal × 2 poin = 20 poin)<br><small>Pilih SEMUA jawaban yang benar (bisa lebih dari satu). Skor penuh hanya jika SEMUA jawaban benar tercentang dan TIDAK ada jawaban salah tercentang.</small></label></div>
+
+    <div class="soal"><div class="q">26. [Pertemuan 1] Pernyataan yang BENAR tentang getaran adalah... <em>(pilih semua yang benar)</em></div>
+      <label class="opsi"><input type="checkbox" name="B26" value="a"><span>a. Getaran adalah gerak bolak-balik melalui titik setimbang</span></label>
+      <label class="opsi"><input type="checkbox" name="B26" value="b"><span>b. Amplitudo adalah simpangan terbesar dari titik setimbang</span></label>
+      <label class="opsi"><input type="checkbox" name="B26" value="c"><span>c. Periode berbanding lurus dengan frekuensi (T = f)</span></label>
+      <label class="opsi"><input type="checkbox" name="B26" value="d"><span>d. Satu getaran penuh = A → O → B → O → A</span></label></div>
+
+    <div class="soal"><div class="q">27. [Pertemuan 2] Berikut ini yang merupakan contoh gelombang transversal adalah... <em>(pilih semua yang benar)</em></div>
+      <label class="opsi"><input type="checkbox" name="B27" value="a"><span>a. Gelombang pada tali yang digetarkan naik-turun</span></label>
+      <label class="opsi"><input type="checkbox" name="B27" value="b"><span>b. Gelombang cahaya</span></label>
+      <label class="opsi"><input type="checkbox" name="B27" value="c"><span>c. Gelombang bunyi di udara</span></label>
+      <label class="opsi"><input type="checkbox" name="B27" value="d"><span>d. Gelombang pada permukaan air</span></label></div>
+
+    <div class="soal"><div class="q">28. [Pertemuan 3] Pernyataan yang BENAR tentang bunyi adalah... <em>(pilih semua yang benar)</em></div>
+      <label class="opsi"><input type="checkbox" name="B28" value="a"><span>a. Bunyi merambat paling cepat di zat padat</span></label>
+      <label class="opsi"><input type="checkbox" name="B28" value="b"><span>b. Bunyi dapat merambat di ruang hampa</span></label>
+      <label class="opsi"><input type="checkbox" name="B28" value="c"><span>c. Telinga manusia dapat mendengar frekuensi 20–20.000 Hz</span></label>
+      <label class="opsi"><input type="checkbox" name="B28" value="d"><span>d. Kelelawar menggunakan ultrasonik untuk ekolokasi</span></label></div>
+
+    <div class="soal"><div class="q">29. [Pertemuan 5] Sifat-sifat cahaya yang benar adalah... <em>(pilih semua yang benar)</em></div>
+      <label class="opsi"><input type="checkbox" name="B29" value="a"><span>a. Merambat lurus</span></label>
+      <label class="opsi"><input type="checkbox" name="B29" value="b"><span>b. Dapat dipantulkan</span></label>
+      <label class="opsi"><input type="checkbox" name="B29" value="c"><span>c. Dapat dibiaskan</span></label>
+      <label class="opsi"><input type="checkbox" name="B29" value="d"><span>d. Memerlukan medium untuk merambat</span></label></div>
+
+    <div class="soal"><div class="q">30. [Pertemuan 6] Pernyataan yang BENAR tentang senyawa adalah... <em>(pilih semua yang benar)</em></div>
+      <label class="opsi"><input type="checkbox" name="B30" value="a"><span>a. Terbentuk dari dua atau lebih unsur melalui reaksi kimia</span></label>
+      <label class="opsi"><input type="checkbox" name="B30" value="b"><span>b. Perbandingan massa unsur penyusunnya tetap</span></label>
+      <label class="opsi"><input type="checkbox" name="B30" value="c"><span>c. Sifatnya sama dengan unsur-unsur penyusunnya</span></label>
+      <label class="opsi"><input type="checkbox" name="B30" value="d"><span>d. Dapat diuraikan dengan reaksi kimia</span></label></div>
+
+    <div class="soal"><div class="q">31. [Pertemuan 8] Berikut ini yang merupakan contoh batuan beku adalah... <em>(pilih semua yang benar)</em></div>
+      <label class="opsi"><input type="checkbox" name="B31" value="a"><span>a. Granit</span></label>
+      <label class="opsi"><input type="checkbox" name="B31" value="b"><span>b. Basalt</span></label>
+      <label class="opsi"><input type="checkbox" name="B31" value="c"><span>c. Batu gamping</span></label>
+      <label class="opsi"><input type="checkbox" name="B31" value="d"><span>d. Obsidian</span></label></div>
+
+    <div class="soal"><div class="q">32. [Pertemuan 9] Berikut ini yang merupakan pemanfaatan pemantulan bunyi adalah... <em>(pilih semua yang benar)</em></div>
+      <label class="opsi"><input type="checkbox" name="B32" value="a"><span>a. Sonar untuk mengukur kedalaman laut</span></label>
+      <label class="opsi"><input type="checkbox" name="B32" value="b"><span>b. USG untuk melihat janin</span></label>
+      <label class="opsi"><input type="checkbox" name="B32" value="c"><span>c. Ekolokasi pada kelelawar</span></label>
+      <label class="opsi"><input type="checkbox" name="B32" value="d"><span>d. Pemasangan karpet di bioskop</span></label></div>
+
+    <div class="soal"><div class="q">33. [Pertemuan 11] Berikut ini yang merupakan contoh aplikasi untuk <strong>mengurangi tekanan</strong> adalah... <em>(pilih semua yang benar)</em></div>
+      <label class="opsi"><input type="checkbox" name="B33" value="a"><span>a. Pisau yang tajam</span></label>
+      <label class="opsi"><input type="checkbox" name="B33" value="b"><span>b. Sepatu salju yang lebar</span></label>
+      <label class="opsi"><input type="checkbox" name="B33" value="c"><span>c. Fondasi bangunan yang luas</span></label>
+      <label class="opsi"><input type="checkbox" name="B33" value="d"><span>d. Paku yang runcing</span></label></div>
+
+    <div class="soal"><div class="q">34. [Pertemuan 12] Berikut ini yang merupakan aplikasi Hukum Pascal adalah... <em>(pilih semua yang benar)</em></div>
+      <label class="opsi"><input type="checkbox" name="B34" value="a"><span>a. Dongkrak hidrolik</span></label>
+      <label class="opsi"><input type="checkbox" name="B34" value="b"><span>b. Rem hidrolik pada mobil</span></label>
+      <label class="opsi"><input type="checkbox" name="B34" value="c"><span>c. Kapal selam</span></label>
+      <label class="opsi"><input type="checkbox" name="B34" value="d"><span>d. Alat pengangkat mobil (car lift)</span></label></div>
+
+    <div class="soal"><div class="q">35. [Pertemuan 15] Pernyataan yang BENAR tentang tekanan pada makhluk hidup adalah... <em>(pilih semua yang benar)</em></div>
+      <label class="opsi"><input type="checkbox" name="B35" value="a"><span>a. Tekanan darah normal adalah 120/80 mmHg</span></label>
+      <label class="opsi"><input type="checkbox" name="B35" value="b"><span>b. Osmosis adalah perpindahan air melalui membran semipermeabel</span></label>
+      <label class="opsi"><input type="checkbox" name="B35" value="c"><span>c. Tekanan turgor menjaga kekakuan tumbuhan</span></label>
+      <label class="opsi"><input type="checkbox" name="B35" value="d"><span>d. Sel darah merah dalam larutan hipertonik akan pecah</span></label></div>
+
+    <!-- ================= BAGIAN C: BENAR/SALAH ================= -->
+    <div class="field"><label>📋 BAGIAN C — BENAR / SALAH (5 soal × 4 poin = 20 poin)<br><small>Pilih Benar atau Salah untuk setiap pernyataan.</small></label></div>
+
+    <div class="soal"><div class="q">36. [Pertemuan 1] Periode bandul sederhana bergantung pada massa beban yang digantung.</div>
+      <div class="opsi-bs">
+        <label><input type="radio" name="C36" value="benar"><span>✓ BENAR</span></label>
+        <label><input type="radio" name="C36" value="salah"><span>✗ SALAH</span></label>
+      </div></div>
+
+    <div class="soal"><div class="q">37. [Pertemuan 5] Pada peristiwa dispersi, warna ungu dibiaskan paling banyak sedangkan warna merah paling sedikit.</div>
+      <div class="opsi-bs">
+        <label><input type="radio" name="C37" value="benar"><span>✓ BENAR</span></label>
+        <label><input type="radio" name="C37" value="salah"><span>✗ SALAH</span></label>
+      </div></div>
+
+    <div class="soal"><div class="q">38. [Pertemuan 9] Gema terjadi ketika jarak sumber bunyi ke bidang pantul kurang dari 17 meter.</div>
+      <div class="opsi-bs">
+        <label><input type="radio" name="C38" value="benar"><span>✓ BENAR</span></label>
+        <label><input type="radio" name="C38" value="salah"><span>✗ SALAH</span></label>
+      </div></div>
+
+    <div class="soal"><div class="q">39. [Pertemuan 14] Hukum Boyle menyatakan bahwa pada suhu tetap, tekanan gas berbanding terbalik dengan volumenya.</div>
+      <div class="opsi-bs">
+        <label><input type="radio" name="C39" value="benar"><span>✓ BENAR</span></label>
+        <label><input type="radio" name="C39" value="salah"><span>✗ SALAH</span></label>
+      </div></div>
+
+    <div class="soal"><div class="q">40. [Pertemuan 15] Plasmolisis pada sel tumbuhan terjadi ketika sel berada dalam larutan hipotonik.</div>
+      <div class="opsi-bs">
+        <label><input type="radio" name="C40" value="benar"><span>✓ BENAR</span></label>
+        <label><input type="radio" name="C40" value="salah"><span>✗ SALAH</span></label>
+      </div></div>
+
+    <!-- ================= BAGIAN D: MENJODOHKAN ================= -->
+    <div class="field"><label>📋 BAGIAN D — MENJODOHKAN (5 soal × 2 poin = 10 poin)<br><small>Pasangkan konsep di kiri dengan jawaban yang tepat di kanan. Setiap jawaban hanya digunakan SATU kali.</small></label></div>
+
+    <div class="soal">
+      <div class="q">41. Pasangkan konsep fisika dengan definisi/rumus yang tepat!</div>
+      <div class="jodoh-row">
+        <div class="kiri">(1) Frekuensi</div>
+        <select name="D1"><option value="">— Pilih —</option><option value="a">Banyaknya getaran per sekon (Hz)</option><option value="b">Gaya per satuan luas (P = F/A)</option><option value="c">Tekanan akibat berat zat cair (P = ρgh)</option><option value="d">P₁V₁ = P₂V₂</option><option value="e">F₁/A₁ = F₂/A₂</option></select>
+      </div>
+      <div class="jodoh-row">
+        <div class="kiri">(2) Tekanan pada zat padat</div>
+        <select name="D2"><option value="">— Pilih —</option><option value="a">Banyaknya getaran per sekon (Hz)</option><option value="b">Gaya per satuan luas (P = F/A)</option><option value="c">Tekanan akibat berat zat cair (P = ρgh)</option><option value="d">P₁V₁ = P₂V₂</option><option value="e">F₁/A₁ = F₂/A₂</option></select>
+      </div>
+      <div class="jodoh-row">
+        <div class="kiri">(3) Tekanan hidrostatis</div>
+        <select name="D3"><option value="">— Pilih —</option><option value="a">Banyaknya getaran per sekon (Hz)</option><option value="b">Gaya per satuan luas (P = F/A)</option><option value="c">Tekanan akibat berat zat cair (P = ρgh)</option><option value="d">P₁V₁ = P₂V₂</option><option value="e">F₁/A₁ = F₂/A₂</option></select>
+      </div>
+      <div class="jodoh-row">
+        <div class="kiri">(4) Hukum Boyle</div>
+        <select name="D4"><option value="">— Pilih —</option><option value="a">Banyaknya getaran per sekon (Hz)</option><option value="b">Gaya per satuan luas (P = F/A)</option><option value="c">Tekanan akibat berat zat cair (P = ρgh)</option><option value="d">P₁V₁ = P₂V₂</option><option value="e">F₁/A₁ = F₂/A₂</option></select>
+      </div>
+      <div class="jodoh-row">
+        <div class="kiri">(5) Hukum Pascal</div>
+        <select name="D5"><option value="">— Pilih —</option><option value="a">Banyaknya getaran per sekon (Hz)</option><option value="b">Gaya per satuan luas (P = F/A)</option><option value="c">Tekanan akibat berat zat cair (P = ρgh)</option><option value="d">P₁V₁ = P₂V₂</option><option value="e">F₁/A₁ = F₂/A₂</option></select>
+      </div>
+    </div>
+
+    <div class="soal">
+      <div class="q">42. Pasangkan fenomena alam dengan konsep yang tepat!</div>
+      <div class="jodoh-row">
+        <div class="kiri">(1) Pelangi</div>
+        <select name="E1"><option value="">— Pilih —</option><option value="a">Dispersi cahaya</option><option value="b">Tekanan hidrostatis</option><option value="c">Hukum Boyle</option><option value="d">Osmosis</option><option value="e">Gelombang seismik</option></select>
+      </div>
+      <div class="jodoh-row">
+        <div class="kiri">(2) Bendungan tebal di bawah</div>
+        <select name="E2"><option value="">— Pilih —</option><option value="a">Dispersi cahaya</option><option value="b">Tekanan hidrostatis</option><option value="c">Hukum Boyle</option><option value="d">Osmosis</option><option value="e">Gelombang seismik</option></select>
+      </div>
+      <div class="jodoh-row">
+        <div class="kiri">(3) Pompa sepeda</div>
+        <select name="E3"><option value="">— Pilih —</option><option value="a">Dispersi cahaya</option><option value="b">Tekanan hidrostatis</option><option value="c">Hukum Boyle</option><option value="d">Osmosis</option><option value="e">Gelombang seismik</option></select>
+      </div>
+      <div class="jodoh-row">
+        <div class="kiri">(4) Sel darah merah dalam air murni</div>
+        <select name="E4"><option value="">— Pilih —</option><option value="a">Dispersi cahaya</option><option value="b">Tekanan hidrostatis</option><option value="c">Hukum Boyle</option><option value="d">Osmosis</option><option value="e">Gelombang seismik</option></select>
+      </div>
+      <div class="jodoh-row">
+        <div class="kiri">(5) Gempa bumi</div>
+        <select name="E5"><option value="">— Pilih —</option><option value="a">Dispersi cahaya</option><option value="b">Tekanan hidrostatis</option><option value="c">Hukum Boyle</option><option value="d">Osmosis</option><option value="e">Gelombang seismik</option></select>
+      </div>
+    </div>
+
+    <div class="soal">
+      <div class="q">43. Pasangkan zat dengan klasifikasinya!</div>
+      <div class="jodoh-row">
+        <div class="kiri">(1) Oksigen (O₂)</div>
+        <select name="F1"><option value="">— Pilih —</option><option value="a">Unsur</option><option value="b">Senyawa</option><option value="c">Campuran homogen</option><option value="d">Campuran heterogen</option><option value="e">Batuan beku</option></select>
+      </div>
+      <div class="jodoh-row">
+        <div class="kiri">(2) Air (H₂O)</div>
+        <select name="F2"><option value="">— Pilih —</option><option value="a">Unsur</option><option value="b">Senyawa</option><option value="c">Campuran homogen</option><option value="d">Campuran heterogen</option><option value="e">Batuan beku</option></select>
+      </div>
+      <div class="jodoh-row">
+        <div class="kiri">(3) Udara</div>
+        <select name="F3"><option value="">— Pilih —</option><option value="a">Unsur</option><option value="b">Senyawa</option><option value="c">Campuran homogen</option><option value="d">Campuran heterogen</option><option value="e">Batuan beku</option></select>
+      </div>
+      <div class="jodoh-row">
+        <div class="kiri">(4) Air + Pasir</div>
+        <select name="F4"><option value="">— Pilih —</option><option value="a">Unsur</option><option value="b">Senyawa</option><option value="c">Campuran homogen</option><option value="d">Campuran heterogen</option><option value="e">Batuan beku</option></select>
+      </div>
+      <div class="jodoh-row">
+        <div class="kiri">(5) Granit</div>
+        <select name="F5"><option value="">— Pilih —</option><option value="a">Unsur</option><option value="b">Senyawa</option><option value="c">Campuran homogen</option><option value="d">Campuran heterogen</option><option value="e">Batuan beku</option></select>
+      </div>
+    </div>
+
+    <!-- ================= BAGIAN E: ESSAY ================= -->
+    <div class="field"><label>✍️ BAGIAN E — ESSAY (5 soal)<br><small>Jawab dengan uraian yang jelas, lengkap, dan sistematis. Setiap soal dinilai berdasarkan ketepatan konsep, kelengkapan jawaban, dan kejelasan penjelasan.</small></label></div>
+
+    <div class="soal"><div class="q">44. [Pertemuan 1-2] Jelaskan perbedaan mendasar antara getaran dan gelombang! Bandingkan gelombang transversal dan gelombang longitudinal dari segi: (a) arah getar, (b) bentuk gelombang, (c) contoh dalam kehidupan sehari-hari (masing-masing 2 contoh), dan (d) medium yang dapat dilalui!</div>
+      <textarea name="Essay 1" id="e1" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">45. [Pertemuan 5-6] Cahaya putih matahari dapat diuraikan menjadi warna-warna pelangi melalui proses dispersi. Jelaskan proses terjadinya pelangi secara lengkap! Mengapa warna merah selalu berada di bagian atas (luar) pelangi, sedangkan ungu di bagian bawah (dalam)? Hubungkan jawaban Anda dengan konsep panjang gelombang dan indeks bias!</div>
+      <textarea name="Essay 2" id="e2" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">46. [Pertemuan 9] Jelaskan perbedaan antara hiposentrum dan episentrum! Mengapa episentrum biasanya mengalami kerusakan paling parah? Bandingkan tiga jenis gelombang seismik (P, S, dan permukaan) dari segi: (a) jenis gelombang, (b) cepat rambat, (c) medium yang dapat dilalui, dan (d) dampak terhadap bangunan!</div>
+      <textarea name="Essay 3" id="e3" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">47. [Pertemuan 12-13] Jelaskan bunyi Hukum Pascal dan tuliskan persamaannya! Sebuah dongkrak hidrolik memiliki penampang kecil dengan diameter 4 cm dan penampang besar dengan diameter 40 cm. Jika mobil dengan berat 20.000 N akan diangkat, hitunglah: (a) keuntungan mekanik, (b) gaya input minimum yang diperlukan, dan (c) jarak tempuh penampang kecil jika mobil harus diangkat setinggi 20 cm!</div>
+      <textarea name="Essay 4" id="e4" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">48. [Pertemuan 14-15] Jelaskan bunyi Hukum Boyle dan tuliskan persamaannya! Bagaimana Hukum Boyle berperan dalam proses pernapasan manusia (inspirasi dan ekspirasi)? Jelaskan juga apa yang dimaksud dengan tekanan osmosis dan bagaimana osmosis memengaruhi sel darah merah jika dimasukkan ke dalam larutan hipotonik, isotonik, dan hipertonik!</div>
+      <textarea name="Essay 5" id="e5" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="status" id="statusMsg"></div>
+
+    <div class="hasil-box" id="hasilBox">
+      <div style="font-weight:700;color:var(--primary-dark)">📊 HASIL UJIAN AKHIR SEMESTER</div>
+      <div class="big" id="totalSkor">0</div>
+      <div class="detail" id="detailSkor">
+        Bagian A (PG): 0/50 | Bagian B (PGK): 0/20 | Bagian C (B/S): 0/20 | Bagian D (Menjodohkan): 0/10
+      </div>
+      <div class="detail" id="predikat" style="margin-top:10px;font-weight:700"></div>
+    </div>
+
+    <div class="btn-row no-print">
+      <button type="button" class="btn-submit" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn-pdf" onclick="window.print()">📥 UNDUH PDF LENGKAP</button>
+      <button type="button" class="btn-score" onclick="unduhSkor()">📊 UNDUH SKOR</button>
+      <button type="button" class="btn-mail" onclick="kirimEmailGuru()">✉️ KIRIM EMAIL GURU</button>
+      <button type="button" class="btn-reset" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+  </form>
+</div>
+
+</div><!-- /container -->
+
+<footer class="page">
+  © 2026 Uswatun Hasanah, S.Pd., Gr — SMP IT ABI Center<br>
+  📧 <a href="mailto:uswatun.hasanah92679@guru.smp.belajar.id" style="color:var(--accent)">uswatun.hasanah92679@guru.smp.belajar.id</a>
+</footer>
+
+<script>
+/* ============================================================
+   FUNGSI UJIAN AKHIR SEMESTER
+   ============================================================ */
+
+// KUNCI JAWABAN BAGIAN A (PG) — 25 soal × 2 poin
+const KUNCI_A = {
+  A1:"b", A2:"c", A3:"b", A4:"c", A5:"c",
+  A6:"c", A7:"b", A8:"b", A9:"c", A10:"b",
+  A11:"a", A12:"b", A13:"c", A14:"d", A15:"b",
+  A16:"c", A17:"b", A18:"a", A19:"b", A20:"c",
+  A21:"b", A22:"c", A23:"c", A24:"c", A25:"c"
+};
+
+// KUNCI JAWABAN BAGIAN B (PGK) — 10 soal × 2 poin
+const KUNCI_B = {
+  B26:["a","b","d"],        // c salah (T = 1/f, bukan T = f)
+  B27:["a","b","d"],        // c salah (bunyi = longitudinal)
+  B28:["a","c","d"],        // b salah (bunyi butuh medium)
+  B29:["a","b","c"],        // d salah (cahaya TIDAK butuh medium)
+  B30:["a","b","d"],        // c salah (sifat berbeda dari unsur penyusun)
+  B31:["a","b","d"],        // c salah (batu gamping = sedimen)
+  B32:["a","b","c"],        // d salah (karpet = peredam, bukan pemanfaatan pemantulan)
+  B33:["b","c"],            // a,d salah (pisau & paku = menambah tekanan)
+  B34:["a","b","d"],        // c salah (kapal selam = tekanan hidrostatis)
+  B35:["a","b","c"]         // d salah (sel darah merah dalam hipertonik = krenasi, bukan pecah)
+};
+
+// KUNCI JAWABAN BAGIAN C (B/S) — 5 soal × 4 poin
+const KUNCI_C = {
+  C36:"salah",   // Periode bandul TIDAK bergantung pada massa
+  C37:"benar",   // Ungu dibiaskan paling banyak, merah paling sedikit
+  C38:"salah",   // Gema terjadi jika jarak ≥ 17 m, bukan < 17 m
+  C39:"benar",   // Hukum Boyle: P berbanding terbalik dengan V
+  C40:"salah"    // Plasmolisis terjadi di larutan HIPERTONIK, bukan hipotonik
+};
+
+// KUNCI JAWABAN BAGIAN D (Menjodohkan) — 3 soal × 5 pasang × 2 poin
+const KUNCI_D = {
+  D1:"a", D2:"b", D3:"c", D4:"d", D5:"e",
+  E1:"a", E2:"b", E3:"c", E4:"d", E5:"e",
+  F1:"a", F2:"b", F3:"c", F4:"d", F5:"e"
+};
+
+const form = document.getElementById('formUjian');
+
+function tampilkanStatus(msg){
+  const s = document.getElementById('statusMsg');
+  s.textContent = msg; s.style.display = 'block';
+  s.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function hitungSkorA(){
+  let benar = 0;
+  for (const q in KUNCI_A){
+    const sel = form.querySelector('input[name="'+q+'"]:checked');
+    if (sel && sel.value === KUNCI_A[q]) benar++;
+  }
+  return benar * 2; // 25 soal × 2 = 50
+}
+
+function hitungSkorB(){
+  let benar = 0;
+  for (const q in KUNCI_B){
+    const checked = Array.from(form.querySelectorAll('input[name="'+q+'"]:checked')).map(x=>x.value).sort();
+    const kunci = [...KUNCI_B[q]].sort();
+    if (checked.length === kunci.length && checked.every((v,i)=>v===kunci[i])) benar++;
+  }
+  return benar * 2; // 10 soal × 2 = 20
+}
+
+function hitungSkorC(){
+  let benar = 0;
+  for (const q in KUNCI_C){
+    const sel = form.querySelector('input[name="'+q+'"]:checked');
+    if (sel && sel.value === KUNCI_C[q]) benar++;
+  }
+  return benar * 4; // 5 soal × 4 = 20
+}
+
+function hitungSkorD(){
+  let benar = 0, total = 0;
+  for (const q in KUNCI_D){
+    const sel = form.querySelector('select[name="'+q+'"]');
+    if (sel && sel.value === KUNCI_D[q]) benar++;
+    total++;
+  }
+  // 15 pasang, total skor 10 → bobot per pasang = 10/15
+  return Math.round((benar / total) * 10);
+}
+
+function getPredikat(skor){
+  if (skor >= 90) return "A (Sangat Baik) 🌟";
+  if (skor >= 80) return "B+ (Baik Sekali) ✨";
+  if (skor >= 75) return "B (Baik) 👍";
+  if (skor >= 70) return "C+ (Cukup Baik)";
+  if (skor >= 60) return "C (Cukup)";
+  if (skor >= 50) return "D (Kurang)";
+  return "E (Sangat Kurang) — Perlu Remedial";
+}
+
+function validasiForm(){
+  const nama = document.getElementById('dNama').value.trim();
+  const nis  = document.getElementById('dNis').value.trim();
+  const kelas= document.getElementById('dKelas').value;
+  const sem  = document.getElementById('dSem').value;
+  const tgl  = document.getElementById('dTanggal').value;
+  if(!nama || !nis || !kelas || !sem || !tgl){
+    tampilkanStatus('⚠️ Mohon lengkapi semua data siswa (Nama, NIS/NISN, Kelas, Semester, Tanggal Ujian) terlebih dahulu!'); return false;
+  }
+  // Validasi PG
+  for (const q in KUNCI_A){
+    if (!form.querySelector('input[name="'+q+'"]:checked')){
+      tampilkanStatus('⚠️ Soal PG nomor ' + q.replace('A','') + ' belum dijawab!'); return false;
+    }
+  }
+  // Validasi PGK
+  for (const q in KUNCI_B){
+    if (form.querySelectorAll('input[name="'+q+'"]:checked').length === 0){
+      tampilkanStatus('⚠️ Soal PGK nomor ' + q.replace('B','') + ' belum dijawab!'); return false;
+    }
+  }
+  // Validasi B/S
+  for (const q in KUNCI_C){
+    if (!form.querySelector('input[name="'+q+'"]:checked')){
+      tampilkanStatus('⚠️ Soal B/S nomor ' + q.replace('C','') + ' belum dijawab!'); return false;
+    }
+  }
+  // Validasi Menjodohkan
+  for (const q in KUNCI_D){
+    if (!form.querySelector('select[name="'+q+'"]').value){
+      tampilkanStatus('⚠️ Soal Menjodohkan ' + q + ' belum dipasangkan!'); return false;
+    }
+  }
+  // Validasi Essay
+  for (let i=1;i<=5;i++){
+    if (!document.getElementById('e'+i).value.trim()){
+      tampilkanStatus('⚠️ Essay nomor ' + i + ' belum dijawab!'); return false;
+    }
+  }
+  return true;
+}
+
+function kirimJawaban(){
+  if (!validasiForm()) return;
+
+  const skorA = hitungSkorA();
+  const skorB = hitungSkorB();
+  const skorC = hitungSkorC();
+  const skorD = hitungSkorD();
+  const total = skorA + skorB + skorC + skorD;
+
+  document.getElementById('totalSkor').textContent = total;
+  document.getElementById('detailSkor').textContent =
+    `Bagian A (PG): ${skorA}/50 | Bagian B (PGK): ${skorB}/20 | Bagian C (B/S): ${skorC}/20 | Bagian D (Menjodohkan): ${skorD}/10`;
+  document.getElementById('predikat').textContent = 'Predikat: ' + getPredikat(total);
+  document.getElementById('hasilBox').scrollIntoView({behavior:'smooth'});
+
+  document.getElementById('fSkorA').value = skorA + '/50';
+  document.getElementById('fSkorB').value = skorB + '/20';
+  document.getElementById('fSkorC').value = skorC + '/20';
+  document.getElementById('fSkorD').value = skorD + '/10';
+  document.getElementById('fTotal').value = total + '/100';
+  document.getElementById('fWaktuKirim').value = new Date().toLocaleString('id-ID');
+  document.getElementById('fSubject').value =
+    'Hasil UAS IPA | ' + document.getElementById('dNama').value + ' (Kelas ' + document.getElementById('dKelas').value + ') | Skor: ' + total + '/100';
+
+  try { localStorage.setItem('uas_ipa', JSON.stringify({nama:document.getElementById('dNama').value, skor:total})); } catch(e){}
+  setTimeout(()=> form.submit(), 1500);
+}
+
+function unduhSkor(){
+  const skorA = hitungSkorA();
+  const skorB = hitungSkorB();
+  const skorC = hitungSkorC();
+  const skorD = hitungSkorD();
+  const total = skorA + skorB + skorC + skorD;
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const tgl = document.getElementById('dTanggal').value || '-';
+  const isi =
+'==============================================\n' +
+' HASIL UJIAN AKHIR SEMESTER — IPA\n' +
+' Buku: ILMU PENGETAHUAN ALAM — SMP IT ABI Center\n' +
+'==============================================\n' +
+' Nama        : ' + nama + '\n' +
+' Kelas       : ' + kelas + '\n' +
+' Tanggal     : ' + tgl + '\n' +
+'----------------------------------------------\n' +
+' Bagian A (PG, 25 soal)     : ' + skorA + ' / 50\n' +
+' Bagian B (PGK, 10 soal)    : ' + skorB + ' / 20\n' +
+' Bagian C (B/S, 5 soal)     : ' + skorC + ' / 20\n' +
+' Bagian D (Menjodohkan)     : ' + skorD + ' / 10\n' +
+'----------------------------------------------\n' +
+' TOTAL SKOR                 : ' + total + ' / 100\n' +
+' PREDIKAT                   : ' + getPredikat(total) + '\n' +
+'==============================================\n';
+  const blob = new Blob([isi], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'Skor-UAS-IPA-' + nama.replace(/\s+/g,'_') + '.txt';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+function kirimEmailGuru(){
+  const skorA = hitungSkorA();
+  const skorB = hitungSkorB();
+  const skorC = hitungSkorC();
+  const skorD = hitungSkorD();
+  const total = skorA + skorB + skorC + skorD;
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const body =
+    'Assalamu\'alaikum Wr. Wb.%0D%0A%0D%0A' +
+    'Yth. Ibu Uswatun Hasanah, S.Pd., Gr%0D%0A%0D%0A' +
+    'Berikut hasil Ujian Akhir Semester IPA:%0D%0A%0D%0A' +
+    'Nama   : ' + encodeURIComponent(nama) + '%0D%0A' +
+    'Kelas  : ' + kelas + '%0D%0A' +
+    'Skor PG           : ' + skorA + '/50%0D%0A' +
+    'Skor PGK          : ' + skorB + '/20%0D%0A' +
+    'Skor B/S          : ' + skorC + '/20%0D%0A' +
+    'Skor Menjodohkan  : ' + skorD + '/10%0D%0A' +
+    'TOTAL             : ' + total + '/100%0D%0A' +
+    'Predikat          : ' + getPredikat(total) + '%0D%0A%0D%0A' +
+    'Jawaban lengkap telah dikirim melalui form ujian.%0D%0A%0D%0A' +
+    'Wassalamu\'alaikum Wr. Wb.';
+  window.location.href = 'mailto:uswatun.hasanah92679@guru.smp.belajar.id?subject=' +
+    encodeURIComponent('Hasil UAS IPA - ' + nama) + '&body=' + body;
+}
+
+function mulaiUlang(){
+  if (confirm('Yakin ingin mengosongkan semua jawaban dan memulai ulang ujian?')){
+    form.reset();
+    document.getElementById('totalSkor').textContent = '0';
+    document.getElementById('detailSkor').textContent = 'Bagian A (PG): 0/50 | Bagian B (PGK): 0/20 | Bagian C (B/S): 0/20 | Bagian D (Menjodohkan): 0/10';
+    document.getElementById('predikat').textContent = '';
+    document.getElementById('statusMsg').style.display = 'none';
+    document.getElementById('ujian').scrollIntoView({behavior:'smooth'});
+  }
+}
+
+window.addEventListener('DOMContentLoaded', ()=>{
+  document.getElementById('dTanggal').valueAsDate = new Date();
+  try {
+    const last = JSON.parse(localStorage.getItem('uas_ipa') || 'null');
+    if (last && last.skor !== undefined){
+      document.getElementById('detailSkor').textContent += ' | Percobaan terakhir: ' + last.nama + ' — ' + last.skor + '/100';
+    }
+  } catch(e){}
+});
+</script>
+
+</body>
+</html>

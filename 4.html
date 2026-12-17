@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="id" id="top">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 4: Pemantulan Bunyi — ILMU PENGETAHUAN ALAM | Uswatun Hasanah, S.Pd., Gr</title>
+<meta name="description" content="Materi Pemantulan Bunyi: hukum pemantulan, gaung, gema, syarat gema, aplikasi (sonar, USG, ekolokasi), peredam bunyi, dan akustik ruangan — Buku IPA SMP IT ABI Center.">
+<style>
+  :root{--primary:#0e7c66;--primary-dark:#0a5a4a;--ink:#14312a;--accent:#f2a541;--bg:#f6faf8;--card:#fff;--line:#dce9e4;--soft:#eef6f2}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+  img{max-width:100%}
+  a{text-decoration:none;color:var(--primary)}
+  .container{max-width:960px;margin:0 auto;padding:0 20px}
+  section{margin-bottom:44px}
+  h2{color:var(--primary-dark);font-size:1.6rem;margin-bottom:14px;border-bottom:3px solid var(--accent);display:inline-block;padding-bottom:6px}
+  h3{color:var(--primary);font-size:1.25rem;margin:26px 0 10px}
+  h4{color:var(--primary-dark);margin:18px 0 8px}
+  p{margin-bottom:12px;text-align:justify}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+
+  nav{position:sticky;top:0;z-index:50;background:var(--primary-dark);box-shadow:0 2px 10px rgba(0,0,0,.2)}
+  .nav-in{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 20px}
+  .brand{color:#fff;font-weight:700}
+  .brand span{color:var(--accent)}
+  .nav-links{display:flex;flex-wrap:wrap;gap:4px}
+  .nav-links a{color:#dff0ea;padding:7px 12px;border-radius:8px;font-size:.9rem}
+  .nav-links a:hover{background:rgba(255,255,255,.15)}
+
+  .hero{background:linear-gradient(135deg,var(--primary-dark),var(--primary));color:#fff;padding:56px 20px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--accent);color:#3a2405;font-weight:700;padding:6px 18px;border-radius:20px;margin-bottom:14px}
+  .hero h1{font-size:2.3rem;margin-bottom:10px}
+  .hero p{max-width:680px;margin:0 auto 22px;color:#d7efe7}
+  .hero-btns a{display:inline-block;margin:5px 6px;padding:12px 22px;border-radius:10px;font-weight:700;transition:.25s}
+  .btn-back{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn-start{background:var(--accent);color:#3a2405}
+  .btn-next{background:#fff;color:var(--primary-dark)}
+  .hero-btns a:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+
+  .box{border-radius:12px;padding:20px 24px;margin:22px 0;border-left:6px solid var(--primary);background:var(--card);box-shadow:0 4px 14px rgba(0,0,0,.05)}
+  .box.key{border-left-color:var(--primary-dark);background:#e7f4ef}
+  .box.case{border-left-color:var(--accent);background:#fdf6ea}
+  .box.refleksi{border-left-color:#7b5ea7;background:#f4effa}
+  .box.tip{border-left-color:#2e8b57;background:#ecf7f0}
+  .box.warn{border-left-color:#c0392b;background:#fdeeec}
+  .box.dalil{border-left-color:#0e7c66;background:#e7f4ef}
+  .box.video{border-left-color:#b03060;background:#fbf0f5;text-align:center}
+  .box h4{margin-top:0}
+  .box .hasil{font-weight:700;color:var(--primary-dark);margin-top:10px}
+  .arab{font-family:'Traditional Arabic','Scheherazade New','Amiri',serif;font-size:1.7rem;line-height:2.1;text-align:right;direction:rtl;color:var(--primary-dark);background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 20px;margin:12px 0}
+  .translit{font-style:italic;color:#5b7a72;font-size:.95rem}
+  .sumber{font-size:.85rem;color:#7a9a90;margin-top:8px}
+
+  .tbl-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.06);font-size:.93rem}
+  th{background:var(--primary-dark);color:#fff;padding:11px 14px;text-align:left}
+  td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#f4faf7}
+  tr:last-child td{border-bottom:none}
+  .formula{background:#fff;border:1px dashed var(--primary);border-radius:10px;padding:14px 18px;text-align:center;font-size:1.15rem;margin:14px 0;font-weight:600;color:var(--primary-dark)}
+
+  .ujian{background:var(--primary-dark);border-radius:18px;color:#fff;padding:34px 26px;margin-top:50px}
+  .ujian h2{color:#fff;border-color:var(--accent)}
+  .ujian .meta{background:rgba(255,255,255,.1);border-radius:10px;padding:12px 16px;font-size:.9rem;margin-bottom:20px}
+  .field{background:rgba(255,255,255,.07);border-radius:10px;padding:12px 16px;margin-bottom:14px}
+  .field label{display:block;font-weight:700;margin-bottom:6px;font-size:.92rem}
+  .field input,.field select,.field textarea{width:100%;padding:11px 13px;border:none;border-radius:8px;font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink)}
+  .field textarea{min-height:90px;resize:vertical}
+  .soal{background:rgba(255,255,255,.07);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+  .soal .q{font-weight:700;margin-bottom:10px}
+  .opsi{display:block;padding:8px 12px;margin:5px 0;border-radius:8px;cursor:pointer;transition:.2s;background:rgba(255,255,255,.06)}
+  .opsi:hover{background:rgba(255,255,255,.18)}
+  .opsi input{margin-right:10px;accent-color:var(--accent)}
+  .opsi input:checked + span{color:var(--accent);font-weight:700}
+  .status{display:none;background:#ffe9e9;color:#8a1f1f;border-radius:10px;padding:12px 16px;margin:14px 0;font-weight:600}
+  .hasil-box{background:#fff;color:var(--ink);border-radius:12px;padding:22px;text-align:center;margin:18px 0}
+  .hasil-box .big{font-size:2.6rem;font-weight:800;color:var(--primary)}
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+  .btn-row button,.btn-row a{border:none;cursor:pointer;padding:13px 20px;border-radius:10px;font-weight:700;font-size:.92rem;transition:.2s;display:inline-block}
+  .btn-submit{background:var(--accent);color:#3a2405}
+  .btn-pdf{background:#fff;color:var(--primary-dark)}
+  .btn-score{background:#dff0ea;color:var(--primary-dark)}
+  .btn-mail{background:#cfe8ff;color:#0a3a5a}
+  .btn-reset{background:#ffb3ab;color:#5a0f0f}
+  .btn-row button:hover,.btn-row a:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.3)}
+
+  .foot-nav{text-align:center;margin:40px 0;font-size:.95rem}
+  .foot-nav a{margin:0 10px;font-weight:600}
+  footer.page{background:#0b2c25;color:#bfe3d8;text-align:center;padding:26px 20px;font-size:.88rem}
+
+  @media(max-width:640px){.hero h1{font-size:1.6rem}.arab{font-size:1.35rem}}
+  @media print{
+    nav,.hero-btns,.btn-row,.no-print,.status{display:none!important}
+    body{background:#fff}
+    .hero{background:#fff;color:#000;padding:20px}
+    .hero p{color:#333}
+    .ujian{background:#fff;color:#000;border:2px solid #000}
+    .ujian h2{color:#000}
+    .field,.soal{background:#f2f2f2}
+    .field label,.soal .q{color:#000}
+    .opsi{color:#000}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <div class="brand">📘 IPA <span>ABI Center</span></div>
+    <div class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="index.html#respon">Respon</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <span class="badge">Bab 1 — Getaran, Gelombang, dan Bunyi • Pertemuan 4</span>
+  <h1>Pemantulan Bunyi</h1>
+  <p>Memahami bagaimana bunyi memantul pada bidang batas — dari gema di lembah, gaung di ruang kelas, hingga teknologi sonar dan USG yang menyelamatkan nyawa.</p>
+  <div class="hero-btns">
+    <a class="btn-back" href="index.html">← Kembali ke Daftar Bab</a>
+    <a class="btn-start" href="#pendahuluan">Mulai Membaca</a>
+    <a class="btn-next" href="5.html">Pertemuan Berikutnya →</a>
+  </div>
+</header>
+
+<div class="container">
+
+<section id="pendahuluan">
+  <h2>Pendahuluan</h2>
+  <p>Pernahkah Anda berteriak di depan tebing atau gua besar dan mendengar suara Anda kembali — "halo... halo... halo..."? Atau pernahkah Anda berbicara di dalam kamar mandi dan suara Anda terdengar lebih nyaring dan bergema? Kedua fenomena itu adalah contoh <strong>pemantulan bunyi</strong> — peristiwa di mana gelombang bunyi yang mengenai suatu permukaan dipantulkan kembali ke arah asalnya.</p>
+  <p>Pemantulan bunyi (<em>reflection of sound</em>) adalah salah satu sifat dasar gelombang yang telah Anda pelajari di Pertemuan 2. Seperti cahaya yang memantul di cermin, bunyi pun memantul ketika mengenai bidang batas antara dua medium yang berbeda. Namun, hasil pemantulan bunyi tidak selalu sama — tergantung pada <em>jarak</em>, <em>bentuk permukaan</em>, dan <em>sifat bahan pemantul</em>, bunyi pantul dapat menjadi <strong>gema</strong> yang bermanfaat, <strong>gaung</strong> yang mengganggu, atau <strong>akustik ruangan</strong> yang nyaman.</p>
+  <p>Pertemuan ini merupakan puncak dari Bab 1 (Getaran, Gelombang, dan Bunyi). Anda akan mengintegrasikan seluruh konsep yang telah dipelajari — getaran (Pertemuan 1), gelombang (Pertemuan 2), bunyi (Pertemuan 3) — untuk memahami salah satu aplikasi paling penting dalam fisika bunyi: pemantulan. Pemahaman ini menjadi fondasi bagi teknologi modern seperti sonar, USG, ekolokasi, hingga desain studio musik dan bioskop.</p>
+  <p>Secara ilmiah, pemantulan bunyi mengikuti <strong>Hukum Pemantulan</strong> yang pertama kali dirumuskan secara sistematis oleh ilmuwan Muslim abad ke-11, <strong>Ibn al-Haytham (Alhazen)</strong>, dalam kitabnya <em>Kitab al-Manazir</em> (Book of Optics). Meskipun awalnya dirumuskan untuk cahaya, hukum yang sama berlaku untuk bunyi: <em>sudut datang sama dengan sudut pantul</em>.</p>
+  <p>Dalam konteks spiritual, kemampuan bunyi untuk "kembali" kepada pengirimnya adalah metafora indah tentang doa yang dipantulkan kembali oleh Allah SWT. Sebagaimana firman-Nya: <em>"Dan apabila hamba-hamba-Ku bertanya kepadamu tentang Aku, maka (jawablah), bahwasanya Aku adalah dekat."</em> (QS. Al-Baqarah: 186). Suara kita tidak pernah hilang — ia selalu didengar, selalu dipantulkan, selalu dijawab.</p>
+
+  <div class="box video">
+    <h4>🎬 Video: Fenomena Pemantulan Bunyi</h4>
+    <p>Simak video ini untuk melihat demonstrasi pemantulan bunyi pada berbagai permukaan, perbedaan gaung dan gema, serta aplikasi sonar dan USG dalam dunia nyata.</p>
+    <p class="sumber">Sumber: YouTube / Kanal Pendidikan IPA</p>
+  </div>
+
+  <div class="box key">
+    <h4>🔑 Konsep Kunci</h4>
+    <p><strong>Pemantulan bunyi:</strong> peristiwa kembalinya gelombang bunyi setelah mengenai bidang batas antara dua medium.</p>
+    <p><strong>Hukum Pemantulan Bunyi:</strong> (1) Bunyi datang, bunyi pantul, dan garis normal terletak pada satu bidang datar; (2) Sudut datang = sudut pantul.</p>
+    <p><strong>Gaung (kerdam):</strong> bunyi pantul yang terdengar <em>bersamaan</em> dengan bunyi asli → mengganggu.</p>
+    <p><strong>Gema:</strong> bunyi pantul yang terdengar <em>setelah</em> bunyi asli selesai → bermanfaat untuk mengukur jarak.</p>
+    <p><strong>Rumus jarak gema:</strong> s = (v × t) / 2</p>
+  </div>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 1: Auditorium yang Gagal Akustik</h4>
+    <p>Sebuah auditorium baru di sebuah universitas diresmikan dengan megah. Namun, saat kuliah pertama berlangsung, dosen dan mahasiswa frustrasi — suara dosen terdengar bergema, tidak jelas, dan saling tumpang tindih. Setelah diselidiki, ternyata dinding auditorium dilapisi keramik keras dan lantai dari marmer — bahan yang <em>memantulkan bunyi dengan kuat</em>. Tidak ada bahan peredam seperti karpet, busa, atau tirai.</p>
+    <p>Solusinya: memasang panel akustik dari busa berpori di dinding dan langit-langit, serta memasang karpet tebal di lantai. Setelah renovasi, auditorium menjadi nyaman untuk belajar.</p>
+    <p class="hasil">Pembelajaran: Desain akustik ruangan memerlukan pemahaman tentang pemantulan bunyi. Bahan keras memantulkan bunyi; bahan lunak berpori menyerap bunyi.</p>
+  </div>
+
+  <div class="box refleksi">
+    <h4>💭 Refleksi untuk Peserta Didik</h4>
+    <p>Allah SWT berfirman: <em>"Dan apabila hamba-hamba-Ku bertanya kepadamu tentang Aku, maka (jawablah), bahwasanya Aku adalah dekat. Aku mengabulkan permohonan orang yang berdoa apabila ia memohon kepada-Ku."</em> (QS. Al-Baqarah: 2: 186). Sebagaimana bunyi yang kita ucapkan tidak pernah hilang — ia merambat, memantul, dan akhirnya kembali — demikian pula doa kita. Tidak ada satu pun suara, satu pun doa, yang hilang di sisi Allah. Memahami pemantulan bunyi adalah salah satu cara kita merenungkan kebesaran-Nya yang Maha Mendengar (<em>As-Sami'</em>).</p>
+  </div>
+</section>
+
+<section id="sub1">
+  <h2>4.1 Pengertian Pemantulan Bunyi</h2>
+
+  <p><strong>Pemantulan bunyi</strong> (<em>reflection of sound</em>) adalah peristiwa di mana gelombang bunyi yang merambat melalui suatu medium mengenai bidang batas antara dua medium yang berbeda, lalu <em>dipantulkan kembali</em> ke medium asalnya. Peristiwa ini аналог dengan pemantulan cahaya pada cermin, tetapi terjadi pada gelombang longitudinal.</p>
+
+  <h3>4.1.1 Mengapa Bunyi Dipantulkan?</h3>
+  <p>Bunyi dipantulkan ketika mengenai permukaan yang <strong>keras, rata, dan luas</strong> dibandingkan dengan panjang gelombangnya. Permukaan seperti dinding beton, tebing batu, permukaan air tenang, dan kaca adalah pemantul bunyi yang baik. Sebaliknya, permukaan yang <strong>lunak, berpori, dan tidak rata</strong> cenderung <em>menyerap</em> bunyi, bukan memantulkannya.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Jenis Permukaan</th><th>Sifat terhadap Bunyi</th><th>Contoh Bahan</th><th>Aplikasi</th></tr>
+    <tr><td>Keras, rata, padat</td><td><strong>Memantulkan</strong> bunyi dengan kuat</td><td>Beton, marmer, kaca, keramik, batu</td><td>Dinding luar bangunan, tebing</td></tr>
+    <tr><td>Lunak, berpori</td><td><strong>Menyerap</strong> bunyi</td><td>Busa, gabus, karpet, kain tebal, rockwool</td><td>Studio musik, bioskop, ruang rekaman</td></tr>
+    <tr><td>Tidak rata, bergelombang</td><td><strong>Menyebarkan</strong> bunyi (difusi)</td><td>Panel akustik berprofil, dinding bertekstur</td><td>Auditorium, ruang konser</td></tr>
+    <tr><td>Tipis &amp; lentur</td><td><strong>Meneruskan</strong> bunyi (transmisi)</td><td>Kertas, kain tipis, kayu lapis</td><td>Partisi ruangan ringan</td></tr>
+  </table>
+  </div>
+
+  <h3>4.1.2 Bunyi Datang, Bunyi Pantul, dan Garis Normal</h3>
+  <p>Dalam mempelajari pemantulan bunyi, kita mengenal tiga elemen penting:</p>
+  <ul>
+    <li><strong>Bunyi datang:</strong> gelombang bunyi yang merambat menuju bidang pantul.</li>
+    <li><strong>Garis normal:</strong> garis khayal yang tegak lurus terhadap bidang pantul pada titik datang.</li>
+    <li><strong>Bunyi pantul:</strong> gelombang bunyi yang dipantulkan kembali setelah mengenai bidang pantul.</li>
+  </ul>
+</section>
+
+<section id="sub2">
+  <h2>4.2 Hukum Pemantulan Bunyi</h2>
+
+  <p>Hukum pemantulan bunyi dirumuskan sebagai berikut:</p>
+
+  <div class="box tip">
+    <h4>📐 Hukum Pemantulan Bunyi</h4>
+    <ol>
+      <li>Bunyi datang, bunyi pantul, dan garis normal terletak pada <strong>satu bidang datar</strong>.</li>
+      <li><strong>Sudut datang (i) = sudut pantul (r)</strong>, yaitu sudut yang dibentuk oleh bunyi datang dan garis normal sama dengan sudut yang dibentuk oleh bunyi pantul dan garis normal.</li>
+    </ol>
+  </div>
+
+  <div class="formula">i = r &nbsp;&nbsp;&nbsp; (sudut datang = sudut pantul)</div>
+
+  <p>Hukum ini pertama kali dirumuskan secara sistematis oleh <strong>Ibn al-Haytham (Alhazen, 965–1040 M)</strong>, ilmuwan Muslim abad ke-11, dalam kitabnya yang monumental <em>Kitab al-Manazir</em> (Book of Optics). Meskipun awalnya dirumuskan untuk cahaya, hukum ini berlaku universal untuk semua jenis gelombang, termasuk bunyi.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Istilah</th><th>Lambang</th><th>Pengertian</th><th>Satuan</th></tr>
+    <tr><td>Sudut datang</td><td>i (incident)</td><td>Sudut antara bunyi datang dan garis normal</td><td>derajat (°)</td></tr>
+    <tr><td>Sudut pantul</td><td>r (reflection)</td><td>Sudut antara bunyi pantul dan garis normal</td><td>derajat (°)</td></tr>
+    <tr><td>Garis normal</td><td>N</td><td>Garis tegak lurus bidang pantul di titik datang</td><td>—</td></tr>
+    <tr><td>Bidang pantul</td><td>—</td><td>Permukaan yang memantulkan bunyi</td><td>—</td></tr>
+  </table>
+  </div>
+
+  <h3>Contoh Soal</h3>
+  <p><strong>Contoh 1.</strong> Sebuah bunyi datang mengenai dinding dengan sudut 30° terhadap garis normal. Berapakah sudut pantulnya?</p>
+  <p><em>Jawab:</em> Berdasarkan hukum pemantulan, sudut pantul = sudut datang = <strong>30°</strong>.</p>
+
+  <p><strong>Contoh 2.</strong> Bunyi datang membentuk sudut 60° terhadap <em>bidang pantul</em> (bukan terhadap garis normal). Berapakah sudut pantul terhadap garis normal?</p>
+  <p><em>Jawab:</em> Sudut terhadap garis normal = 90° − 60° = 30°. Maka sudut pantul terhadap garis normal = <strong>30°</strong>. (Hati-hati: sudut datang selalu diukur terhadap <em>garis normal</em>, bukan terhadap bidang pantul!)</p>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 2: Pencarian Kotak Hitam MH370 dengan Sonar</h4>
+    <p>Pada Maret 2014, pesawat Malaysia Airlines MH370 hilang di Samudra Hindia. Tim pencari internasional menggunakan <strong>sonar</strong> (Sound Navigation and Ranging) untuk mendeteksi kotak hitam (black box) pesawat di dasar laut. Sonar bekerja dengan memancarkan pulsa bunyi ultrasonik ke dasar laut, lalu menangkap <em>pantulannya</em>. Dari waktu tempuh pulang-pergi, kedalaman dan posisi objek dapat dihitung.</p>
+    <p>Meskipun MH370 belum ditemukan hingga kini, teknologi sonar telah berhasil menemukan bangkai kapal Titanic (1985), pesawat Air France AF447 (2011), dan ribuan objek bawah laut lainnya.</p>
+    <p class="hasil">Pembelajaran: Hukum pemantulan bunyi adalah dasar teknologi sonar yang menyelamatkan nyawa dan mengungkap misteri dasar laut.</p>
+  </div>
+</section>
+
+<section id="sub3">
+  <h2>4.3 Gaung (Kerdam) dan Gema</h2>
+
+  <p>Tergantung pada <em>jarak</em> antara sumber bunyi dan bidang pantul, bunyi pantul dapat menghasilkan dua fenomena yang sangat berbeda: <strong>gaung</strong> dan <strong>gema</strong>.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Aspek</th><th>Gaung (Kerdam)</th><th>Gema</th></tr>
+    <tr><td>Nama lain</td><td>Reverberation</td><td>Echo</td></tr>
+    <tr><td>Pengertian</td><td>Bunyi pantul yang terdengar <strong>bersamaan</strong> dengan bunyi asli, sehingga bunyi asli tidak jelas</td><td>Bunyi pantul yang terdengar <strong>setelah</strong> bunyi asli selesai diucapkan</td></tr>
+    <tr><td>Penyebab</td><td>Jarak sumber bunyi ke bidang pantul <strong>dekat</strong> (&lt; 17 m di udara), sehingga bunyi pantul datang hampir bersamaan (&lt; 0,1 sekon)</td><td>Jarak sumber bunyi ke bidang pantul <strong>jauh</strong> (≥ 17 m di udara), sehingga bunyi pantul datang setelah bunyi asli selesai (≥ 0,1 sekon)</td></tr>
+    <tr><td>Dampak</td><td><strong>Mengganggu</strong> — membuat bunyi asli tidak jelas, sulit memahami pembicaraan</td><td><strong>Bermanfaat</strong> — dapat digunakan untuk mengukur jarak, mendeteksi objek</td></tr>
+    <tr><td>Contoh</td><td>Berkata di kamar mandi, bioskop kosong, aula tanpa peredam</td><td>Berteriak di depan tebing, gua besar, lembah</td></tr>
+    <tr><td>Cara mengatasi</td><td>Memasang bahan <strong>penyerap bunyi</strong> (karpet, gabus, busa, tirai tebal, rockwool) di dinding dan langit-langit</td><td>Tidak perlu diatasi; justru dimanfaatkan dalam teknologi</td></tr>
+    <tr><td>Rumus jarak</td><td>—</td><td>s = (v × t) / 2</td></tr>
+  </table>
+  </div>
+
+  <h3>Mengapa Batas 17 Meter?</h3>
+  <p>Telinga manusia dapat membedakan dua bunyi yang datang berurutan jika selisih waktunya minimal <strong>0,1 sekon</strong>. Dengan cepat rambat bunyi di udara v = 340 m/s, maka jarak minimum untuk terjadinya gema adalah:</p>
+  <div class="formula">s = (v × t) / 2 = (340 × 0,1) / 2 = 17 meter</div>
+  <p>Jika jarak &lt; 17 m, bunyi pantul datang dalam waktu &lt; 0,1 sekon → telinga tidak bisa membedakan → terjadi <strong>gaung</strong>. Jika jarak ≥ 17 m, bunyi pantul datang setelah ≥ 0,1 sekon → telinga bisa membedakan → terjadi <strong>gema</strong>.</p>
+
+  <div class="box tip">
+    <h4>💡 Cara Membedakan Gaung dan Gema dalam Kehidupan Sehari-hari</h4>
+    <ul>
+      <li><strong>Gaung:</strong> saat Anda berbicara di kamar mandi atau ruang kelas kosong, suara Anda terdengar "berdesing" dan tidak jelas — itu gaung.</li>
+      <li><strong>Gema:</strong> saat Anda berteriak "halo!" di depan tebing dan terdengar "halo... halo... halo..." yang jelas terpisah — itu gema.</li>
+      <li><strong>Coba sendiri:</strong> tepuk tangan di depan dinding yang berjarak 5 meter (gaung) vs 30 meter (gema). Rasakan perbedaannya!</li>
+    </ul>
+  </div>
+</section>
+
+<section id="sub4">
+  <h2>4.4 Syarat Terjadinya Gema</h2>
+
+  <p>Agar gema dapat terdengar dengan jelas, beberapa syarat harus terpenuhi:</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Syarat</th><th>Penjelasan</th><th>Nilai Minimum (di udara, 20°C)</th></tr>
+    <tr><td>1. Jarak cukup jauh</td><td>Jarak sumber bunyi ke bidang pantul harus ≥ 17 m agar bunyi pantul datang ≥ 0,1 sekon setelah bunyi asli</td><td>≥ 17 meter</td></tr>
+    <tr><td>2. Bidang pantul keras dan rata</td><td>Permukaan harus memantulkan bunyi dengan baik (beton, batu, kaca, air tenang)</td><td>—</td></tr>
+    <tr><td>3. Tidak ada penghalang</td><td>Tidak boleh ada objek yang menyerap atau membelokkan bunyi di antara sumber dan bidang pantul</td><td>—</td></tr>
+    <tr><td>4. Bunyi asli cukup keras</td><td>Bunyi asli harus memiliki energi cukup agar pantulannya masih terdengar setelah menempuh jarak pulang-pergi</td><td>—</td></tr>
+    <tr><td>5. Lingkungan relatif sunyi</td><td>Bunyi latar (noise) tidak boleh lebih keras dari bunyi pantul</td><td>—</td></tr>
+  </table>
+  </div>
+
+  <h3>Rumus Mengukur Jarak dengan Gema</h3>
+  <div class="formula">s = (v × t) / 2</div>
+  <p>dengan: <em>s</em> = jarak sumber bunyi ke bidang pantul (m), <em>v</em> = cepat rambat bunyi di medium (m/s), <em>t</em> = waktu tempuh bunyi <em>pulang-pergi</em> (s). Dibagi 2 karena waktu yang diukur adalah waktu dua arah.</p>
+
+  <h3>Contoh Soal</h3>
+  <p><strong>Contoh 3.</strong> Seorang pendaki berteriak di depan tebing. Gema terdengar 2,5 sekon setelah teriakan. Jika cepat rambat bunyi di udara 340 m/s, berapa jarak pendaki ke tebing?</p>
+  <p><em>Jawab:</em> s = (v × t) / 2 = (340 × 2,5) / 2 = 850 / 2 = <strong>425 meter</strong>.</p>
+
+  <p><strong>Contoh 4 (sonar).</strong> Kapal penelitian mengirimkan pulsa ultrasonik ke dasar laut. Gema diterima kembali setelah 4 sekon. Jika cepat rambat bunyi di air laut 1.530 m/s, berapa kedalaman laut di titik tersebut?</p>
+  <p><em>Jawab:</em> s = (v × t) / 2 = (1.530 × 4) / 2 = 6.120 / 2 = <strong>3.060 meter</strong>.</p>
+
+  <p><strong>Contoh 5 (kebalikan).</strong> Berapa waktu tempuh gema jika seseorang berteriak di depan tebing yang berjarak 510 m? (v = 340 m/s)</p>
+  <p><em>Jawab:</em> t = 2s / v = (2 × 510) / 340 = 1.020 / 340 = <strong>3 sekon</strong>.</p>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 3: Ekolokasi Kelelawar di Gua Jomblang</h4>
+    <p>Gua Jomblang di Gunung Kidul, Yogyakarta, adalah gua vertikal sedalam ± 80 meter yang gelap total. Di dalam gua ini hidup ribuan kelelawar. Kelelawar berburu serangga di kegelapan dengan memancarkan bunyi ultrasonik (hingga 120.000 Hz) melalui mulut atau hidungnya. Bunyi ini memantul pada serangga, dinding gua, atau stalaktit, lalu ditangkap kembali oleh telinga kelelawar yang sangat sensitif.</p>
+    <p>Dari <em>selisih waktu</em> antara bunyi dipancarkan dan pantulan diterima, kelelawar dapat menghitung <em>jarak</em> mangsa. Dari <em>pergeseran frekuensi</em> pantulan (efek Doppler), kelelawar dapat mengetahui <em>arah dan kecepatan</em> mangsa. Sistem ini disebut <strong>ekolokasi</strong> — sonar biologis yang jauh lebih canggih daripada sonar buatan manusia.</p>
+    <p class="hasil">Pembelajaran: Alam telah "merancang" sistem pemantulan bunyi yang sempurna jutaan tahun sebelum manusia menemukan sonar. Ini adalah bukti kebesaran Allah dalam menciptakan makhluk-Nya.</p>
+  </div>
+</section>
+
+<section id="sub5">
+  <h2>4.5 Aplikasi Pemantulan Bunyi dalam Teknologi</h2>
+
+  <p>Pemantulan bunyi dimanfaatkan dalam berbagai teknologi modern yang sangat bermanfaat bagi kehidupan manusia.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Teknologi</th><th>Prinsip Kerja</th><th>Jenis Bunyi</th><th>Penerapan</th></tr>
+    <tr><td><strong>Sonar</strong> (Sound Navigation and Ranging)</td><td>Memancarkan pulsa ultrasonik → menangkap pantulan → menghitung jarak/posisi objek</td><td>Ultrasonik (20–100 kHz)</td><td>Mengukur kedalaman laut, mendeteksi ikan, kapal selam, bangkai kapal</td></tr>
+    <tr><td><strong>USG</strong> (Ultrasonografi)</td><td>Transduser memancarkan ultrasonik ke tubuh → pantulan dari organ/janin dianalisis menjadi citra</td><td>Ultrasonik (2–18 MHz)</td><td>Memantau janin, mendeteksi tumor, memeriksa organ dalam</td></tr>
+    <tr><td><strong>Flaw Detector</strong></td><td>Ultrasonik dipancarkan ke logam → retakan/internal defect memantulkan bunyi → terdeteksi</td><td>Ultrasonik (1–10 MHz)</td><td>Memeriksa retakan dalam rel kereta, pipa gas, struktur bangunan</td></tr>
+    <tr><td><strong>Ekolokasi</strong> (alami)</td><td>Hewan memancarkan ultrasonik → menganalisis pantulan untuk "melihat" lingkungan</td><td>Ultrasonik (20–150 kHz)</td><td>Kelelawar berburu, lumba-lumba navigasi</td></tr>
+    <tr><td><strong>Alat ukur jarak ultrasonik</strong></td><td>Sensor memancarkan ultrasonik → mengukur waktu pantulan → menghitung jarak</td><td>Ultrasonik (40 kHz)</td><td>Sensor parkir mobil, robotika, arsitektur</td></tr>
+    <tr><td><strong>Stetoskop</strong></td><td>Bunyi jantung/paru dipantulkan dan difokuskan melalui tabung ke telinga dokter</td><td>Audiosonik</td><td>Diagnosis medis</td></tr>
+    <tr><td><strong>Megafon / Corong</strong></td><td>Bunyi dipantulkan dan difokuskan oleh corong ke satu arah</td><td>Audiosonik</td><td>Pengeras suara tradisional, toa masjid</td></tr>
+  </table>
+  </div>
+
+  <div class="box tip">
+    <h4>💡 Bagaimana USG Bekerja?</h4>
+    <ol>
+      <li><strong>Transduser</strong> (alat pemancar) ditempelkan ke kulit pasien dengan gel khusus.</li>
+      <li>Transduser memancarkan gelombang ultrasonik (frekuensi 2–18 MHz) ke dalam tubuh.</li>
+      <li>Gelombang ini <em>dipantulkan</em> oleh batas antar-jaringan (otot, lemak, tulang, janin) dengan intensitas berbeda.</li>
+      <li>Pantulan ditangkap kembali oleh transduser dan diubah menjadi sinyal listrik.</li>
+      <li>Komputer mengolah sinyal menjadi <strong>citra real-time</strong> di layar monitor.</li>
+    </ol>
+    <p>Keunggulan USG: <strong>aman</strong> (tidak menggunakan radiasi pengion seperti sinar-X), <strong>real-time</strong> (dapat melihat gerakan janin), dan <strong>non-invasif</strong> (tanpa sayatan).</p>
+  </div>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 4: Sonar dan Pencarian Titanic</h4>
+    <p>Pada tahun 1985, Dr. Robert Ballard menggunakan <strong>sonar sisi-sapu</strong> (side-scan sonar) untuk mencari bangkai kapal Titanic yang tenggelam sejak 1912 di kedalaman 3.800 meter di Atlantik Utara. Sonar memancarkan pulsa bunyi ke dasar laut dan menganalisis pantulannya untuk membentuk peta topografi dasar laut. Setelah pencarian intensif, bangkai Titanic akhirnya ditemukan — terbelah dua, tertutup karang, namun masih dapat dikenali.</p>
+    <p>Penemuan ini membuktikan bahwa pemantulan bunyi dapat "melihat" apa yang tidak dapat dilihat mata manusia — bahkan di kedalaman yang gelap total dan tekanan ratusan atmosfer.</p>
+    <p class="hasil">Pembelajaran: Teknologi berbasis pemantulan bunyi memungkinkan manusia mengeksplorasi tempat yang sebelumnya tidak terjangkau.</p>
+  </div>
+</section>
+
+<section id="sub6">
+  <h2>4.6 Peredam Bunyi dan Akustik Ruangan</h2>
+
+  <p>Tidak semua pemantulan bunyi diinginkan. Dalam ruangan tertentu — studio musik, bioskop, ruang rekaman, perpustakaan — bunyi pantul justru <em>mengganggu</em>. Oleh karena itu, diperlukan <strong>peredam bunyi</strong> dan <strong>desain akustik</strong> yang tepat.</p>
+
+  <h3>4.6.1 Bahan Penyerap Bunyi</h3>
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Bahan</th><th>Koefisien Serap (α)</th><th>Keterangan</th><th>Aplikasi</th></tr>
+    <tr><td>Busa akustik (foam)</td><td>0,70 – 0,95</td><td>Sangat baik menyerap bunyi frekuensi menengah-tinggi</td><td>Studio musik, ruang podcast</td></tr>
+    <tr><td>Rockwool / glasswool</td><td>0,75 – 0,95</td><td>Serat mineral berpori, tahan api</td><td>Langit-langit bioskop, dinding studio</td></tr>
+    <tr><td>Karpet tebal</td><td>0,30 – 0,60</td><td>Menyerap bunyi langkah dan pantulan lantai</td><td>Lantai bioskop, masjid, perpustakaan</td></tr>
+    <tr><td>Tirai tebal (velvet)</td><td>0,40 – 0,70</td><td>Menyerap bunyi frekuensi menengah</td><td>Gorden bioskop, teater</td></tr>
+    <tr><td>Gabus</td><td>0,15 – 0,30</td><td>Ringan, mudah dipasang</td><td>Papan pengumuman, dinding kelas</td></tr>
+    <tr><td>Beton polos</td><td>0,02 – 0,05</td><td>Hampir tidak menyerap, memantulkan kuat</td><td>Dinding luar, tebing</td></tr>
+    <tr><td>Kaca</td><td>0,03 – 0,10</td><td>Memantulkan kuat, meneruskan sebagian</td><td>Jendela (perlu tirai untuk meredam)</td></tr>
+  </table>
+  </div>
+  <p><em>Koefisien serap (α)</em> berkisar 0 (memantulkan sempurna) hingga 1 (menyerap sempurna). Semakin besar α, semakin baik bahan menyerap bunyi.</p>
+
+  <h3>4.6.2 Prinsip Desain Akustik Ruangan</h3>
+  <ul>
+    <li><strong>Hindari permukaan paralel yang keras:</strong> dua dinding sejajar yang sama-sama keras akan menyebabkan bunyi memantul bolak-balik (flutter echo).</li>
+    <li><strong>Gunakan bahan berpori di dinding dan langit-langit:</strong> untuk menyerap bunyi pantul.</li>
+    <li><strong>Pasang karpet di lantai:</strong> meredam bunyi langkah dan pantulan dari lantai.</li>
+    <li><strong>Bentuk dinding tidak rata:</strong> dinding berprofil atau panel difusor menyebarkan bunyi secara merata, bukan memantulkan ke satu arah.</li>
+    <li><strong>Perhatikan waktu dengung (reverberation time):</strong> waktu yang dibutuhkan bunyi untuk meluruh 60 dB setelah sumber berhenti. Ruang kelas ideal: 0,4–0,6 sekon; ruang konser: 1,5–2,5 sekon.</li>
+  </ul>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 5: Masjid Agung yang Nyaman untuk Berkhotbah</h4>
+    <p>Sebuah masjid besar dengan kubah tinggi dan dinding marmer mengalami masalah: suara khatib bergema dan tidak jelas terdengar oleh jamaah di bagian belakang. Solusi yang diterapkan:</p>
+    <ol>
+      <li>Memasang karpet tebal di seluruh lantai (menyerap pantulan dari lantai).</li>
+      <li>Memasang panel akustik dari rockwool di bagian dalam kubah (menyerap pantulan dari kubah).</li>
+      <li>Memasang tirai tebal di jendela besar.</li>
+      <li>Menempatkan speaker pada posisi dan sudut yang tepat (mengarah ke jamaah, bukan ke dinding).</li>
+    </ol>
+    <p>Hasil: suara khatib terdengar jelas dan nyaman di seluruh ruangan, tanpa gema yang mengganggu.</p>
+    <p class="hasil">Pembelajaran: Desain akustik yang baik memadukan pemahaman fisika bunyi dengan estetika arsitektur.</p>
+  </div>
+</section>
+
+<section id="sub7">
+  <h2>4.7 Eksperimen Sederhana: Mengamati Pemantulan Bunyi</h2>
+
+  <h3>Percobaan 1 — Hukum Pemantulan Bunyi dengan Tabung</h3>
+  <p><strong>Alat:</strong> 2 tabung kardus panjang (± 50 cm), jam weker/mechanical timer, papan kayu keras, busur derajat, penggaris.</p>
+  <ol>
+    <li>Letakkan papan kayu keras tegak di atas meja sebagai bidang pantul.</li>
+    <li>Letakkan tabung A (sumber) dan tabung B (pendengar) membentuk sudut tertentu terhadap papan, dengan jam weker di ujung tabung A.</li>
+    <li>Atur posisi tabung B hingga bunyi jam terdengar paling keras di telinga Anda.</li>
+    <li>Ukur sudut datang (tabung A terhadap garis normal) dan sudut pantul (tabung B terhadap garis normal).</li>
+    <li><strong>Kesimpulan:</strong> sudut datang = sudut pantul. Bunyi datang, bunyi pantul, dan garis normal terletak pada satu bidang datar.</li>
+  </ol>
+
+  <h3>Percobaan 2 — Mengukur Jarak dengan Gema</h3>
+  <ol>
+    <li>Cari dinding besar atau tebing yang berjarak minimal 50 meter dari posisi Anda (lapangan sekolah, tepi gedung).</li>
+    <li>Bertepuk tangan keras sekali, lalu dengarkan pantulannya.</li>
+    <li>Gunakan stopwatch HP untuk mengukur waktu antara tepukan dan gema (ulangi 5 kali, rata-ratakan).</li>
+    <li>Hitung jarak: s = (v × t) / 2, dengan v = 340 m/s.</li>
+    <li>Bandingkan dengan hasil pengukuran langsung menggunakan meteran/laser distance meter (jika ada).</li>
+  </ol>
+
+  <h3>Percobaan 3 — Membuat Peredam Bunyi Sederhana</h3>
+  <ol>
+    <li>Siapkan kotak sepatu kosong dan jam weker yang berbunyi keras.</li>
+    <li>Letakkan jam weker di dalam kotak kosong, tutup, dan dengarkan bunyinya dari luar. Catat tingkat kenyaringannya (skala 1–10).</li>
+    <li>Lapisi bagian dalam kotak dengan bahan berbeda-bahan: koran, busa, kain tebal, karpet kecil, gabus.</li>
+    <li>Ulangi pengukuran untuk setiap bahan. Bahan mana yang paling meredam bunyi?</li>
+    <li><strong>Kesimpulan:</strong> bahan berpori dan lunak (busa, karpet) lebih baik meredam bunyi daripada bahan padat (koran, gabus tipis).</li>
+  </ol>
+
+  <div class="box warn">
+    <h4>⚠️ Kesalahan yang Sering Terjadi</h4>
+    <ul>
+      <li>Mengukur sudut datang terhadap <em>bidang pantul</em>, bukan terhadap <em>garis normal</em> — ini kesalahan paling umum!</li>
+      <li>Menyamakan gaung dengan gema — gaung mengganggu (jarak dekat), gema bermanfaat (jarak jauh).</li>
+      <li>Lupa membagi waktu dengan 2 saat menghitung jarak menggunakan gema (karena waktu yang diukur adalah pulang-pergi).</li>
+      <li>Menganggap semua bunyi pantul adalah gema — padahal di ruangan kecil yang terjadi adalah gaung.</li>
+      <li>Menganggap bahan keras seperti marmer baik untuk akustik ruangan — padahal marmer memantulkan bunyi dengan kuat dan menyebabkan gaung.</li>
+      <li>Tidak memperhatikan suhu saat menghitung cepat rambat bunyi — v berubah ± 0,6 m/s per °C.</li>
+      <li>Menganggap USG berbahaya seperti sinar-X — padahal USG menggunakan ultrasonik (bukan radiasi pengion) dan aman untuk janin.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Kesimpulan</h2>
+  <ol>
+    <li>Pemantulan bunyi adalah peristiwa kembalinya gelombang bunyi setelah mengenai bidang batas antara dua medium. Bunyi dipantulkan dengan baik oleh permukaan keras, rata, dan luas.</li>
+    <li>Hukum Pemantulan Bunyi: (1) Bunyi datang, bunyi pantul, dan garis normal terletak pada satu bidang datar; (2) Sudut datang (i) = sudut pantul (r).</li>
+    <li>Berdasarkan jarak sumber bunyi ke bidang pantul, bunyi pantul dibedakan menjadi <strong>gaung/kerdam</strong> (jarak &lt; 17 m, mengganggu) dan <strong>gema</strong> (jarak ≥ 17 m, bermanfaat). Batas 17 m berasal dari kemampuan telinga manusia membedakan dua bunyi dengan selisih minimal 0,1 sekon.</li>
+    <li>Rumus mengukur jarak dengan gema: <em>s = (v × t) / 2</em>, dengan v = cepat rambat bunyi di medium dan t = waktu tempuh pulang-pergi.</li>
+    <li>Aplikasi pemantulan bunyi: sonar (kedalaman laut), USG (citra medis), flaw detector (deteksi retakan), ekolokasi (kelelawar, lumba-lumba), sensor parkir, stetoskop, megafon.</li>
+    <li>Peredam bunyi menggunakan bahan lunak berpori (busa, rockwool, karpet, tirai tebal) dengan koefisien serap tinggi. Desain akustik ruangan yang baik menghindari permukaan paralel keras dan memperhatikan waktu dengung.</li>
+    <li>Pemantulan bunyi adalah tanda kebesaran Allah — sebagaimana bunyi yang kita ucapkan tidak pernah hilang, demikian pula doa kita selalu didengar oleh Allah yang Maha Mendengar (<em>As-Sami'</em>) (QS. Al-Baqarah: 186; QS. Al-Hujurat: 2).</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Daftar Pustaka</h2>
+  <ol>
+    <li>Al-Qur'an al-Karim. QS. Al-Baqarah [2]: 186; QS. Al-Hujurat [49]: 2; QS. Qaf [50]: 16.</li>
+    <li>Ibn al-Haytham (Alhazen). (1021). <em>Kitab al-Manazir</em> (Book of Optics). Kairo.</li>
+    <li>Kanginan, M. (2017). <em>Ilmu Pengetahuan Alam SMP/MTs Kelas VIII</em>. Jakarta: Erlangga.</li>
+    <li>Giancoli, D. C. (2014). <em>Physics: Principles with Applications</em> (7th ed.). Boston: Pearson.</li>
+    <li>Halliday, D., Resnick, R., &amp; Walker, J. (2014). <em>Fundamentals of Physics</em> (10th ed.). Hoboken: Wiley.</li>
+    <li>Rossing, T. D., Moore, F. R., &amp; Wheeler, P. A. (2014). <em>The Science of Sound</em> (3rd ed.). San Francisco: Pearson.</li>
+    <li>Cox, T. J., &amp; D'Antonio, P. (2016). <em>Acoustic Absorbers and Diffusers: Theory, Design and Application</em> (3rd ed.). Boca Raton: CRC Press.</li>
+    <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2022). <em>Buku Panduan Guru Ilmu Pengetahuan Alam untuk SMP/MTs Kelas VIII</em>. Jakarta: Pusat Kurikulum dan Perbukuan.</li>
+    <li>Hasanah, U. (2026). <em>Ilmu Pengetahuan Alam: Getaran, Gelombang, Bunyi, Cahaya, Bumi, Cuaca, dan Tekanan</em>. Batusangkar: SMP IT ABI Center.</li>
+  </ol>
+</section>
+
+<div class="foot-nav">
+  <a href="index.html">← Kembali ke Daftar Bab</a> |
+  <a href="#top">↑ Ke Atas</a> |
+  <a href="5.html">Pertemuan 5: Cahaya →</a>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<div class="ujian" id="ujian">
+  <h2>📋 Uji Formatif 4: Pemantulan Bunyi</h2>
+  <div class="meta">
+    📝 <strong>Bagian A:</strong> Pilihan Ganda (10 soal × skor 10 = 100) &nbsp;•&nbsp; ✍️ <strong>Bagian B:</strong> Essay (5 soal × skor 20 = 100)<br>
+    📚 <strong>Materi:</strong> Hukum pemantulan bunyi, gaung & gema, syarat gema, aplikasi (sonar, USG, ekolokasi), peredam bunyi<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </div>
+
+  <form id="formUjian" action="https://formsubmit.co/uswatun.hasanah92679@guru.smp.belajar.id" method="POST">
+    <input type="hidden" name="_subject" id="fSubject" value="">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="Mata Pelajaran" value="IPA — Pertemuan 4: Pemantulan Bunyi">
+    <input type="hidden" name="Skor Bagian A (PG)" id="fSkorPG" value="">
+    <input type="hidden" name="Status Bagian B (Essay)" value="Menunggu penilaian guru">
+    <input type="hidden" name="Waktu Kirim" id="fWaktuKirim" value="">
+    <input type="hidden" name="Rangkuman Jawaban PG" id="fRangkumanPG" value="">
+
+    <div class="field"><label>📋 Data Siswa</label></div>
+    <div class="field"><label>Nama Lengkap *</label><input type="text" name="Nama Lengkap" id="dNama" placeholder="Contoh: Aisyah Nur Ramadhani" required></div>
+    <div class="field"><label>NIS / NISN *</label><input type="text" name="NIS/NISN" id="dNis" placeholder="Nomor induk siswa" required></div>
+    <div class="field"><label>No. Absen</label><input type="number" name="No. Absen" id="dAbsen" min="1" placeholder="Contoh: 12"></div>
+    <div class="field"><label>Kelas *</label>
+      <select name="Kelas" id="dKelas" required>
+        <option value="">— Pilih Kelas —</option>
+        <option value="VII">VII (Tujuh)</option>
+        <option value="VIII" selected>VIII (Delapan)</option>
+        <option value="IX">IX (Sembilan)</option>
+      </select>
+    </div>
+    <div class="field"><label>Semester *</label>
+      <select name="Semester" id="dSem" required>
+        <option value="">— Pilih Semester —</option>
+        <option value="Ganjil">Ganjil</option>
+        <option value="Genap">Genap</option>
+      </select>
+    </div>
+    <div class="field"><label>📅 Tanggal Ujian *</label><input type="date" name="Tanggal Ujian" id="dTanggal" required></div>
+    <div class="field"><label>Sekolah</label><input type="text" name="Sekolah" value="SMP IT ABI Center" readonly></div>
+
+    <div class="field"><label>📋 Bagian A — Pilihan Ganda (pilih satu jawaban tiap soal)</label></div>
+
+    <div class="soal"><div class="q">1. Bunyi dipantulkan dengan baik oleh permukaan yang bersifat...</div>
+      <label class="opsi"><input type="radio" name="Soal 1" value="a"><span>a. Lunak, berpori, dan tidak rata</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="b"><span>b. Keras, rata, dan luas</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="c"><span>c. Tipis dan lentur</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="d"><span>d. Transparan dan licin</span></label></div>
+
+    <div class="soal"><div class="q">2. Bunyi pantul yang terdengar <strong>bersamaan</strong> dengan bunyi asli sehingga bunyi asli tidak jelas disebut...</div>
+      <label class="opsi"><input type="radio" name="Soal 2" value="a"><span>a. Gema</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="b"><span>b. Gaung (kerdam)</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="c"><span>c. Resonansi</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="d"><span>d. Interferensi</span></label></div>
+
+    <div class="soal"><div class="q">3. Jarak minimum antara sumber bunyi dan bidang pantul agar terjadi gema di udara (v = 340 m/s) adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 3" value="a"><span>a. 17 meter</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="b"><span>b. 34 meter</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="c"><span>c. 170 meter</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="d"><span>d. 340 meter</span></label></div>
+
+    <div class="soal"><div class="q">4. Seorang anak berteriak di depan tebing. Gema terdengar 4 sekon setelah teriakan. Jika cepat rambat bunyi di udara 340 m/s, jarak anak ke tebing adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 4" value="a"><span>a. 340 m</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="b"><span>b. 680 m</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="c"><span>c. 1.360 m</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="d"><span>d. 85 m</span></label></div>
+
+    <div class="soal"><div class="q">5. Berikut ini yang merupakan bahan <strong>penyerap bunyi</strong> yang baik adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 5" value="a"><span>a. Marmer dan keramik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="b"><span>b. Kaca dan beton</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="c"><span>c. Busa akustik dan rockwool</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="d"><span>d. Baja dan aluminium</span></label></div>
+
+    <div class="soal"><div class="q">6. Teknologi yang memanfaatkan pemantulan bunyi ultrasonik untuk melihat janin dalam kandungan adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 6" value="a"><span>a. Rontgen (sinar-X)</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="b"><span>b. USG (Ultrasonografi)</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="c"><span>c. MRI</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="d"><span>d. CT Scan</span></label></div>
+
+    <div class="soal"><div class="q">7. Kelelawar dapat berburu di kegelapan gua dengan memanfaatkan...</div>
+      <label class="opsi"><input type="radio" name="Soal 7" value="a"><span>a. Penglihatan malam yang tajam</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="b"><span>b. Indra penciuman yang sensitif</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="c"><span>c. Ekolokasi (pemantulan bunyi ultrasonik)</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="d"><span>d. Gelombang elektromagnetik</span></label></div>
+
+    <div class="soal"><div class="q">8. Sebuah kapal mengirimkan pulsa sonar ke dasar laut. Gema diterima kembali setelah 6 sekon. Jika cepat rambat bunyi di air laut 1.500 m/s, kedalaman laut di titik tersebut adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 8" value="a"><span>a. 4.500 m</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="b"><span>b. 9.000 m</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="c"><span>c. 250 m</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="d"><span>d. 500 m</span></label></div>
+
+    <div class="soal"><div class="q">9. Bunyi datang membentuk sudut 40° terhadap garis normal. Besar sudut pantulnya adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 9" value="a"><span>a. 20°</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="b"><span>b. 40°</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="c"><span>c. 50°</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="d"><span>d. 90°</span></label></div>
+
+    <div class="soal"><div class="q">10. Dinding studio musik dilapisi busa akustik dan rockwool. Tujuan utamanya adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 10" value="a"><span>a. Memantulkan bunyi agar terdengar lebih keras</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="b"><span>b. Menyerap bunyi pantul agar tidak terjadi gaung</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="c"><span>c. Meneruskan bunyi ke ruangan sebelah</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="d"><span>d. Meningkatkan frekuensi bunyi</span></label></div>
+
+    <div class="field"><label>✍️ Bagian B — Essay (jawab dengan uraian sendiri)</label></div>
+
+    <div class="soal"><div class="q">1. Jelaskan Hukum Pemantulan Bunyi secara lengkap! Gambarkan (dengan kata-kata) posisi bunyi datang, bunyi pantul, dan garis normal. Mengapa sudut diukur terhadap garis normal, bukan terhadap bidang pantul?</div>
+      <textarea name="Essay 1" id="e1" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">2. Bandingkan gaung (kerdam) dan gema dari segi: (a) pengertian, (b) penyebab, (c) dampak, (d) contoh dalam kehidupan sehari-hari, dan (e) cara mengatasi (jika mengganggu)!</div>
+      <textarea name="Essay 2" id="e2" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">3. Seorang nelayan menggunakan sonar untuk mencari kawanan ikan. Ia memancarkan pulsa ultrasonik dan menerima pantulan setelah 0,8 sekon. Jika cepat rambat bunyi di air laut 1.530 m/s, berapa jarak kawanan ikan dari kapal? Jelaskan langkah-langkah perhitungan Anda!</div>
+      <textarea name="Essay 3" id="e3" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">4. Jelaskan prinsip kerja USG (Ultrasonografi) dalam memantau janin! Mengapa USG dianggap lebih aman dibandingkan rontgen (sinar-X) untuk ibu hamil? Sebutkan minimal tiga aplikasi lain dari pemantulan bunyi ultrasonik!</div>
+      <textarea name="Essay 4" id="e4" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">5. Renungkan QS. Al-Baqarah ayat 186: "Dan apabila hamba-hamba-Ku bertanya kepadamu tentang Aku, maka (jawablah), bahwasanya Aku adalah dekat." Bagaimana konsep pemantulan bunyi dapat menjadi metafora untuk memahami bahwa tidak ada doa yang "hilang" di sisi Allah? Berikan minimal dua contoh konkret bagaimana Anda akan lebih khusyuk dalam berdoa setelah mempelajari materi ini!</div>
+      <textarea name="Essay 5" id="e5" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="status" id="statusMsg"></div>
+
+    <div class="hasil-box" id="hasilBox">
+      <div style="font-weight:700;color:var(--primary-dark)">📊 Hasil Uji Formatif</div>
+      <div class="big" id="skorPG">0</div>
+      <div id="skorDetail">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru</div>
+    </div>
+
+    <div class="btn-row no-print">
+      <button type="button" class="btn-submit" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn-pdf" onclick="window.print()">📥 UNDUH PDF LENGKAP (Cetak/Simpan PDF)</button>
+      <button type="button" class="btn-score" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn-mail" onclick="kirimEmailGuru()">✉️ KIRIM EMAIL GURU</button>
+      <button type="button" class="btn-reset" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+  </form>
+</div>
+
+</div><!-- /container -->
+
+<footer class="page">
+  © 2026 Uswatun Hasanah, S.Pd., Gr — SMP IT ABI Center<br>
+  📧 <a href="mailto:uswatun.hasanah92679@guru.smp.belajar.id" style="color:var(--accent)">uswatun.hasanah92679@guru.smp.belajar.id</a>
+</footer>
+
+<script>
+/* ============================================================
+   FUNGSI UJI FORMATIF — PEMANTULAN BUNYI
+   ============================================================ */
+const KUNCI = { "Soal 1":"b","Soal 2":"b","Soal 3":"a","Soal 4":"b","Soal 5":"c",
+                "Soal 6":"b","Soal 7":"c","Soal 8":"a","Soal 9":"b","Soal 10":"b" };
+const form = document.getElementById('formUjian');
+
+function tampilkanStatus(msg){
+  const s = document.getElementById('statusMsg');
+  s.textContent = msg; s.style.display = 'block';
+  s.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function hitungSkor(){
+  let benar = 0, rangkuman = [];
+  for (const q in KUNCI){
+    const sel = form.querySelector('input[name="'+q+'"]:checked');
+    const val = sel ? sel.value : '(kosong)';
+    if (sel && sel.value === KUNCI[q]) benar++;
+    rangkuman.push(q.replace('Soal ','') + ':' + val);
+  }
+  return { skor: benar * 10, rangkuman: rangkuman.join(' | ') };
+}
+
+function kirimJawaban(){
+  const nama = document.getElementById('dNama').value.trim();
+  const nis  = document.getElementById('dNis').value.trim();
+  const kelas= document.getElementById('dKelas').value;
+  const sem  = document.getElementById('dSem').value;
+  const tgl  = document.getElementById('dTanggal').value;
+  if(!nama || !nis || !kelas || !sem || !tgl){
+    tampilkanStatus('⚠️ Mohon lengkapi semua data siswa (Nama, NIS/NISN, Kelas, Semester, Tanggal Ujian) terlebih dahulu!'); return;
+  }
+  for (const q in KUNCI){
+    if (!form.querySelector('input[name="'+q+'"]:checked')){
+      tampilkanStatus('⚠️ Soal pilihan ganda nomor ' + q.replace('Soal ','') + ' belum dijawab!'); return;
+    }
+  }
+  for (let i=1;i<=5;i++){
+    if (!document.getElementById('e'+i).value.trim()){
+      tampilkanStatus('⚠️ Essay nomor ' + i + ' belum dijawab! Mohon isi semua 5 soal essay.'); return;
+    }
+  }
+  const { skor, rangkuman } = hitungSkor();
+  document.getElementById('skorPG').textContent = skor;
+  document.getElementById('skorDetail').textContent =
+    'Bagian A (PG): ' + skor + '/100 | Bagian B (Essay): dinilai oleh guru';
+  document.getElementById('hasilBox').scrollIntoView({behavior:'smooth'});
+
+  document.getElementById('fSkorPG').value = skor + '/100';
+  document.getElementById('fRangkumanPG').value = rangkuman;
+  document.getElementById('fWaktuKirim').value = new Date().toLocaleString('id-ID');
+  document.getElementById('fSubject').value =
+    'Hasil Uji Formatif 4 - Pemantulan Bunyi | ' + nama + ' (Kelas ' + kelas + ') | Skor PG: ' + skor + '/100';
+
+  try { localStorage.setItem('ujf4_pemantulan', JSON.stringify({nama:nama, skor:skor})); } catch(e){}
+  setTimeout(()=> form.submit(), 1200);
+}
+
+function unduhSkor(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const tgl = document.getElementById('dTanggal').value || '-';
+  const isi =
+'==============================================\n' +
+' HASIL UJI FORMATIF 4 — PEMANTULAN BUNYI\n' +
+' Buku: ILMU PENGETAHUAN ALAM — SMP IT ABI Center\n' +
+'==============================================\n' +
+' Nama        : ' + nama + '\n' +
+' Kelas       : ' + kelas + '\n' +
+' Tanggal     : ' + tgl + '\n' +
+'----------------------------------------------\n' +
+' Bagian A (PG)     : ' + skor + ' / 100\n' +
+' Bagian B (Essay)  : dinilai oleh guru\n' +
+'----------------------------------------------\n' +
+' Catatan: Skor PG dihitung otomatis dari 10 soal.\n' +
+' Nilai akhir = (PG + Essay) / 2\n' +
+'==============================================\n';
+  const blob = new Blob([isi], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'Skor-Uji-Formatif-4-PemantulanBunyi.txt';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+function kirimEmailGuru(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const body =
+    'Assalamu\'alaikum Wr. Wb.%0D%0A%0D%0A' +
+    'Yth. Ibu Uswatun Hasanah, S.Pd., Gr%0D%0A%0D%0A' +
+    'Berikut hasil Uji Formatif 4 (Pemantulan Bunyi):%0D%0A%0D%0A' +
+    'Nama   : ' + encodeURIComponent(nama) + '%0D%0A' +
+    'Kelas  : ' + kelas + '%0D%0A' +
+    'Skor PG: ' + skor + '/100%0D%0A%0D%0A' +
+    'Jawaban lengkap telah dikirim melalui form uji formatif.%0D%0A%0D%0A' +
+    'Wassalamu\'alaikum Wr. Wb.';
+  window.location.href = 'mailto:uswatun.hasanah92679@guru.smp.belajar.id?subject=' +
+    encodeURIComponent('Hasil Uji Formatif 4 - Pemantulan Bunyi - ' + nama) + '&body=' + body;
+}
+
+function mulaiUlang(){
+  if (confirm('Yakin ingin mengosongkan semua jawaban dan memulai ulang ujian?')){
+    form.reset();
+    document.getElementById('skorPG').textContent = '0';
+    document.getElementById('skorDetail').textContent = 'Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru';
+    document.getElementById('statusMsg').style.display = 'none';
+    document.getElementById('ujian').scrollIntoView({behavior:'smooth'});
+  }
+}
+
+window.addEventListener('DOMContentLoaded', ()=>{
+  document.getElementById('dTanggal').valueAsDate = new Date();
+  try {
+    const last = JSON.parse(localStorage.getItem('ujf4_pemantulan') || 'null');
+    if (last && last.skor !== undefined){
+      document.getElementById('skorDetail').textContent =
+        'Bagian A (PG): ' + last.skor + '/100 | Bagian B (Essay): dinilai oleh guru (percobaan ' + (last.nama||'-') + ' lalu)';
+    }
+  } catch(e){}
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="id" id="top">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 9: Gempa Bumi — ILMU PENGETAHUAN ALAM | Uswatun Hasanah, S.Pd., Gr</title>
+<meta name="description" content="Materi Gempa Bumi: pengertian, penyebab (tektonik, vulkanik, runtuhan), gelombang seismik (P, S, permukaan), hiposentrum & episentrum, skala Richter & Mercalli, mitigasi bencana, dan penerapannya — Buku IPA SMP IT ABI Center.">
+<style>
+  :root{--primary:#0e7c66;--primary-dark:#0a5a4a;--ink:#14312a;--accent:#f2a541;--bg:#f6faf8;--card:#fff;--line:#dce9e4;--soft:#eef6f2}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+  img{max-width:100%}
+  a{text-decoration:none;color:var(--primary)}
+  .container{max-width:960px;margin:0 auto;padding:0 20px}
+  section{margin-bottom:44px}
+  h2{color:var(--primary-dark);font-size:1.6rem;margin-bottom:14px;border-bottom:3px solid var(--accent);display:inline-block;padding-bottom:6px}
+  h3{color:var(--primary);font-size:1.25rem;margin:26px 0 10px}
+  h4{color:var(--primary-dark);margin:18px 0 8px}
+  p{margin-bottom:12px;text-align:justify}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+
+  nav{position:sticky;top:0;z-index:50;background:var(--primary-dark);box-shadow:0 2px 10px rgba(0,0,0,.2)}
+  .nav-in{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 20px}
+  .brand{color:#fff;font-weight:700}
+  .brand span{color:var(--accent)}
+  .nav-links{display:flex;flex-wrap:wrap;gap:4px}
+  .nav-links a{color:#dff0ea;padding:7px 12px;border-radius:8px;font-size:.9rem}
+  .nav-links a:hover{background:rgba(255,255,255,.15)}
+
+  .hero{background:linear-gradient(135deg,#8b0000,#c0392b);color:#fff;padding:56px 20px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--accent);color:#3a2405;font-weight:700;padding:6px 18px;border-radius:20px;margin-bottom:14px}
+  .hero h1{font-size:2.3rem;margin-bottom:10px}
+  .hero p{max-width:680px;margin:0 auto 22px;color:#fde8e8}
+  .hero-btns a{display:inline-block;margin:5px 6px;padding:12px 22px;border-radius:10px;font-weight:700;transition:.25s}
+  .btn-back{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn-start{background:var(--accent);color:#3a2405}
+  .btn-next{background:#fff;color:#8b0000}
+  .hero-btns a:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+
+  .box{border-radius:12px;padding:20px 24px;margin:22px 0;border-left:6px solid var(--primary);background:var(--card);box-shadow:0 4px 14px rgba(0,0,0,.05)}
+  .box.key{border-left-color:var(--primary-dark);background:#e7f4ef}
+  .box.case{border-left-color:var(--accent);background:#fdf6ea}
+  .box.refleksi{border-left-color:#7b5ea7;background:#f4effa}
+  .box.tip{border-left-color:#2e8b57;background:#ecf7f0}
+  .box.warn{border-left-color:#c0392b;background:#fdeeec}
+  .box.dalil{border-left-color:#0e7c66;background:#e7f4ef}
+  .box.video{border-left-color:#b03060;background:#fbf0f5;text-align:center}
+  .box h4{margin-top:0}
+  .box .hasil{font-weight:700;color:var(--primary-dark);margin-top:10px}
+  .arab{font-family:'Traditional Arabic','Scheherazade New','Amiri',serif;font-size:1.7rem;line-height:2.1;text-align:right;direction:rtl;color:var(--primary-dark);background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 20px;margin:12px 0}
+  .translit{font-style:italic;color:#5b7a72;font-size:.95rem}
+  .sumber{font-size:.85rem;color:#7a9a90;margin-top:8px}
+
+  .tbl-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.06);font-size:.93rem}
+  th{background:var(--primary-dark);color:#fff;padding:11px 14px;text-align:left}
+  td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#f4faf7}
+  tr:last-child td{border-bottom:none}
+  .formula{background:#fff;border:1px dashed var(--primary);border-radius:10px;padding:14px 18px;text-align:center;font-size:1.15rem;margin:14px 0;font-weight:600;color:var(--primary-dark)}
+
+  .ujian{background:#8b0000;border-radius:18px;color:#fff;padding:34px 26px;margin-top:50px}
+  .ujian h2{color:#fff;border-color:var(--accent)}
+  .ujian .meta{background:rgba(255,255,255,.1);border-radius:10px;padding:12px 16px;font-size:.9rem;margin-bottom:20px}
+  .field{background:rgba(255,255,255,.07);border-radius:10px;padding:12px 16px;margin-bottom:14px}
+  .field label{display:block;font-weight:700;margin-bottom:6px;font-size:.92rem}
+  .field input,.field select,.field textarea{width:100%;padding:11px 13px;border:none;border-radius:8px;font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink)}
+  .field textarea{min-height:90px;resize:vertical}
+  .soal{background:rgba(255,255,255,.07);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+  .soal .q{font-weight:700;margin-bottom:10px}
+  .opsi{display:block;padding:8px 12px;margin:5px 0;border-radius:8px;cursor:pointer;transition:.2s;background:rgba(255,255,255,.06)}
+  .opsi:hover{background:rgba(255,255,255,.18)}
+  .opsi input{margin-right:10px;accent-color:var(--accent)}
+  .opsi input:checked + span{color:var(--accent);font-weight:700}
+  .status{display:none;background:#ffe9e9;color:#8a1f1f;border-radius:10px;padding:12px 16px;margin:14px 0;font-weight:600}
+  .hasil-box{background:#fff;color:var(--ink);border-radius:12px;padding:22px;text-align:center;margin:18px 0}
+  .hasil-box .big{font-size:2.6rem;font-weight:800;color:var(--primary)}
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+  .btn-row button,.btn-row a{border:none;cursor:pointer;padding:13px 20px;border-radius:10px;font-weight:700;font-size:.92rem;transition:.2s;display:inline-block}
+  .btn-submit{background:var(--accent);color:#3a2405}
+  .btn-pdf{background:#fff;color:var(--primary-dark)}
+  .btn-score{background:#dff0ea;color:var(--primary-dark)}
+  .btn-mail{background:#cfe8ff;color:#0a3a5a}
+  .btn-reset{background:#ffb3ab;color:#5a0f0f}
+  .btn-row button:hover,.btn-row a:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.3)}
+
+  .foot-nav{text-align:center;margin:40px 0;font-size:.95rem}
+  .foot-nav a{margin:0 10px;font-weight:600}
+  footer.page{background:#0b2c25;color:#bfe3d8;text-align:center;padding:26px 20px;font-size:.88rem}
+
+  @media(max-width:640px){.hero h1{font-size:1.6rem}.arab{font-size:1.35rem}}
+  @media print{
+    nav,.hero-btns,.btn-row,.no-print,.status{display:none!important}
+    body{background:#fff}
+    .hero{background:#fff;color:#000;padding:20px}
+    .hero p{color:#333}
+    .ujian{background:#fff;color:#000;border:2px solid #000}
+    .ujian h2{color:#000}
+    .field,.soal{background:#f2f2f2}
+    .field label,.soal .q{color:#000}
+    .opsi{color:#000}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <div class="brand">📘 IPA <span>ABI Center</span></div>
+    <div class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="index.html#respon">Respon</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <span class="badge">Bab 3 — Bumi, Gempa, dan Cuaca • Pertemuan 9</span>
+  <h1>Gempa Bumi</h1>
+  <p>Memahami gempa bumi — dari pergerakan lempeng tektonik yang menggetarkan dasar samudra, gelombang seismik yang merambat melalui perut bumi, hingga mitigasi bencana yang menyelamatkan nyawa.</p>
+  <div class="hero-btns">
+    <a class="btn-back" href="index.html">← Kembali ke Daftar Bab</a>
+    <a class="btn-start" href="#pendahuluan">Mulai Membaca</a>
+    <a class="btn-next" href="10.html">Pertemuan Berikutnya →</a>
+  </div>
+</header>
+
+<div class="container">
+
+<section id="pendahuluan">
+  <h2>Pendahuluan</h2>
+  <p>Pada tanggal 26 Desember 2004, pukul 07.58 WIB, bumi berguncang hebat di lepas pantai barat Aceh. Gempa berkekuatan 9,1 SR — salah satu gempa terkuat yang pernah tercatat dalam sejarah manusia — memicu tsunami setinggi 30 meter yang menyapu pesisir Aceh, Sumatra Utara, dan 13 negara di sekitar Samudra Hindia. Lebih dari 230.000 jiwa tewas, termasuk sekitar 170.000 di Indonesia. Bencana ini mengubah wajah Aceh selamanya dan menyadarkan dunia akan kekuatan dahsyat yang tersembunyi di dalam perut bumi.</p>
+  <p>Gempa bumi (<em>earthquake</em>) adalah getaran atau guncangan yang terjadi di permukaan bumi akibat pelepasan energi secara tiba-tiba dari dalam bumi. Energi ini merambat dalam bentuk <strong>gelombang seismik</strong> — gelombang mekanik yang merambat melalui lapisan-lapisan bumi yang telah Anda pelajari di Pertemuan 8 (kerak, mantel, inti). Memahami gempa bumi memerlukan pemahaman tentang struktur bumi dan lempeng tektonik, sehingga materi ini merupakan kelanjutan logis dari Pertemuan 8.</p>
+  <p>Indonesia adalah salah satu negara paling rawan gempa di dunia. Terletak di pertemuan tiga lempeng tektonik besar (Indo-Australia, Eurasia, dan Pasifik) serta berada di <strong>Cincin Api Pasifik</strong> (<em>Pacific Ring of Fire</em>), Indonesia memiliki 127 gunung api aktif dan mengalami ribuan gempa setiap tahun. Memahami gempa bumi bukan hanya penting untuk nilai akademik, tetapi juga untuk <strong>keselamatan hidup</strong> Anda dan keluarga.</p>
+  <p>Dalam pertemuan ini, Anda akan mempelajari: pengertian dan penyebab gempa bumi, istilah-istilah penting (hiposentrum, episentrum, gelombang seismik), jenis-jenis gelombang gempa (P, S, permukaan), skala pengukuran gempa (Richter dan Mercalli), dampak gempa, serta mitigasi bencana — apa yang harus dilakukan sebelum, saat, dan setelah gempa. Pemahaman ini akan menjadi bekal penting untuk menghadapi ujian dan, yang lebih penting, untuk keselamatan Anda di dunia nyata.</p>
+
+  <div class="box video">
+    <h4>🎬 Video: Kekuatan Gempa Bumi dan Tsunami</h4>
+    <p>Simak video ini untuk melihat simulasi pergerakan lempeng tektonik yang memicu gempa, rambatan gelombang seismik, dan dampak tsunami. Video juga menjelaskan cara kerja seismograf dan sistem peringatan dini.</p>
+    <p class="sumber">Sumber: YouTube / Kanal Pendidikan IPA &amp; BMKG</p>
+  </div>
+
+  <div class="box key">
+    <h4>🔑 Konsep Kunci</h4>
+    <p><strong>Gempa bumi:</strong> getaran permukaan bumi akibat pelepasan energi tiba-tiba dari dalam bumi, merambat sebagai gelombang seismik.</p>
+    <p><strong>Hiposentrum (fokus):</strong> titik di dalam bumi tempat gempa bermula.</p>
+    <p><strong>Episentrum:</strong> titik di permukaan bumi tepat di atas hiposentrum — biasanya mengalami kerusakan terparah.</p>
+    <p><strong>Gelombang seismik:</strong> gelombang energi yang merambat melalui bumi saat gempa, terdiri dari gelombang P (primer), S (sekunder), dan permukaan.</p>
+    <p><strong>Skala Richter (M<sub>L</sub>):</strong> mengukur <em>magnitudo</em> (energi) gempa — nilai tunggal untuk setiap gempa.</p>
+    <p><strong>Skala Mercalli:</strong> mengukur <em>intensitas</em> (dampak kerusakan) gempa — berbeda di setiap lokasi.</p>
+  </div>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 1: Gempa & Tsunami Aceh 2004 — Bencana Terbesar Abad 21</h4>
+    <p>Pada 26 Desember 2004, gempa berkekuatan 9,1–9,3 SR terjadi di lepas pantai barat Aceh pada kedalaman 30 km. Gempa ini terjadi karena <strong>subduksi</strong> — lempeng Indo-Australia menujam ke bawah lempeng Eurasia. Ketika tekanan yang terakumulasi selama ratusan tahun akhirnya dilepaskan, dasar laut terangkat hingga 20 meter dalam hitungan menit, memicu tsunami raksasa.</p>
+    <p>Gelombang tsunami merambat dengan kecepatan 800 km/jam di laut dalam (setara pesawat jet), namun hanya setinggi 1 meter — hampir tak terlihat oleh kapal. Ketika mendekati pantai yang dangkal, kecepatannya berkurang, panjang gelombang memendek, dan amplitudonya melonjak hingga 30 meter, menghancurkan pesisir Aceh dan 13 negara lainnya.</p>
+    <p class="hasil">Pembelajaran: Gempa bawah laut dapat memicu tsunami yang jauh lebih mematikan daripada gempa itu sendiri. Sistem peringatan dini tsunami (<em>tsunami early warning system</em>) menjadi krusial untuk menyelamatkan jiwa.</p>
+  </div>
+
+  <div class="box refleksi">
+    <h4>💭 Refleksi untuk Peserta Didik</h4>
+    <p>Perhatikan firman Allah dalam QS. Az-Zalzalah (surat yang secara khusus membahas gempa bumi): <em>"Apabila bumi digoncangkan dengan goncangan yang dahsyat, dan bumi telah mengeluarkan beban-beban berat (yang dikandung)nya, dan manusia bertanya: 'Mengapa bumi (jadi begini)?' Pada hari itu bumi menceritakan beritanya." </em>(QS. Az-Zalzalah: 1–4). Ayat ini menggambarkan gempa bumi sebagai tanda kebesaran Allah dan pengingat akan hari kiamat. Sebagai muslim, kita diajarkan untuk tidak takut berlebihan, tetapi tetap waspada dan bertawakal. Memahami gempa bumi adalah bentuk ikhtiar — berusaha melindungi diri dengan ilmu, sambil berserah diri kepada Allah.</p>
+  </div>
+</section>
+
+<section id="sub1">
+  <h2>9.1 Pengertian dan Penyebab Gempa Bumi</h2>
+
+  <p><strong>Gempa bumi</strong> adalah getaran atau guncangan yang terjadi pada permukaan bumi akibat pelepasan energi secara tiba-tiba dari dalam bumi. Energi ini merambat dalam bentuk <strong>gelombang seismik</strong> — gelombang mekanik yang merambat melalui lapisan-lapisan bumi (kerak, mantel, inti) yang telah Anda pelajari di Pertemuan 8.</p>
+
+  <h3>9.1.1 Penyebab Gempa Bumi</h3>
+  <p>Berdasarkan penyebabnya, gempa bumi dibedakan menjadi empat jenis utama:</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Jenis Gempa</th><th>Penyebab</th><th>Kekuatan</th><th>Frekuensi</th><th>Contoh</th></tr>
+    <tr><td><strong>Gempa Tektonik</strong></td><td>Pergerakan lempeng tektonik (subduksi, tumbukan, geseran)</td><td>Sangat kuat (bisa &gt; 9 SR)</td><td>Paling sering terjadi di Indonesia</td><td>Gempa Aceh 2004 (9,1 SR), Gempa Palu 2018 (7,5 SR), Gempa Cianjur 2022 (5,6 SR)</td></tr>
+    <tr><td><strong>Gempa Vulkanik</strong></td><td>Aktivitas gunung api (naiknya magma, letusan)</td><td>Umumnya lemah–sedang (&lt; 5 SR)</td><td>Sering terjadi sebelum/during letusan</td><td>Gempa pra-letusan Gunung Merapi, Gunung Agung</td></tr>
+    <tr><td><strong>Gempa Runtuhan (Terban)</strong></td><td>Runtuhnya gua, tambang, atau tanah longsor</td><td>Lemah (&lt; 4 SR)</td><td>Jarang, lokal</td><td>Runtuhnya tambang bawah tanah, amblesnya tanah di Jakarta Utara</td></tr>
+    <tr><td><strong>Gempa Buatan</strong></td><td>Aktivitas manusia (peledakan, bendungan, injeksi fluida)</td><td>Lemah–sedang</td><td>Tergantung aktivitas</td><td>Uji coba nuklir bawah tanah, geothermal injection</td></tr>
+  </table>
+  </div>
+
+  <p><strong>Gempa tektonik</strong> adalah jenis gempa paling berbahaya dan paling sering terjadi di Indonesia. Gempa ini terjadi karena pergerakan lempeng tektonik yang telah Anda pelajari di Pertemuan 8. Ketika dua lempeng bertumbukan, bergeser, atau saling menjauh, energi terakumulasi di zona pertemuan lempeng. Ketika energi ini melebihi kekuatan batuan, batuan patah dan energi dilepaskan secara tiba-tiba sebagai gempa bumi.</p>
+
+  <div class="box tip">
+    <h4>💡 Mengapa Gempa Tektonik Paling Berbahaya?</h4>
+    <ul>
+      <li>Dapat mencapai magnitudo sangat tinggi (&gt; 9 SR).</li>
+      <li>Terjadi di mana saja, tidak hanya di dekat gunung api.</li>
+      <li>Dapat memicu tsunami jika terjadi di bawah laut.</li>
+      <li>Dapat menyebabkan likuefaksi (tanah berubah menjadi seperti cairan).</li>
+      <li>Indonesia mengalami ribuan gempa tektonik setiap tahun karena berada di Cincin Api Pasifik.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="sub2">
+  <h2>9.2 Istilah-Istilah Penting dalam Gempa Bumi</h2>
+
+  <p>Untuk memahami gempa bumi, Anda perlu mengenal beberapa istilah penting yang sering digunakan dalam seismologi (ilmu tentang gempa):</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Istilah</th><th>Pengertian</th><th>Analogi</th></tr>
+    <tr><td><strong>Hiposentrum (Fokus)</strong></td><td>Titik di <em>dalam</em> bumi tempat gempa bermula — tempat batuan pertama kali patah</td><td>Titik di dalam air tempat batu dijatuhkan</td></tr>
+    <tr><td><strong>Episentrum</strong></td><td>Titik di <em>permukaan</em> bumi tepat di atas hiposentrum — biasanya mengalami kerusakan terparah</td><td>Titik di permukaan air tepat di atas tempat batu jatuh</td></tr>
+    <tr><td><strong>Gelombang Seismik</strong></td><td>Gelombang energi yang merambat melalui bumi saat gempa terjadi</td><td>Riak air yang merambat dari titik batu jatuh</td></tr>
+    <tr><td><strong>Seismograf</strong></td><td>Alat untuk mencatat getaran gempa</td><td>Seperti "kamera" yang merekam gempa</td></tr>
+    <tr><td><strong>Seismogram</strong></td><td>Hasil catatan seismograf (grafik getaran)</td><td>Seperti "foto" hasil rekaman gempa</td></tr>
+    <tr><td><strong>Magnitudo</strong></td><td>Ukuran energi yang dilepaskan gempa — nilai tunggal untuk setiap gempa</td><td>Seberapa besar "ledakan" di sumber</td></tr>
+    <tr><td><strong>Intensitas</strong></td><td>Ukuran dampak/kerusakan gempa di suatu lokasi — berbeda di setiap tempat</td><td>Seberapa kuat getaran terasa di rumah Anda</td></tr>
+    <tr><td><strong>Patahan (Fault)</strong></td><td>Retakan di kerak bumi tempat lempeng bergerak</td><td>Garisan retakan di kulit jeruk yang ditekan</td></tr>
+  </table>
+  </div>
+
+  <div class="formula">Kedalaman Hiposentrum: Dangkal (&lt; 70 km) | Menengah (70–300 km) | Dalam (&gt; 300 km)</div>
+  <p>Gempa dangkal biasanya paling merusak karena energinya belum banyak berkurang saat mencapai permukaan. Gempa Aceh 2004 memiliki kedalaman hanya 30 km — sangat dangkal — sehingga dampaknya sangat dahsyat.</p>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 2: Gempa Yogyakarta 2006 — Gempa Dangkal yang Mematikan</h4>
+    <p>Pada 27 Mei 2006, gempa berkekuatan 6,3 SR mengguncang Yogyakarta dan Jawa Tengah. Meskipun magnitudonya "hanya" 6,3 (jauh lebih kecil dari Aceh 2004 yang 9,1), gempa ini menewaskan lebih dari 5.700 orang dan merusak ratusan ribu bangunan. Mengapa?</p>
+    <p>Jawabannya: <strong>kedalaman hiposentrum yang sangat dangkal</strong> (10 km) dan <strong>lokasi episentrum yang dekat dengan pemukiman padat</strong> (Bantul, Klaten). Gempa dangkal berarti energi belum banyak berkurang saat mencapai permukaan, sehingga getaran di permukaan sangat kuat. Ditambah dengan kualitas bangunan yang tidak tahan gempa, dampaknya menjadi sangat fatal.</p>
+    <p class="hasil">Pembelajaran: Magnitudo bukan satu-satunya faktor penentu kerusakan gempa. Kedalaman hiposentrum, jarak dari episentrum, kualitas bangunan, dan kepadatan penduduk juga sangat berpengaruh.</p>
+  </div>
+</section>
+
+<section id="sub3">
+  <h2>9.3 Gelombang Seismik: Gelombang P, S, dan Permukaan</h2>
+
+  <p>Saat gempa terjadi, energi dilepaskan dari hiposentrum dan merambat melalui bumi dalam bentuk <strong>gelombang seismik</strong>. Ada tiga jenis gelombang seismik utama, masing-masing dengan karakteristik berbeda:</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Jenis Gelombang</th><th>Nama Lain</th><th>Jenis</th><th>Cepat Rambat</th><th>Medium yang Dilalui</th><th>Dampak</th></tr>
+    <tr><td><strong>Gelombang P</strong> (Primary)</td><td>Gelombang Primer / Longitudinal</td><td>Longitudinal (rapatan-renggangan)</td><td>Tercepat: 6–13 km/s di kerak bumi</td><td>Padat, cair, gas (semua medium)</td><td>Tiba pertama di seismograf; getaran mendorong-menarik; kerusakan relatif kecil</td></tr>
+    <tr><td><strong>Gelombang S</strong> (Secondary)</td><td>Gelombang Sekunder / Transversal</td><td>Transversal (naik-turun)</td><td>Sedang: 3,5–7,5 km/s di kerak bumi</td><td>Hanya padat (TIDAK bisa melalui cair)</td><td>Tiba kedua; getaran naik-turun; kerusakan lebih besar dari P</td></tr>
+    <tr><td><strong>Gelombang Permukaan</strong></td><td>Love &amp; Rayleigh</td><td>Kombinasi longitudinal & transversal di permukaan</td><td>Paling lambat: 2–4,5 km/s</td><td>Hanya di permukaan bumi</td><td>Tiba terakhir; amplitudo terbesar; <strong>paling merusak</strong></td></tr>
+  </table>
+  </div>
+
+  <h3>Mengapa Gelombang S Tidak Bisa Melalui Inti Luar?</h3>
+  <p>Gelombang S hanya dapat merambat melalui medium <em>padat</em>. Ketika ilmuwan mengamati bahwa gelombang S <strong>tidak terdeteksi</strong> di sisi bumi yang berlawanan dengan episentrum, mereka menyimpulkan bahwa <strong>inti luar bumi berwujud cair</strong>. Ini adalah salah satu bukti paling kuat bahwa inti luar bumi adalah cairan besi-nikel — sebuah penemuan yang hanya mungkin dilakukan melalui studi gelombang seismik!</p>
+
+  <div class="box tip">
+    <h4>💡 Cara Kerja Seismograf</h4>
+    <ol>
+      <li><strong>Seismograf</strong> terdiri dari massa berat yang digantung pada kerangka yang terikat pada tanah.</li>
+      <li>Saat gempa terjadi, tanah (dan kerangka) bergetar, tetapi massa berat cenderung diam karena inersia.</li>
+      <li>Pergerakan relatif antara massa dan kerangka dicatat pada <strong>seismogram</strong> (kertas atau digital).</li>
+      <li>Dari seismogram, ilmuwan dapat menentukan: magnitudo, lokasi episentrum, kedalaman hiposentrum, dan jenis gelombang.</li>
+    </ol>
+  </div>
+
+  <h3>Menentukan Lokasi Episentrum</h3>
+  <p>Ilmuwan menggunakan selisih waktu tiba gelombang P dan S di tiga stasiun seismograf berbeda untuk menentukan lokasi episentrum. Metode ini disebut <strong>triangulasi</strong>:</p>
+  <div class="formula">Δt = t<sub>S</sub> − t<sub>P</sub> → semakin besar Δt, semakin jauh episentrum dari stasiun</div>
+  <p>Dengan data dari tiga stasiun, ilmuwan dapat menggambar tiga lingkaran (masing-masing dengan jari-jari jarak ke episentrum) dan menemukan titik potongnya — itulah lokasi episentrum.</p>
+</section>
+
+<section id="sub4">
+  <h2>9.4 Skala Pengukuran Gempa: Richter dan Mercalli</h2>
+
+  <p>Untuk mengukur "kekuatan" gempa, digunakan dua skala utama yang mengukur aspek berbeda:</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Aspek</th><th>Skala Richter (M<sub>L</sub>)</th><th>Skala Mercalli (MMI)</th></tr>
+    <tr><td>Mengukur</td><td><strong>Magnitudo</strong> (energi yang dilepaskan di sumber)</td><td><strong>Intensitas</strong> (dampak/kerusakan di suatu lokasi)</td></tr>
+    <tr><td>Sifat nilai</td><td><strong>Objektif</strong> — satu nilai untuk setiap gempa, diukur dengan alat (seismograf)</td><td><strong>Subjektif</strong> — berbeda di setiap lokasi, berdasarkan pengamatan kerusakan</td></tr>
+    <tr><td>Skala</td><td>Logaritmik, tidak terbatas (biasanya 2–9+)</td><td>I–XII (1–12) dalam angka Romawi</td></tr>
+    <tr><td>Kenaikan 1 satuan</td><td>Energi <strong>32× lebih besar</strong></td><td>Tidak ada hubungan matematis tetap</td></tr>
+    <tr><td>Tergantung lokasi</td><td>Tidak — nilai sama di mana pun</td><td>Ya — intensitas berbeda di setiap tempat</td></tr>
+    <tr><td>Contoh</td><td>Gempa Aceh 2004: <strong>9,1 SR</strong></td><td>Di Aceh: <strong>XII MMI</strong> (hancur total); di Jakarta: <strong>III MMI</strong> (terasa lemah)</td></tr>
+  </table>
+  </div>
+
+  <h3>Skala Richter: Skala Logaritmik</h3>
+  <p>Skala Richter bersifat <strong>logaritmik</strong> — setiap kenaikan 1 satuan berarti amplitudo gelombang <strong>10× lebih besar</strong> dan energi yang dilepaskan <strong>32× lebih besar</strong>. Ini berarti:</p>
+  <ul>
+    <li>Gempa 6 SR melepaskan energi <strong>32× lebih besar</strong> dari gempa 5 SR.</li>
+    <li>Gempa 7 SR melepaskan energi <strong>1.000× lebih besar</strong> dari gempa 5 SR (32 × 32).</li>
+    <li>Gempa 9 SR melepaskan energi <strong>1.000.000× lebih besar</strong> dari gempa 5 SR.</li>
+  </ul>
+  <p>Inilah sebabnya gempa 9 SR (seperti Aceh 2004) jauh lebih dahsyat daripada gempa 7 SR — bukan hanya 2× lebih kuat, tetapi <strong>1.000× lebih kuat</strong>!</p>
+
+  <h3>Skala Mercalli: Skala Intensitas</h3>
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Intensitas (MMI)</th><th>Dampak yang Dirasakan</th></tr>
+    <tr><td>I</td><td>Tidak terasa, hanya tercatat di seismograf</td></tr>
+    <tr><td>II–III</td><td>Terasa oleh orang yang diam di lantai atas, benda ringan bergoyang</td></tr>
+    <tr><td>IV–V</td><td>Terasa oleh banyak orang, jendela bergetar, benda jatuh dari rak</td></tr>
+    <tr><td>VI–VII</td><td>Sulit berdiri, kerusakan ringan pada bangunan, plester jatuh</td></tr>
+    <tr><td>VIII–IX</td><td>Bangunan rusak berat, pipa bawah tanah putus, tanah retak</td></tr>
+    <tr><td>X–XII</td><td>Kerusakan total, rel kereta api bengkok, tanah longsor besar, tsunami</td></tr>
+  </table>
+  </div>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 3: Gempa Palu 2018 — Likuefaksi yang Mengubur Kota</h4>
+    <p>Pada 28 September 2018, gempa berkekuatan 7,5 SR mengguncang Palu, Sulawesi Tengah. Gempa ini tidak hanya merusak bangunan, tetapi juga memicu fenomena <strong>likuefaksi</strong> (<em>liquefaction</em>) — tanah yang jenuh air berubah menjadi seperti cairan akibat getaran gempa. Di Kelurahan Petobo dan Balaroa, seluruh pemukiman "tenggelam" ke dalam tanah yang mencair, mengubur ribuan rumah dan menewaskan lebih dari 4.000 orang.</p>
+    <p>Likuefaksi terjadi ketika tanah berpasir yang jenuh air digetarkan kuat. Butiran pasir kehilangan kontak satu sama lain, dan air di antara butiran menahan beban — tanah berubah menjadi "quicksand" (pasir hisap) raksasa. Bangunan di atasnya amblas atau miring seperti kapal yang tenggelam.</p>
+    <p class="hasil">Pembelajaran: Gempa tidak hanya merusak melalui getaran langsung, tetapi juga melalui efek sekunder seperti likuefaksi, longsor, dan tsunami. Pemetaan zona rawan likuefaksi penting untuk perencanaan kota.</p>
+  </div>
+</section>
+
+<section id="sub5">
+  <h2>9.5 Dampak Gempa Bumi</h2>
+
+  <p>Gempa bumi dapat menyebabkan berbagai dampak, baik langsung maupun tidak langsung:</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Jenis Dampak</th><th>Contoh</th><th>Keterangan</th></tr>
+    <tr><td><strong>Kerusakan bangunan</strong></td><td>Rumah roboh, jembatan runtuh, gedung miring</td><td>Dampak paling langsung; bergantung pada kualitas konstruksi</td></tr>
+    <tr><td><strong>Korban jiwa</strong></td><td>Tertimbun reruntuhan, terluka</td><td>Penyebab utama kematian; bisa diminimalkan dengan bangunan tahan gempa</td></tr>
+    <tr><td><strong>Tsunami</strong></td><td>Gelombang raksasa di pantai</td><td>Terjadi jika gempa bawah laut &gt; 7 SR dengan kedalaman dangkal</td></tr>
+    <tr><td><strong>Likuefaksi</strong></td><td>Tanah mencair, bangunan amblas</td><td>Terjadi di tanah berpasir jenuh air; contoh: Palu 2018</td></tr>
+    <tr><td><strong>Tanah longsor</strong></td><td>Bukit runtuh, jalan terputus</td><td>Terutama di daerah pegunungan dengan lereng curam</td></tr>
+    <tr><td><strong>Kebakaran</strong></td><td>Kompor terbalik, kabel listrik putus</td><td>Sering terjadi setelah gempa besar; contoh: Gempa San Francisco 1906</td></tr>
+    <tr><td><strong>Wabah penyakit</strong></td><td>Diare, ISPA di pengungsian</td><td>Akibat sanitasi buruk di tempat pengungsian</td></tr>
+    <tr><td><strong>Dampak psikologis</strong></td><td>Trauma, PTSD, kecemasan</td><td>Terutama pada anak-anak dan penyintas langsung</td></tr>
+    <tr><td><strong>Dampak ekonomi</strong></td><td>Kerugian miliaran rupiah, PHK</td><td>Infrastruktur hancur, aktivitas ekonomi terhenti</td></tr>
+  </table>
+  </div>
+
+  <div class="box warn">
+    <h4>⚠️ Mengapa Gempa di Negara Maju Tidak Selalu Mematikan?</h4>
+    <p>Jepang mengalami ribuan gempa setiap tahun, termasuk gempa 9,0 SR pada 2011 yang memicu tsunami dan bencana nuklir Fukushima. Namun, jumlah korban jiwa dari gempa "biasa" di Jepang relatif kecil dibandingkan dengan gempa berkekuatan sama di negara berkembang. Rahasianya: <strong>bangunan tahan gempa</strong> (<em>earthquake-resistant buildings</em>), <strong>sistem peringatan dini</strong>, dan <strong>edukasi masyarakat</strong> yang matang. Ini membuktikan bahwa <strong>mitigasi bencana</strong> dapat menyelamatkan nyawa.</p>
+  </div>
+</section>
+
+<section id="sub6">
+  <h2>9.6 Mitigasi Bencana Gempa Bumi</h2>
+
+  <p><strong>Mitigasi bencana</strong> adalah serangkaian upaya untuk mengurangi risiko dan dampak bencana. Mitigasi gempa bumi dilakukan dalam tiga tahap: <strong>sebelum</strong>, <strong>saat</strong>, dan <strong>setelah</strong> gempa.</p>
+
+  <h3>9.6.1 Sebelum Gempa (Pra-Bencana)</h3>
+  <ul>
+    <li><strong>Membangun rumah tahan gempa:</strong> menggunakan struktur baja/beton bertulang, fondasi dalam, tidak terlalu tinggi.</li>
+    <li><strong>Menyiapkan tas siaga bencana:</strong> berisi air minum, makanan kering, P3K, senter, radio, uang tunai, dokumen penting.</li>
+    <li><strong>Mengetahui jalur evakuasi:</strong> hafalkan rute keluar dari rumah, sekolah, dan tempat kerja.</li>
+    <li><strong>Mengikuti simulasi gempa:</strong> latihan "Drop, Cover, Hold On" secara rutin.</li>
+    <li><strong>Memasang peredam gempa:</strong> pada bangunan tinggi (base isolation, damping system).</li>
+    <li><strong>Memetakan zona rawan:</strong> hindari membangun di dekat patahan aktif, daerah rawan likuefaksi, atau lereng curam.</li>
+  </ul>
+
+  <h3>9.6.2 Saat Gempa Terjadi</h3>
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Lokasi</th><th>Tindakan yang Harus Dilakukan</th></tr>
+    <tr><td><strong>Di dalam ruangan</strong></td><td><strong>Drop, Cover, Hold On:</strong> (1) Jatuhkan diri ke lantai, (2) Berlindung di bawah meja kokoh, (3) Pegangi kaki meja. Jauhi jendela, rak tinggi, dan benda yang bisa jatuh. <strong>JANGAN lari keluar saat gempa masih berlangsung!</strong></td></tr>
+    <tr><td><strong>Di luar ruangan</strong></td><td>Jauhi bangunan tinggi, pohon besar, tiang listrik, dan jembatan. Cari lapangan terbuka.</td></tr>
+    <tr><td><strong>Di dalam kendaraan</strong></td><td>Tepi kan, berhenti di tempat terbuka, tetap di dalam kendaraan. Jauhi jembatan dan jalan layang.</td></tr>
+    <tr><td><strong>Di pantai</strong></td><td>Segera menuju dataran tinggi setelah gempa berhenti — waspada tsunami! Jika air laut surut drastis, segera lari ke tempat tinggi.</td></tr>
+    <tr><td><strong>Di gedung tinggi</strong></td><td>Jangan gunakan lift! Gunakan tangga darurat setelah guncangan berhenti.</td></tr>
+  </table>
+  </div>
+
+  <h3>9.6.3 Setelah Gempa (Pasca-Bencana)</h3>
+  <ul>
+    <li>Periksa diri dan orang di sekitar — beri pertolongan pertama jika perlu.</li>
+    <li>Evakuasi ke tempat terbuka yang aman — waspada gempa susulan.</li>
+    <li>Matikan listrik, gas, dan air untuk mencegah kebakaran dan kebocoran.</li>
+    <li>Dengarkan informasi resmi dari BMKG dan BNPB melalui radio/TV.</li>
+    <li>Jangan masuk ke bangunan yang rusak — tunggu inspeksi dari ahli.</li>
+    <li>Siap menghadapi gempa susulan (aftershock) yang bisa terjadi berhari-hari setelahnya.</li>
+    <li>Hubungi keluarga melalui SMS (lebih hemat bandwidth daripada telepon saat jaringan padat).</li>
+  </ul>
+
+  <div class="box tip">
+    <h4>💡 Prinsip "Drop, Cover, Hold On"</h4>
+    <p>Ini adalah prosedur standar internasional yang diajarkan oleh <strong>USGS</strong> (United States Geological Survey) dan <strong>BMKG</strong> Indonesia:</p>
+    <ol>
+      <li><strong>DROP</strong> — Jatuhkan diri ke tangan dan lutut (posisi merangkak).</li>
+      <li><strong>COVER</strong> — Lindungi kepala dan leher dengan tangan, berlindung di bawah meja kokoh.</li>
+      <li><strong>HOLD ON</strong> — Pegangi kaki meja, bertahan di posisi itu sampai guncangan berhenti.</li>
+    </ol>
+    <p>Latih prosedur ini minimal 2× setahun di rumah dan sekolah. Dalam gempa, Anda hanya punya waktu <strong>10–20 detik</strong> untuk bertindak sebelum bangunan runtuh — tidak ada waktu untuk panik!</p>
+  </div>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 4: Gempa Cianjur 2022 — Pentingnya Bangunan Tahan Gempa</h4>
+    <p>Pada 21 November 2022, gempa berkekuatan 5,6 SR mengguncang Cianjur, Jawa Barat. Meskipun magnitudonya "hanya" 5,6, gempa ini menewaskan 335 orang dan merusak lebih dari 62.000 rumah. Penyebab utama tingginya korban: <strong>bangunan yang tidak tahan gempa</strong> — banyak rumah dibuat dari bata tanpa tulangan baja, dan sekolah-sekolah roboh menimpa siswa.</p>
+    <p>Sebaliknya, beberapa bangunan yang dibangun dengan standar tahan gempa (seperti kantor BMKG dan beberapa sekolah baru) hanya mengalami kerusakan ringan. Ini membuktikan bahwa <strong>kualitas konstruksi adalah faktor penentu utama</strong> dalam keselamatan saat gempa.</p>
+    <p class="hasil">Pembelajaran: Bangunan tahan gempa bukan kemewahan, tetapi kebutuhan. Investasi pada konstruksi yang aman dapat menyelamatkan nyawa ribuan orang.</p>
+  </div>
+</section>
+
+<section id="sub7">
+  <h2>9.7 Gempa Bumi dalam Kehidupan Sehari-hari dan Tanda Kebesaran Allah</h2>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Bidang</th><th>Aplikasi Pengetahuan Gempa</th><th>Teknologi/Ilmu Terkait</th></tr>
+    <tr><td>Rekayasa struktur</td><td>Desain bangunan tahan gempa</td><td>Base isolation, damping system, baja tulangan</td></tr>
+    <tr><td>Sistem peringatan dini</td><td>Deteksi gempa & tsunami dalam hitungan detik</td><td>Seismograf, buoy tsunami, sirene peringatan</td></tr>
+    <tr><td>Eksplorasi sumber daya</td><td>Mencari minyak, gas, dan mineral</td><td>Seismik refleksi (gelombang buatan)</td></tr>
+    <tr><td>Studi interior bumi</td><td>Memahami struktur dalam bumi</td><td>Analisis gelombang P & S</td></tr>
+    <tr><td>Mitigasi bencana</td><td>Pemetaan zona rawan, perencanaan kota</td><td>GIS, pemetaan patahan, simulasi komputer</td></tr>
+    <tr><td>Edukasi masyarakat</td><td>Pelatihan evakuasi, simulasi gempa</td><td>Program sekolah siaga bencana</td></tr>
+  </table>
+  </div>
+
+  <div class="box dalil">
+    <h4>🕌 Ayat Al-Qur'an tentang Gempa Bumi</h4>
+    <p>Al-Qur'an memiliki satu surat khusus yang membahas gempa bumi: <strong>QS. Az-Zalzalah</strong> (surat ke-99, terdiri dari 8 ayat). Surat ini menggambarkan gempa bumi sebagai salah satu tanda hari kiamat:</p>
+
+    <div class="arab">إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا وَأَخْرَجَتِ الْأَرْضُ أَثْقَالَهَا وَقَالَ الْإِنْسَانُ مَا لَهَا يَوْمَئِذٍ تُحَدِّثُ أَخْبَارَهَا</div>
+    <p class="translit">"Idzā zulzilatil-arḍu zilzālahā, wa akhrajatil-arḍu aṡqālahā, wa qālal-insānu mā lahā. Yawma'idzin tuḥadditsu akhbārahā."</p>
+    <p><em>"Apabila bumi digoncangkan dengan goncangan yang dahsyat, dan bumi telah mengeluarkan beban-beban berat (yang dikandung)nya, dan manusia bertanya: 'Mengapa bumi (jadi begini)?' Pada hari itu bumi menceritakan beritanya."</em> — QS. Az-Zalzalah [99]: 1–4</p>
+    <p>Ayat ini secara menakjubkan menggambarkan tiga hal yang terbukti secara ilmiah: (1) gempa bumi yang dahsyat (<em>zulzilah</em>), (2) bumi "mengeluarkan isi perutnya" — bisa ditafsirkan sebagai magma, mineral, atau fosil yang muncul ke permukaan saat gempa, dan (3) bumi "menceritakan beritanya" — seismolog modern memang "membaca cerita bumi" melalui gelombang seismik untuk memahami struktur dalam bumi!</p>
+
+    <div class="arab">يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمْ ۚ إِنَّ زَلْزَلَةَ السَّاعَةِ شَيْءٌ عَظِيمٌ</div>
+    <p><em>"Hai manusia, bertakwalah kepada Tuhanmu; sesungguhnya kegoncangan hari kiamat itu adalah suatu kejadian yang sangat besar."</em> — QS. Al-Hajj [22]: 1</p>
+    <p>Ayat ini mengingatkan bahwa gempa bumi adalah pengingat akan kekuasaan Allah dan hari kiamat. Namun, ini bukan alasan untuk pasrah tanpa usaha — Islam mengajarkan <em>ikhtiar</em> (berusaha) dan <em>tawakal</em> (berserah diri) secara seimbang.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4>📜 Hadits tentang Gempa sebagai Tanda Kiamat</h4>
+    <p>لَا تَقُومُ السَّاعَةُ حَتَّى تَكْثُرَ الزَّلَازِلُ</p>
+    <p><em>"Tidak akan terjadi kiamat hingga gempa bumi semakin banyak."</em> — HR. Bukhari dalam <em>Al-Fitan</em> no. 7117</p>
+    <p>Hadits ini menarik karena menyebutkan bahwa gempa bumi akan "semakin banyak" menjelang kiamat. Dalam konteks modern, kita memang menyaksikan peningkatan frekuensi dan intensitas bencana alam — meskipun sebagian besar disebabkan oleh meningkatnya populasi manusia di zona rawan bencana dan kemampuan deteksi yang lebih baik.</p>
+    <p>Pesan hadits ini bukan untuk menakut-nakuti, tetapi untuk mengingatkan agar kita selalu siap — baik secara spiritual (dengan iman dan amal saleh) maupun secara duniawi (dengan ilmu mitigasi bencana).</p>
+  </div>
+</section>
+
+<section id="sub8">
+  <h2>9.8 Eksperimen Sederhana: Memahami Gempa Bumi</h2>
+
+  <h3>Percobaan 1 — Simulasi Gelombang Seismik dengan Slinky</h3>
+  <p><strong>Alat:</strong> slinky (pegas mainan) panjang, lantai licin.</p>
+  <ol>
+    <li>Minta teman memegang satu ujung slinky, Anda memegang ujung lain. Regangkan slinky di lantai.</li>
+    <li><strong>Gelombang P:</strong> Dorong dan tarik ujung slinky secara horizontal (sejajar lantai). Amati rapatan dan renggangan yang merambat — ini adalah gelombang longitudinal, analog dengan gelombang P.</li>
+    <li><strong>Gelombang S:</strong> Gerakkan ujung slinky naik-turun (tegak lurus lantai). Amati bukit dan lembah yang merambat — ini adalah gelombang transversal, analog dengan gelombang S.</li>
+    <li><strong>Gelombang Permukaan:</strong> Gerakkan ujung slinky dalam gerakan melingkar. Amati gerakan kompleks yang merambat — analog dengan gelombang Love/Rayleigh.</li>
+    <li><strong>Kesimpulan:</strong> Gelombang P paling cepat (longitudinal), gelombang S lebih lambat (transversal), gelombang permukaan paling lambat tetapi paling merusak.</li>
+  </ol>
+
+  <h3>Percobaan 2 — Simulasi Likuefaksi</h3>
+  <p><strong>Alat:</strong> wadah plastik bening, pasir kering, air, kelereng/batu kecil (sebagai "bangunan").</p>
+  <ol>
+    <li>Isi wadah dengan pasir kering hingga 3/4 penuh. Letakkan kelereng di atas pasir — ini adalah "bangunan".</li>
+    <li>Tuang air perlahan hingga pasir jenuh (air terlihat di permukaan). Kelereng tetap stabil.</li>
+    <li>Goyang wadah dengan kuat (simulasi gempa). Amati apa yang terjadi!</li>
+    <li><strong>Hasil:</strong> pasir berubah menjadi seperti cairan, kelereng "tenggelam" atau miring — ini adalah likuefaksi!</li>
+    <li><strong>Kesimpulan:</strong> tanah berpasir jenuh air dapat kehilangan kekuatan saat digetarkan, menyebabkan bangunan amblas.</li>
+  </ol>
+
+  <h3>Percobaan 3 — Membuat Seismograf Sederhana</h3>
+  <p><strong>Alat:</strong> kotak sepatu, benang, pemberat (baut/mur besar), spidol, kertas gulung, selotip.</p>
+  <ol>
+    <li>Gantung pemberat dari bagian atas kotak sepatu menggunakan benang (seperti bandul).</li>
+    <li>Tempelkan spidol pada pemberat sehingga ujungnya menyentuh kertas gulung di dasar kotak.</li>
+    <li>Gulung kertas perlahan sambil menggoyang kotak (simulasi gempa).</li>
+    <li>Amati garis yang digambar spidol pada kertas — ini adalah "seismogram" sederhana!</li>
+    <li><strong>Kesimpulan:</strong> saat kotak (tanah) bergetar, pemberat (massa inersia) cenderung diam, sehingga spidol menggambar pola getaran pada kertas.</li>
+  </ol>
+
+  <div class="box warn">
+    <h4>⚠️ Kesalahan yang Sering Terjadi</h4>
+    <ul>
+      <li>Menyamakan magnitudo dengan intensitas — magnitudo adalah energi di sumber (satu nilai), intensitas adalah dampak di lokasi (berbeda di setiap tempat).</li>
+      <li>Menganggap gempa besar selalu lebih mematikan — gempa dangkal di pemukiman padat bisa lebih mematikan daripada gempa besar di laut dalam.</li>
+      <li>Lari keluar saat gempa masih berlangsung — ini berbahaya karena bisa tertimpa reruntuhan! Lakukan "Drop, Cover, Hold On" dulu.</li>
+      <li>Menggunakan lift saat gempa — lift bisa terjebak jika listrik padam.</li>
+      <li>Mengabaikan gempa susulan — gempa susulan bisa terjadi berhari-hari setelah gempa utama dan sama berbahayanya.</li>
+      <li>Tidak menyiapkan tas siaga bencana — banyak korban meninggal karena tidak siap, bukan karena gempanya.</li>
+      <li>Menganggap tsunami selalu langsung datang setelah gempa — tsunami bisa datang 10–30 menit setelah gempa, memberi waktu untuk evakuasi.</li>
+      <li>Tidak memperhatikan peringatan BMKG — selalu pantau informasi resmi, bukan hoaks di media sosial.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Kesimpulan</h2>
+  <ol>
+    <li>Gempa bumi adalah getaran permukaan bumi akibat pelepasan energi tiba-tiba dari dalam bumi, merambat sebagai gelombang seismik. Di Indonesia, gempa tektonik (akibat pergerakan lempeng) adalah yang paling sering dan paling berbahaya.</li>
+    <li>Istilah penting: <strong>hiposentrum</strong> (titik sumber di dalam bumi), <strong>episentrum</strong> (titik di permukaan tepat di atas hiposentrum), <strong>magnitudo</strong> (energi di sumber), dan <strong>intensitas</strong> (dampak di lokasi).</li>
+    <li>Tiga jenis gelombang seismik: <strong>gelombang P</strong> (primer, longitudinal, tercepat, melalui semua medium), <strong>gelombang S</strong> (sekunder, transversal, hanya melalui padat), dan <strong>gelombang permukaan</strong> (terlambat, amplitudo terbesar, paling merusak).</li>
+    <li>Dua skala pengukuran gempa: <strong>Skala Richter</strong> (magnitudo, logaritmik, satu nilai per gempa) dan <strong>Skala Mercalli</strong> (intensitas, berdasarkan kerusakan, berbeda di setiap lokasi).</li>
+    <li>Dampak gempa meliputi: kerusakan bangunan, korban jiwa, tsunami, likuefaksi, tanah longsor, kebakaran, wabah penyakit, dan dampak psikologis-ekonomi.</li>
+    <li>Mitigasi bencana dilakukan dalam tiga tahap: <strong>sebelum</strong> (bangunan tahan gempa, tas siaga, simulasi), <strong>saat</strong> (Drop, Cover, Hold On), dan <strong>setelah</strong> (evakuasi, cek korban, waspada gempa susulan).</li>
+    <li>Al-Qur'an telah membahas gempa bumi dalam QS. Az-Zalzalah (surat khusus tentang gempa) dan QS. Al-Hajj: 1. Hadits Nabi menyebutkan bahwa gempa akan semakin banyak menjelang kiamat. Memahami gempa adalah bentuk ikhtiar — berusaha melindungi diri dengan ilmu, sambil bertawakal kepada Allah.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Daftar Pustaka</h2>
+  <ol>
+    <li>Al-Qur'an al-Karim. QS. Az-Zalzalah [99]: 1–8; QS. Al-Hajj [22]: 1–2; QS. Al-A'raf [7]: 78.</li>
+    <li>Imam al-Bukhari. <em>Shahih al-Bukhari</em>, Kitab al-Fitan, no. 7117.</li>
+    <li>Kanginan, M. (2017). <em>Ilmu Pengetahuan Alam SMP/MTs Kelas VII</em>. Jakarta: Erlangga.</li>
+    <li>BMKG. (2023). <em>Panduan Mitigasi Gempa Bumi dan Tsunami</em>. Jakarta: Badan Meteorologi, Klimatologi, dan Geofisika.</li>
+    <li>USGS. (2023). <em>Earthquake Basics</em>. Reston: United States Geological Survey.</li>
+    <li>Bolt, B. A. (2004). <em>Earthquakes</em> (5th ed.). New York: W.H. Freeman.</li>
+    <li>Yeats, R. S. (2012). <em>Active Faults of the World</em>. Cambridge: Cambridge University Press.</li>
+    <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2022). <em>Buku Panduan Guru Ilmu Pengetahuan Alam untuk SMP/MTs Kelas VII</em>. Jakarta: Pusat Kurikulum dan Perbukuan.</li>
+    <li>Hasanah, U. (2026). <em>Ilmu Pengetahuan Alam: Getaran, Gelombang, Bunyi, Cahaya, Bumi, Cuaca, dan Tekanan</em>. Batusangkar: SMP IT ABI Center.</li>
+  </ol>
+</section>
+
+<div class="foot-nav">
+  <a href="index.html">← Kembali ke Daftar Bab</a> |
+  <a href="#top">↑ Ke Atas</a> |
+  <a href="10.html">Pertemuan 10: Cuaca dan Pengaruhnya terhadap Kehidupan →</a>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<div class="ujian" id="ujian">
+  <h2>📋 Uji Formatif 9: Gempa Bumi</h2>
+  <div class="meta">
+    📝 <strong>Bagian A:</strong> Pilihan Ganda (10 soal × skor 10 = 100) &nbsp;•&nbsp; ✍️ <strong>Bagian B:</strong> Essay (5 soal × skor 20 = 100)<br>
+    📚 <strong>Materi:</strong> Pengertian gempa, penyebab, hiposentrum & episentrum, gelombang seismik (P, S, permukaan), skala Richter & Mercalli, mitigasi bencana<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </div>
+
+  <form id="formUjian" action="https://formsubmit.co/uswatun.hasanah92679@guru.smp.belajar.id" method="POST">
+    <input type="hidden" name="_subject" id="fSubject" value="">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="Mata Pelajaran" value="IPA — Pertemuan 9: Gempa Bumi">
+    <input type="hidden" name="Skor Bagian A (PG)" id="fSkorPG" value="">
+    <input type="hidden" name="Status Bagian B (Essay)" value="Menunggu penilaian guru">
+    <input type="hidden" name="Waktu Kirim" id="fWaktuKirim" value="">
+    <input type="hidden" name="Rangkuman Jawaban PG" id="fRangkumanPG" value="">
+
+    <div class="field"><label>📋 Data Siswa</label></div>
+    <div class="field"><label>Nama Lengkap *</label><input type="text" name="Nama Lengkap" id="dNama" placeholder="Contoh: Aisyah Nur Ramadhani" required></div>
+    <div class="field"><label>NIS / NISN *</label><input type="text" name="NIS/NISN" id="dNis" placeholder="Nomor induk siswa" required></div>
+    <div class="field"><label>No. Absen</label><input type="number" name="No. Absen" id="dAbsen" min="1" placeholder="Contoh: 12"></div>
+    <div class="field"><label>Kelas *</label>
+      <select name="Kelas" id="dKelas" required>
+        <option value="">— Pilih Kelas —</option>
+        <option value="VII">VII (Tujuh)</option>
+        <option value="VIII" selected>VIII (Delapan)</option>
+        <option value="IX">IX (Sembilan)</option>
+      </select>
+    </div>
+    <div class="field"><label>Semester *</label>
+      <select name="Semester" id="dSem" required>
+        <option value="">— Pilih Semester —</option>
+        <option value="Ganjil">Ganjil</option>
+        <option value="Genap">Genap</option>
+      </select>
+    </div>
+    <div class="field"><label>📅 Tanggal Ujian *</label><input type="date" name="Tanggal Ujian" id="dTanggal" required></div>
+    <div class="field"><label>Sekolah</label><input type="text" name="Sekolah" value="SMP IT ABI Center" readonly></div>
+
+    <div class="field"><label>📋 Bagian A — Pilihan Ganda (pilih satu jawaban tiap soal)</label></div>
+
+    <div class="soal"><div class="q">1. Gempa bumi yang disebabkan oleh pergerakan lempeng tektonik disebut gempa...</div>
+      <label class="opsi"><input type="radio" name="Soal 1" value="a"><span>a. Tektonik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="b"><span>b. Vulkanik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="c"><span>c. Runtuhan</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="d"><span>d. Buatan</span></label></div>
+
+    <div class="soal"><div class="q">2. Titik di permukaan bumi yang tepat berada di atas hiposentrum disebut...</div>
+      <label class="opsi"><input type="radio" name="Soal 2" value="a"><span>a. Hiposentrum</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="b"><span>b. Episentrum</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="c"><span>c. Fokus</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="d"><span>d. Patahan</span></label></div>
+
+    <div class="soal"><div class="q">3. Gelombang seismik yang pertama kali tiba di seismograf dan dapat merambat melalui semua medium (padat, cair, gas) adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 3" value="a"><span>a. Gelombang P (Primer)</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="b"><span>b. Gelombang S (Sekunder)</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="c"><span>c. Gelombang permukaan</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="d"><span>d. Gelombang Love</span></label></div>
+
+    <div class="soal"><div class="q">4. Skala yang mengukur intensitas gempa berdasarkan dampak kerusakan di suatu lokasi adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 4" value="a"><span>a. Skala Richter</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="b"><span>b. Skala Mercalli</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="c"><span>c. Skala Beaufort</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="d"><span>d. Skala Fujita</span></label></div>
+
+    <div class="soal"><div class="q">5. Gempa yang disebabkan oleh aktivitas gunung api (naiknya magma) disebut gempa...</div>
+      <label class="opsi"><input type="radio" name="Soal 5" value="a"><span>a. Tektonik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="b"><span>b. Buatan</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="c"><span>c. Vulkanik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="d"><span>d. Runtuhan</span></label></div>
+
+    <div class="soal"><div class="q">6. Fenomena tanah berpasir jenuh air yang berubah menjadi seperti cairan saat gempa disebut...</div>
+      <label class="opsi"><input type="radio" name="Soal 6" value="a"><span>a. Subduksi</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="b"><span>b. Likuefaksi</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="c"><span>c. Tsunami</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="d"><span>d. Erosi</span></label></div>
+
+    <div class="soal"><div class="q">7. Alat yang digunakan untuk mencatat getaran gempa bumi disebut...</div>
+      <label class="opsi"><input type="radio" name="Soal 7" value="a"><span>a. Seismograf</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="b"><span>b. Barometer</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="c"><span>c. Termometer</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="d"><span>d. Anemometer</span></label></div>
+
+    <div class="soal"><div class="q">8. Gelombang seismik yang paling merusak bangunan di permukaan bumi adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 8" value="a"><span>a. Gelombang P, karena paling cepat</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="b"><span>b. Gelombang S, karena transversal</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="c"><span>c. Gelombang permukaan, karena amplitudo terbesar</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="d"><span>d. Semua gelombang sama merusaknya</span></label></div>
+
+    <div class="soal"><div class="q">9. Indonesia sangat rawan gempa bumi karena...</div>
+      <label class="opsi"><input type="radio" name="Soal 9" value="a"><span>a. Berada di khatulistiwa</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="b"><span>b. Merupakan negara kepulauan</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="c"><span>c. Terletak di pertemuan tiga lempeng tektonik besar dan Cincin Api Pasifik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="d"><span>d. Memiliki banyak sungai besar</span></label></div>
+
+    <div class="soal"><div class="q">10. Tindakan yang PALING TEPAT saat gempa terjadi dan Anda berada di dalam ruangan adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 10" value="a"><span>a. Lari keluar gedung secepat mungkin</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="b"><span>b. Drop, Cover, Hold On — berlindung di bawah meja kokoh</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="c"><span>c. Menggunakan lift untuk turun ke lantai dasar</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="d"><span>d. Berdiri di dekat jendela untuk melihat keadaan luar</span></label></div>
+
+    <div class="field"><label>✍️ Bagian B — Essay (jawab dengan uraian sendiri)</label></div>
+
+    <div class="soal"><div class="q">1. Jelaskan perbedaan antara hiposentrum dan episentrum! Mengapa episentrum biasanya mengalami kerusakan paling parah? Berikan analogi untuk memudahkan pemahaman!</div>
+      <textarea name="Essay 1" id="e1" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">2. Bandingkan tiga jenis gelombang seismik (P, S, dan permukaan) dari segi: (a) jenis gelombang, (b) cepat rambat, (c) medium yang dapat dilalui, dan (d) dampak terhadap bangunan! Mengapa gelombang S tidak dapat melalui inti luar bumi?</div>
+      <textarea name="Essay 2" id="e2" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">3. Jelaskan perbedaan antara Skala Richter dan Skala Mercalli! Mengapa gempa yang sama bisa memiliki intensitas Mercalli yang berbeda di dua lokasi yang berbeda? Berikan contoh konkret!</div>
+      <textarea name="Essay 3" id="e3" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">4. Jelaskan fenomena likuefaksi yang terjadi pada Gempa Palu 2018! Bagaimana proses terjadinya likuefaksi, dan mengapa fenomena ini sangat berbahaya bagi bangunan? Sebutkan minimal tiga tindakan mitigasi untuk mengurangi risiko likuefaksi!</div>
+      <textarea name="Essay 4" id="e4" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">5. Renungkan QS. Az-Zalzalah ayat 1–4 tentang gempa bumi. Bagaimana pemahaman Anda tentang gempa bumi (sebagai fenomena alam yang dapat dipelajari secara ilmiah) dapat memperkuat keimanan terhadap kebesaran Allah SWT? Rancanglah "Rencana Keselamatan Keluarga" sederhana untuk menghadapi gempa bumi di rumah Anda!</div>
+      <textarea name="Essay 5" id="e5" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="status" id="statusMsg"></div>
+
+    <div class="hasil-box" id="hasilBox">
+      <div style="font-weight:700;color:var(--primary-dark)">📊 Hasil Uji Formatif</div>
+      <div class="big" id="skorPG">0</div>
+      <div id="skorDetail">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru</div>
+    </div>
+
+    <div class="btn-row no-print">
+      <button type="button" class="btn-submit" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn-pdf" onclick="window.print()">📥 UNDUH PDF LENGKAP (Cetak/Simpan PDF)</button>
+      <button type="button" class="btn-score" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn-mail" onclick="kirimEmailGuru()">✉️ KIRIM EMAIL GURU</button>
+      <button type="button" class="btn-reset" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+  </form>
+</div>
+
+</div><!-- /container -->
+
+<footer class="page">
+  © 2026 Uswatun Hasanah, S.Pd., Gr — SMP IT ABI Center<br>
+  📧 <a href="mailto:uswatun.hasanah92679@guru.smp.belajar.id" style="color:var(--accent)">uswatun.hasanah92679@guru.smp.belajar.id</a>
+</footer>
+
+<script>
+/* ============================================================
+   FUNGSI UJI FORMATIF — GEMPA BUMI
+   ============================================================ */
+const KUNCI = { "Soal 1":"a","Soal 2":"b","Soal 3":"a","Soal 4":"b","Soal 5":"c",
+                "Soal 6":"b","Soal 7":"a","Soal 8":"c","Soal 9":"c","Soal 10":"b" };
+const form = document.getElementById('formUjian');
+
+function tampilkanStatus(msg){
+  const s = document.getElementById('statusMsg');
+  s.textContent = msg; s.style.display = 'block';
+  s.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function hitungSkor(){
+  let benar = 0, rangkuman = [];
+  for (const q in KUNCI){
+    const sel = form.querySelector('input[name="'+q+'"]:checked');
+    const val = sel ? sel.value : '(kosong)';
+    if (sel && sel.value === KUNCI[q]) benar++;
+    rangkuman.push(q.replace('Soal ','') + ':' + val);
+  }
+  return { skor: benar * 10, rangkuman: rangkuman.join(' | ') };
+}
+
+function kirimJawaban(){
+  const nama = document.getElementById('dNama').value.trim();
+  const nis  = document.getElementById('dNis').value.trim();
+  const kelas= document.getElementById('dKelas').value;
+  const sem  = document.getElementById('dSem').value;
+  const tgl  = document.getElementById('dTanggal').value;
+  if(!nama || !nis || !kelas || !sem || !tgl){
+    tampilkanStatus('⚠️ Mohon lengkapi semua data siswa (Nama, NIS/NISN, Kelas, Semester, Tanggal Ujian) terlebih dahulu!'); return;
+  }
+  for (const q in KUNCI){
+    if (!form.querySelector('input[name="'+q+'"]:checked')){
+      tampilkanStatus('⚠️ Soal pilihan ganda nomor ' + q.replace('Soal ','') + ' belum dijawab!'); return;
+    }
+  }
+  for (let i=1;i<=5;i++){
+    if (!document.getElementById('e'+i).value.trim()){
+      tampilkanStatus('⚠️ Essay nomor ' + i + ' belum dijawab! Mohon isi semua 5 soal essay.'); return;
+    }
+  }
+  const { skor, rangkuman } = hitungSkor();
+  document.getElementById('skorPG').textContent = skor;
+  document.getElementById('skorDetail').textContent =
+    'Bagian A (PG): ' + skor + '/100 | Bagian B (Essay): dinilai oleh guru';
+  document.getElementById('hasilBox').scrollIntoView({behavior:'smooth'});
+
+  document.getElementById('fSkorPG').value = skor + '/100';
+  document.getElementById('fRangkumanPG').value = rangkuman;
+  document.getElementById('fWaktuKirim').value = new Date().toLocaleString('id-ID');
+  document.getElementById('fSubject').value =
+    'Hasil Uji Formatif 9 - Gempa Bumi | ' + nama + ' (Kelas ' + kelas + ') | Skor PG: ' + skor + '/100';
+
+  try { localStorage.setItem('ujf9_gempa', JSON.stringify({nama:nama, skor:skor})); } catch(e){}
+  setTimeout(()=> form.submit(), 1200);
+}
+
+function unduhSkor(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const tgl = document.getElementById('dTanggal').value || '-';
+  const isi =
+'==============================================\n' +
+' HASIL UJI FORMATIF 9 — GEMPA BUMI\n' +
+' Buku: ILMU PENGETAHUAN ALAM — SMP IT ABI Center\n' +
+'==============================================\n' +
+' Nama        : ' + nama + '\n' +
+' Kelas       : ' + kelas + '\n' +
+' Tanggal     : ' + tgl + '\n' +
+'----------------------------------------------\n' +
+' Bagian A (PG)     : ' + skor + ' / 100\n' +
+' Bagian B (Essay)  : dinilai oleh guru\n' +
+'----------------------------------------------\n' +
+' Catatan: Skor PG dihitung otomatis dari 10 soal.\n' +
+' Nilai akhir = (PG + Essay) / 2\n' +
+'==============================================\n';
+  const blob = new Blob([isi], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'Skor-Uji-Formatif-9-GempaBumi.txt';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+function kirimEmailGuru(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const body =
+    'Assalamu\'alaikum Wr. Wb.%0D%0A%0D%0A' +
+    'Yth. Ibu Uswatun Hasanah, S.Pd., Gr%0D%0A%0D%0A' +
+    'Berikut hasil Uji Formatif 9 (Gempa Bumi):%0D%0A%0D%0A' +
+    'Nama   : ' + encodeURIComponent(nama) + '%0D%0A' +
+    'Kelas  : ' + kelas + '%0D%0A' +
+    'Skor PG: ' + skor + '/100%0D%0A%0D%0A' +
+    'Jawaban lengkap telah dikirim melalui form uji formatif.%0D%0A%0D%0A' +
+    'Wassalamu\'alaikum Wr. Wb.';
+  window.location.href = 'mailto:uswatun.hasanah92679@guru.smp.belajar.id?subject=' +
+    encodeURIComponent('Hasil Uji Formatif 9 - Gempa Bumi - ' + nama) + '&body=' + body;
+}
+
+function mulaiUlang(){
+  if (confirm('Yakin ingin mengosongkan semua jawaban dan memulai ulang ujian?')){
+    form.reset();
+    document.getElementById('skorPG').textContent = '0';
+    document.getElementById('skorDetail').textContent = 'Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru';
+    document.getElementById('statusMsg').style.display = 'none';
+    document.getElementById('ujian').scrollIntoView({behavior:'smooth'});
+  }
+}
+
+window.addEventListener('DOMContentLoaded', ()=>{
+  document.getElementById('dTanggal').valueAsDate = new Date();
+  try {
+    const last = JSON.parse(localStorage.getItem('ujf9_gempa') || 'null');
+    if (last && last.skor !== undefined){
+      document.getElementById('skorDetail').textContent =
+        'Bagian A (PG): ' + last.skor + '/100 | Bagian B (Essay): dinilai oleh guru (percobaan ' + (last.nama||'-') + ' lalu)';
+    }
+  } catch(e){}
+});
+</script>
+
+</body>
+</html>

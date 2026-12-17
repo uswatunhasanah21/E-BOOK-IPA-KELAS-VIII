@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ILMU PENGETAHUAN ALAM — Uswatun Hasanah, S.Pd., Gr</title>
+<meta name="description" content="Buku ILMU PENGETAHUAN ALAM (4 Bab, 16 Pertemuan) oleh Uswatun Hasanah, S.Pd., Gr — SMP IT ABI Center. Getaran, Gelombang, Bunyi, Cahaya, Materi, Bumi, Cuaca, dan Tekanan.">
+<style>
+  :root{
+    --primary:#0e7c66; --primary-dark:#0a5a4a; --ink:#14312a;
+    --accent:#f2a541; --bg:#f6faf8; --card:#ffffff; --line:#dce9e4;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+  img{max-width:100%;display:block}
+  a{text-decoration:none}
+  section{scroll-margin-top:80px;padding:70px 20px}
+  .wrap{max-width:1080px;margin:0 auto}
+  h2.sec-title{font-size:2rem;text-align:center;color:var(--primary-dark)}
+  p.sec-sub{text-align:center;color:#5b7a72;margin:8px auto 40px;max-width:640px}
+
+  /* NAVBAR */
+  nav{position:sticky;top:0;z-index:50;background:var(--primary-dark);box-shadow:0 2px 10px rgba(0,0,0,.2)}
+  .nav-in{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:14px 20px}
+  .brand{color:#fff;font-weight:700;letter-spacing:.5px}
+  .brand span{color:var(--accent)}
+  .nav-links{display:flex;flex-wrap:wrap;gap:6px}
+  .nav-links a{color:#dff0ea;padding:8px 14px;border-radius:8px;font-size:.92rem;transition:.2s}
+  .nav-links a:hover{background:rgba(255,255,255,.15)}
+  .nav-links a.cta{background:var(--accent);color:#3a2405;font-weight:700}
+
+  /* HERO */
+  .hero{background:linear-gradient(135deg,var(--primary-dark),var(--primary));color:#fff;padding:80px 20px}
+  .hero-in{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+  .hero h1{font-size:2.6rem;line-height:1.2;margin-bottom:14px}
+  .hero .tagline{color:#cdeee4;font-size:1.15rem;margin-bottom:10px}
+  .hero .lead{color:#eaf7f2;margin-bottom:18px}
+  .hero .author{font-weight:700;margin-bottom:26px}
+  .btn{display:inline-block;padding:14px 26px;border-radius:10px;font-weight:700;transition:.25s;margin:5px 8px 5px 0}
+  .btn-primary{background:var(--accent);color:#3a2405}
+  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.25)}
+  .btn-ghost{border:2px solid #ffffff;color:#fff}
+  .btn-ghost:hover{background:#fff;color:var(--primary-dark)}
+  .cover-card{background:#fff;border-radius:16px;padding:14px;box-shadow:0 20px 50px rgba(0,0,0,.35);justify-self:center;max-width:340px}
+  .cover-card img{border-radius:10px;width:100%}
+  .cover-card figcaption{text-align:center;font-size:.85rem;color:#666;padding-top:10px}
+
+  /* ABOUT */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;margin-bottom:45px}
+  .about-text p{margin-bottom:14px;color:#33544c}
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+  .feature{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;transition:.25s}
+  .feature:hover{transform:translateY(-5px);box-shadow:0 12px 26px rgba(14,124,102,.15)}
+  .feature .ico{font-size:1.8rem}
+  .feature h3{color:var(--primary-dark);margin:8px 0 6px;font-size:1.05rem}
+  .feature p{font-size:.92rem;color:#5b7a72}
+
+  /* DETAIL TABLE */
+  table.detail{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+  table.detail th,table.detail td{padding:13px 18px;border-bottom:1px solid var(--line);text-align:left;font-size:.95rem}
+  table.detail th{background:var(--primary-dark);color:#fff;width:220px}
+  table.detail tr:last-child th,table.detail tr:last-child td{border-bottom:none}
+
+  /* AUTHOR */
+  .author-sec{background:var(--primary-dark);color:#fff}
+  .author-sec h2.sec-title{color:#fff}
+  .author-sec p.sec-sub{color:#bfe3d8}
+  .author-grid{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:center}
+  .author-grid img{border-radius:14px;box-shadow:0 15px 40px rgba(0,0,0,.4);aspect-ratio:4/5;object-fit:cover;width:100%}
+  .author-grid h3{color:var(--accent);font-size:1.5rem;margin-bottom:4px}
+  .author-grid .role{color:#bfe3d8;margin-bottom:14px;font-style:italic}
+  .author-grid p{color:#eaf7f2;margin-bottom:12px}
+  .author-meta{display:flex;flex-wrap:wrap;gap:14px;margin-top:16px;font-size:.9rem}
+  .author-meta a{color:var(--accent);font-weight:700}
+  .author-meta span{background:rgba(255,255,255,.1);padding:6px 14px;border-radius:20px}
+
+  /* TOC */
+  .chapter{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin-bottom:22px}
+  .chapter h3{color:var(--primary-dark);margin-bottom:4px}
+  .chapter .range{font-size:.85rem;color:#7a9a90;margin-bottom:14px}
+  .toc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+  .toc-item{display:flex;align-items:center;gap:12px;background:#f0f8f5;border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ink);transition:.2s}
+  .toc-item:hover{background:var(--primary);color:#fff;transform:translateX(4px)}
+  .toc-item .num{flex:0 0 34px;height:34px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem}
+  .toc-item:hover .num{background:#fff;color:var(--primary)}
+  .toc-item.exam{background:#fdf3e3;border-color:#f2d9a8}
+  .toc-item.exam .num{background:var(--accent);color:#3a2405}
+  .toc-item.exam:hover{background:var(--accent);color:#3a2405}
+  .toc-item.exam:hover .num{background:#fff}
+  .toc-note{text-align:center;color:#5b7a72;font-size:.9rem;margin-top:10px}
+
+  /* SOROTAN */
+  .videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+  .video-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;text-align:center;transition:.25s}
+  .video-card:hover{transform:translateY(-5px);box-shadow:0 12px 26px rgba(14,124,102,.15)}
+  .video-card .ico{font-size:2.2rem}
+  .video-card h3{color:var(--primary-dark);margin:10px 0 6px;font-size:1.05rem}
+  .video-card p{font-size:.9rem;color:#5b7a72}
+
+  /* TESTIMONI */
+  .testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+  .testi{background:var(--card);border-left:5px solid var(--accent);border-radius:12px;padding:26px;box-shadow:0 6px 18px rgba(0,0,0,.05)}
+  .testi p{font-style:italic;color:#33544c;margin-bottom:16px}
+  .testi .name{font-weight:700;color:var(--primary-dark)}
+  .testi .role{font-size:.85rem;color:#7a9a90}
+
+  /* RESPON */
+  .respon-sec{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;text-align:center}
+  .respon-sec h2.sec-title{color:#fff}
+  .respon-sec p{max-width:640px;margin:10px auto 26px;color:#eaf7f2}
+  .btn-light{background:#fff;color:var(--primary-dark)}
+  .btn-light:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.25)}
+
+  /* CTA */
+  .cta-box{background:var(--card);border:2px dashed var(--primary);border-radius:18px;padding:50px 30px;text-align:center;max-width:760px;margin:0 auto}
+  .cta-box h2{color:var(--primary-dark);font-size:1.8rem;margin-bottom:12px}
+  .cta-box p{color:#5b7a72;margin-bottom:24px}
+  .cta-box small{display:block;margin-top:16px;color:#7a9a90}
+
+  /* FOOTER */
+  footer{background:#0b2c25;color:#bfe3d8;text-align:center;padding:40px 20px;font-size:.9rem}
+  footer a{color:var(--accent)}
+  footer .quote{font-style:italic;margin-top:14px;color:#8fc4b5}
+
+  @media(max-width:820px){
+    .hero-in,.about-grid,.author-grid{grid-template-columns:1fr}
+    .hero h1{font-size:2rem}
+    .author-grid img{max-width:280px;margin:0 auto}
+    table.detail th{width:130px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+  <div class="nav-in">
+    <div class="brand">📘 IPA <span>ABI Center</span></div>
+    <div class="nav-links">
+      <a href="#about">Tentang Buku</a>
+      <a href="#author">Penulis</a>
+      <a href="#toc">Daftar Isi</a>
+      <a href="#testi">Testimoni</a>
+      <a href="#respon">Respon Pembaca</a>
+      <a href="#cta" class="cta">Pesan Sekarang</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="hero-in">
+    <div>
+      <h1>ILMU PENGETAHUAN ALAM</h1>
+      <p class="tagline">Getaran, Gelombang, Bunyi, Cahaya, Bumi, Cuaca, dan Tekanan</p>
+      <p class="lead">Dari Ruang Kelas ke Pemahaman Bermakna — Memadukan Konsep Sains, Eksperimen Sederhana, dan Konteks Kehidupan Sehari-hari dalam Satu Buku Ajar yang Komprehensif (4 Bab, 16 Pertemuan).</p>
+      <p class="author">Oleh: <strong>Uswatun Hasanah, S.Pd., Gr</strong></p>
+      <a href="#cta" class="btn btn-primary">📖 Pesan Buku Sekarang</a>
+      <a href="#toc" class="btn btn-ghost">🗂️ Lihat Daftar Isi</a>
+    </div>
+    <figure class="cover-card">
+      <!-- GANTI COVER: cukup timpa file "cover-buku.png" di folder ini -->
+      <img data-book-cover alt="Cover Buku ILMU PENGETAHUAN ALAM">
+      <figcaption>Cover Buku — <em>cover-buku.png</em></figcaption>
+    </figure>
+  </div>
+</header>
+
+<!-- ================= TENTANG BUKU ================= -->
+<section id="about">
+  <div class="wrap">
+    <h2 class="sec-title">Tentang Buku</h2>
+    <p class="sec-sub">Mengapa Buku Ini Penting?</p>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Buku <strong>ILMU PENGETAHUAN ALAM</strong> ini hadir sebagai buku ajar yang disusun sistematis untuk menemani proses belajar sains di jenjang SMP, khususnya pada materi <em>Getaran, Gelombang, dan Bunyi; Cahaya dan Materi; Bumi, Gempa, dan Cuaca; serta Tekanan dalam Kehidupan</em>.</p>
+        <p>Disusun dalam <strong>4 Bab dengan 16 pertemuan</strong> — lengkap dengan Ujian Tengah Semester (pertemuan ke-7) dan Ujian Akhir Semester (pertemuan ke-16) — buku ini memandu siswa memahami konsep mulai dari fenomena sederhana di sekitar, percobaan yang aman dilakukan, hingga penerapan dalam kehidupan nyata dan nilai-nilai keislaman.</p>
+        <p>Ditulis oleh <strong>Uswatun Hasanah, S.Pd., Gr</strong>, guru IPA di <strong>SMP IT ABI Center</strong>, buku ini memadukan pendekatan <em>scientific literacy</em> dengan instruksi yang terukur dan mudah diikuti, baik oleh siswa, guru, maupun orang tua yang mendampingi belajar di rumah.</p>
+      </div>
+      <div class="features">
+        <div class="feature"><div class="ico">🧪</div><h3>Eksperimen Sederhana &amp; Aman</h3><p>Langkah praktikum dengan bahan yang mudah ditemukan di rumah maupun laboratorium sekolah.</p></div>
+        <div class="feature"><div class="ico">📐</div><h3>Konsep &amp; Rumus Terukur</h3><p>Penjelasan bertahap disertai contoh soal dan pembahasan untuk setiap konsep fisika dan kimia dasar.</p></div>
+        <div class="feature"><div class="ico">🌍</div><h3>Kontekstual &amp; Bermakna</h3><p>Setiap materi dikaitkan dengan fenomena alam sehari-hari dan tanda-tanda kebesaran Tuhan.</p></div>
+        <div class="feature"><div class="ico">📝</div><h3>Asesmen Lengkap</h3><p>Kisi-kisi, latihan formatif, serta panduan UTS dan UAS dalam satu buku.</p></div>
+      </div>
+    </div>
+
+    <h2 class="sec-title" style="margin-top:60px">Detail Buku</h2>
+    <p class="sec-sub"></p>
+    <table class="detail">
+      <tr><th>Judul</th><td>ILMU PENGETAHUAN ALAM: Getaran, Gelombang, Bunyi, Cahaya, Bumi, Cuaca, dan Tekanan</td></tr>
+      <tr><th>Penulis</th><td>Uswatun Hasanah, S.Pd., Gr</td></tr>
+      <tr><th>Homebase</th><td>SMP IT ABI Center</td></tr>
+      <tr><th>Email</th><td>uswatun.hasanah92679@guru.smp.belajar.id</td></tr>
+      <tr><th>Penerbit</th><td>SMP IT ABI Center</td></tr>
+      <tr><th>Tahun Terbit</th><td>2026</td></tr>
+      <tr><th>Tebal</th><td>xii + 240 halaman</td></tr>
+      <tr><th>Format</th><td>Cetak &amp; Digital (E-Book)</td></tr>
+      <tr><th>Jumlah Bab</th><td>4 Bab — 16 Pertemuan (termasuk UTS &amp; UAS)</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ================= PENULIS ================= -->
+<section id="author" class="author-sec">
+  <div class="wrap">
+    <h2 class="sec-title">Tentang Penulis</h2>
+    <p class="sec-sub"></p>
+    <div class="author-grid">
+      <!-- GANTI FOTO: cukup timpa file "photo-penulis.jpg" di folder ini -->
+      <img data-author-photo alt="Foto Penulis Uswatun Hasanah, S.Pd., Gr">
+      <div>
+        <h3>Uswatun Hasanah, S.Pd., Gr</h3>
+        <p class="role">Guru Ilmu Pengetahuan Alam — SMP IT ABI Center</p>
+        <p>Berbasis di <strong>SMP IT ABI Center</strong>, Uswatun Hasanah mendedikasikan kariernya untuk membuat sains menjadi dekat, menyenangkan, dan bermakna bagi siswa. Dengan latar belakang pendidikan dan pengalaman mengajar yang mendalam, ia merumuskan materi IPA — dari getaran dan gelombang hingga tekanan pada makhluk hidup — ke dalam format yang terstruktur, kontekstual, dan mudah dipelajari.</p>
+        <p>Selain menulis, beliau aktif mengembangkan pembelajaran berbasis eksperimen, literasi sains, serta mengintegrasikan nilai-nilai keislaman dalam setiap konsep alam yang dipelajari. Buku ini adalah kristalisasi dari pengalaman nyata di ruang-ruang kelas.</p>
+        <div class="author-meta">
+          <span>📧 <a href="mailto:uswatun.hasanah92679@guru.smp.belajar.id">uswatun.hasanah92679@guru.smp.belajar.id</a></span>
+          <span>🏫 <strong>Institusi:</strong> SMP IT ABI Center</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DAFTAR ISI ================= -->
+<section id="toc">
+  <div class="wrap">
+    <h2 class="sec-title">Daftar Isi</h2>
+    <p class="sec-sub">4 Bab — 16 Pertemuan. Klik untuk membaca tiap pertemuan (membuka di tab baru).</p>
+
+    <div class="chapter">
+      <h3>Bab 1 — Getaran, Gelombang, dan Bunyi</h3>
+      <p class="range">Pertemuan 1 – 4</p>
+      <div class="toc-grid">
+        <a class="toc-item" href="1.html" target="_blank" rel="noopener"><span class="num">1</span> Getaran</a>
+        <a class="toc-item" href="2.html" target="_blank" rel="noopener"><span class="num">2</span> Gelombang</a>
+        <a class="toc-item" href="3.html" target="_blank" rel="noopener"><span class="num">3</span> Gelombang Bunyi</a>
+        <a class="toc-item" href="4.html" target="_blank" rel="noopener"><span class="num">4</span> Pemantulan Bunyi</a>
+      </div>
+    </div>
+
+    <div class="chapter">
+      <h3>Bab 2 — Cahaya dan Materi</h3>
+      <p class="range">Pertemuan 5 – 7</p>
+      <div class="toc-grid">
+        <a class="toc-item" href="5.html" target="_blank" rel="noopener"><span class="num">5</span> Cahaya</a>
+        <a class="toc-item" href="6.html" target="_blank" rel="noopener"><span class="num">6</span> Senyawa dan Campuran</a>
+        <a class="toc-item exam" href="7.html" target="_blank" rel="noopener"><span class="num">7</span> Ujian Tengah Semester (UTS)</a>
+      </div>
+    </div>
+
+    <div class="chapter">
+      <h3>Bab 3 — Bumi, Gempa, dan Cuaca</h3>
+      <p class="range">Pertemuan 8 – 10</p>
+      <div class="toc-grid">
+        <a class="toc-item" href="8.html" target="_blank" rel="noopener"><span class="num">8</span> Struktur dan Batuan Penyusun Bumi</a>
+        <a class="toc-item" href="9.html" target="_blank" rel="noopener"><span class="num">9</span> Gempa Bumi</a>
+        <a class="toc-item" href="10.html" target="_blank" rel="noopener"><span class="num">10</span> Cuaca dan Pengaruhnya terhadap Kehidupan</a>
+      </div>
+    </div>
+
+    <div class="chapter">
+      <h3>Bab 4 — Tekanan dalam Kehidupan</h3>
+      <p class="range">Pertemuan 11 – 16</p>
+      <div class="toc-grid">
+        <a class="toc-item" href="11.html" target="_blank" rel="noopener"><span class="num">11</span> Tekanan pada Zat Padat</a>
+        <a class="toc-item" href="12.html" target="_blank" rel="noopener"><span class="num">12</span> Tekanan pada Zat Cair</a>
+        <a class="toc-item" href="13.html" target="_blank" rel="noopener"><span class="num">13</span> Hukum Pascal</a>
+        <a class="toc-item" href="14.html" target="_blank" rel="noopener"><span class="num">14</span> Tekanan pada Zat Gas</a>
+        <a class="toc-item" href="15.html" target="_blank" rel="noopener"><span class="num">15</span> Tekanan pada Makhluk Hidup</a>
+        <a class="toc-item exam" href="16.html" target="_blank" rel="noopener"><span class="num">16</span> Ujian Akhir Semester (UAS)</a>
+      </div>
+    </div>
+    <p class="toc-note">💡 Pertemuan 7 (UTS) dan 16 (UAS) membuka di tab baru seperti pertemuan lainnya.</p>
+  </div>
+</section>
+
+<!-- ================= SOROTAN MATERI ================= -->
+<section id="sorotan" style="background:#eef6f2">
+  <div class="wrap">
+    <h2 class="sec-title">Sorotan Materi &amp; Eksperimen</h2>
+    <p class="sec-sub">Sekilas aktivitas belajar yang akan ditemui pembaca di dalam buku</p>
+    <div class="videos">
+      <div class="video-card"><div class="ico">🎬</div><h3>Konsep Getaran &amp; Periode</h3><p>Memahami simpangan, periode, dan frekuensi melalui percobaan bandul sederhana.</p></div>
+      <div class="video-card"><div class="ico">🎬</div><h3>Praktikum Pemantulan Bunyi</h3><p>Eksperimen gema dan hukum pemantulan bunyi dengan tabung dan pipa sederhana.</p></div>
+      <div class="video-card"><div class="ico">🎬</div><h3>Eksperimen Tekanan Hidrostatis</h3><p>Menyelidiki tekanan zat cair melalui botol berlubang dan aplikasi Hukum Pascal.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONI ================= -->
+<section id="testi">
+  <div class="wrap">
+    <h2 class="sec-title">Apa Kata Mereka?</h2>
+    <p class="sec-sub"></p>
+    <div class="testi-grid">
+      <div class="testi">
+        <p>“Buku yang sangat membantu! Penjelasan konsep getaran dan gelombang disajikan bertahap disertai contoh soal, sehingga siswa saya yang awalnya bingung kini lebih percaya diri. Panduan eksperimennya juga aman dilakukan di kelas.”</p>
+        <div class="name">Ratna Dewi, S.Pd.</div>
+        <div class="role">Guru IPA SMP</div>
+      </div>
+      <div class="testi">
+        <p>“Aku akhirnya paham beda getaran dan gelombang, dan bab tekanan paling seru karena ada percobaan yang bisa kulakukan di rumah bareng ibu. Kisi-kisi UTS dan UAS-nya bikin belajar lebih terarah!”</p>
+        <div class="name">Muhammad Faiz</div>
+        <div class="role">Siswa Kelas VIII</div>
+      </div>
+      <div class="testi">
+        <p>“Sebagai orang tua, saya menghargai bahasa yang mudah dipahami dan muatan nilai keislaman dalam setiap materi. Buku ini bukan sekadar ajar sains, tapi juga menumbuhkan rasa syukur anak terhadap alam ciptaan Tuhan.”</p>
+        <div class="name">Ibu Yanti</div>
+        <div class="role">Orang Tua Siswa / Komite Sekolah</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESPON PEMBACA ================= -->
+<section id="respon" class="respon-sec">
+  <div class="wrap">
+    <h2 class="sec-title">💬 Respon Pembaca</h2>
+    <p>Sudah membaca buku ini? Sampaikan kesan, saran, pertanyaan, atau pengalaman belajar Anda. Setiap respon akan terkirim langsung ke email penulis dan menjadi bahan perbaikan edisi berikutnya.</p>
+    <a href="respon-pembaca.html" target="_blank" rel="noopener" class="btn btn-light">✍️ Tulis Respon Pembaca</a>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section id="cta">
+  <div class="wrap">
+    <div class="cta-box">
+      <h2>📘 Dapatkan Buku Ini Sekarang!</h2>
+      <p>Pesan buku <strong>“ILMU PENGETAHUAN ALAM”</strong> dan mulai perjalanan menguasai sains bersama ahlinya — langsung dari ruang kelas SMP IT ABI Center.</p>
+      <a class="btn btn-primary" href="mailto:uswatun.hasanah92679@guru.smp.belajar.id?subject=Pemesanan%20Buku%20ILMU%20PENGETAHUAN%20ALAM">🛒 Pesan via Email</a>
+      <small>Tersedia dalam versi cetak dan digital. Informasi ongkir dan harga menyusul melalui balasan email.</small>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <p>© 2026 Uswatun Hasanah, S.Pd., Gr — SMP IT ABI Center</p>
+  <p>📧 <a href="mailto:uswatun.hasanah92679@guru.smp.belajar.id">uswatun.hasanah92679@guru.smp.belajar.id</a> | <a href="#">Kebijakan Privasi</a> | <a href="#cta">Kontak</a></p>
+  <p class="quote">“Belajar IPA adalah belajar membaca tanda-tanda kebesaran Tuhan melalui alam semesta.”</p>
+</footer>
+
+<!-- ============================================================
+     SCRIPT MUDAH MENGGANTI GAMBAR
+     • Cukup ganti file "cover-buku.png" dan "photo-penulis.jpg"
+       di folder yang sama dengan file ini (nama file sama), ATAU
+     • Ubah nilai pada BOOK_CONFIG di bawah ini.
+     ============================================================ -->
+<script>
+  const BOOK_CONFIG = {
+    cover:       "cover-buku.png",     // <-- ganti nama file cover di sini
+    authorPhoto: "photo-penulis.jpg"   // <-- ganti nama file foto penulis di sini
+  };
+
+  function placeholder(text){
+    return "data:image/svg+xml;utf8," + encodeURIComponent(
+      '<svg xmlns="http://www.w3.org/2000/svg" width="400" height="560">' +
+      '<rect width="100%" height="100%" fill="#0e7c66"/>' +
+      '<text x="50%" y="50%" fill="#ffffff" font-size="26" text-anchor="middle" font-family="sans-serif">' + text + '</text></svg>');
+  }
+
+  document.querySelectorAll("img[data-book-cover]").forEach(img => {
+    img.src = BOOK_CONFIG.cover;
+    img.onerror = () => { img.onerror = null; img.src = placeholder("Cover Buku"); };
+  });
+
+  document.querySelectorAll("img[data-author-photo]").forEach(img => {
+    img.src = BOOK_CONFIG.authorPhoto;
+    img.onerror = () => { img.onerror = null; img.src = placeholder("Foto Penulis"); };
+  });
+</script>
+
+<!--
+  CATATAN UNTUK FILE respon-pembaca.html (akan dibuat nanti):
+  Gunakan form berikut agar setiap respon terkirim sebagai email baru yang terformat rapi via formSubmit.co:
+
+  <form action="https://formsubmit.co/uswatun.hasanah92679@guru.smp.belajar.id" method="POST">
+    <input type="hidden" name="_subject" value="Respon Pembaca Baru - Buku ILMU PENGETAHUAN ALAM">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="text" name="Nama" placeholder="Nama lengkap" required>
+    <input type="email" name="Email" placeholder="Email" required>
+    <input type="text" name="Asal" placeholder="Kelas / Instansi / Kota">
+    <textarea name="Respon" placeholder="Tulis respon Anda..." required></textarea>
+    <button type="submit">Kirim Respon</button>
+  </form>
+-->
+
+</body>
+</html>

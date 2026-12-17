@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="id" id="top">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 2: Gelombang — ILMU PENGETAHUAN ALAM | Uswatun Hasanah, S.Pd., Gr</title>
+<meta name="description" content="Materi Gelombang: pengertian, jenis gelombang (transversal & longitudinal), besaran gelombang, cepat rambat, sifat-sifat gelombang, dan penerapannya — Buku IPA SMP IT ABI Center.">
+<style>
+  :root{--primary:#0e7c66;--primary-dark:#0a5a4a;--ink:#14312a;--accent:#f2a541;--bg:#f6faf8;--card:#fff;--line:#dce9e4;--soft:#eef6f2}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+  img{max-width:100%}
+  a{text-decoration:none;color:var(--primary)}
+  .container{max-width:960px;margin:0 auto;padding:0 20px}
+  section{margin-bottom:44px}
+  h2{color:var(--primary-dark);font-size:1.6rem;margin-bottom:14px;border-bottom:3px solid var(--accent);display:inline-block;padding-bottom:6px}
+  h3{color:var(--primary);font-size:1.25rem;margin:26px 0 10px}
+  h4{color:var(--primary-dark);margin:18px 0 8px}
+  p{margin-bottom:12px;text-align:justify}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;background:var(--primary-dark);box-shadow:0 2px 10px rgba(0,0,0,.2)}
+  .nav-in{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 20px}
+  .brand{color:#fff;font-weight:700}
+  .brand span{color:var(--accent)}
+  .nav-links{display:flex;flex-wrap:wrap;gap:4px}
+  .nav-links a{color:#dff0ea;padding:7px 12px;border-radius:8px;font-size:.9rem}
+  .nav-links a:hover{background:rgba(255,255,255,.15)}
+
+  /* HERO */
+  .hero{background:linear-gradient(135deg,var(--primary-dark),var(--primary));color:#fff;padding:56px 20px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--accent);color:#3a2405;font-weight:700;padding:6px 18px;border-radius:20px;margin-bottom:14px}
+  .hero h1{font-size:2.3rem;margin-bottom:10px}
+  .hero p{max-width:680px;margin:0 auto 22px;color:#d7efe7}
+  .hero-btns a{display:inline-block;margin:5px 6px;padding:12px 22px;border-radius:10px;font-weight:700;transition:.25s}
+  .btn-back{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn-start{background:var(--accent);color:#3a2405}
+  .btn-next{background:#fff;color:var(--primary-dark)}
+  .hero-btns a:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+
+  /* BOXES */
+  .box{border-radius:12px;padding:20px 24px;margin:22px 0;border-left:6px solid var(--primary);background:var(--card);box-shadow:0 4px 14px rgba(0,0,0,.05)}
+  .box.key{border-left-color:var(--primary-dark);background:#e7f4ef}
+  .box.case{border-left-color:var(--accent);background:#fdf6ea}
+  .box.refleksi{border-left-color:#7b5ea7;background:#f4effa}
+  .box.tip{border-left-color:#2e8b57;background:#ecf7f0}
+  .box.warn{border-left-color:#c0392b;background:#fdeeec}
+  .box.dalil{border-left-color:#0e7c66;background:#e7f4ef}
+  .box.video{border-left-color:#b03060;background:#fbf0f5;text-align:center}
+  .box h4{margin-top:0}
+  .box .hasil{font-weight:700;color:var(--primary-dark);margin-top:10px}
+  .arab{font-family:'Traditional Arabic','Scheherazade New','Amiri',serif;font-size:1.7rem;line-height:2.1;text-align:right;direction:rtl;color:var(--primary-dark);background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 20px;margin:12px 0}
+  .translit{font-style:italic;color:#5b7a72;font-size:.95rem}
+  .sumber{font-size:.85rem;color:#7a9a90;margin-top:8px}
+
+  /* TABLES */
+  .tbl-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.06);font-size:.93rem}
+  th{background:var(--primary-dark);color:#fff;padding:11px 14px;text-align:left}
+  td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#f4faf7}
+  tr:last-child td{border-bottom:none}
+  .formula{background:#fff;border:1px dashed var(--primary);border-radius:10px;padding:14px 18px;text-align:center;font-size:1.15rem;margin:14px 0;font-weight:600;color:var(--primary-dark)}
+
+  /* UJIAN */
+  .ujian{background:var(--primary-dark);border-radius:18px;color:#fff;padding:34px 26px;margin-top:50px}
+  .ujian h2{color:#fff;border-color:var(--accent)}
+  .ujian .meta{background:rgba(255,255,255,.1);border-radius:10px;padding:12px 16px;font-size:.9rem;margin-bottom:20px}
+  .field{background:rgba(255,255,255,.07);border-radius:10px;padding:12px 16px;margin-bottom:14px}
+  .field label{display:block;font-weight:700;margin-bottom:6px;font-size:.92rem}
+  .field input,.field select,.field textarea{width:100%;padding:11px 13px;border:none;border-radius:8px;font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink)}
+  .field textarea{min-height:90px;resize:vertical}
+  .soal{background:rgba(255,255,255,.07);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+  .soal .q{font-weight:700;margin-bottom:10px}
+  .opsi{display:block;padding:8px 12px;margin:5px 0;border-radius:8px;cursor:pointer;transition:.2s;background:rgba(255,255,255,.06)}
+  .opsi:hover{background:rgba(255,255,255,.18)}
+  .opsi input{margin-right:10px;accent-color:var(--accent)}
+  .opsi input:checked + span{color:var(--accent);font-weight:700}
+  .status{display:none;background:#ffe9e9;color:#8a1f1f;border-radius:10px;padding:12px 16px;margin:14px 0;font-weight:600}
+  .hasil-box{background:#fff;color:var(--ink);border-radius:12px;padding:22px;text-align:center;margin:18px 0}
+  .hasil-box .big{font-size:2.6rem;font-weight:800;color:var(--primary)}
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+  .btn-row button,.btn-row a{border:none;cursor:pointer;padding:13px 20px;border-radius:10px;font-weight:700;font-size:.92rem;transition:.2s;display:inline-block}
+  .btn-submit{background:var(--accent);color:#3a2405}
+  .btn-pdf{background:#fff;color:var(--primary-dark)}
+  .btn-score{background:#dff0ea;color:var(--primary-dark)}
+  .btn-mail{background:#cfe8ff;color:#0a3a5a}
+  .btn-reset{background:#ffb3ab;color:#5a0f0f}
+  .btn-row button:hover,.btn-row a:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.3)}
+
+  .foot-nav{text-align:center;margin:40px 0;font-size:.95rem}
+  .foot-nav a{margin:0 10px;font-weight:600}
+  footer.page{background:#0b2c25;color:#bfe3d8;text-align:center;padding:26px 20px;font-size:.88rem}
+
+  @media(max-width:640px){.hero h1{font-size:1.6rem}.arab{font-size:1.35rem}}
+  @media print{
+    nav,.hero-btns,.btn-row,.no-print,.status{display:none!important}
+    body{background:#fff}
+    .hero{background:#fff;color:#000;padding:20px}
+    .hero p{color:#333}
+    .ujian{background:#fff;color:#000;border:2px solid #000}
+    .ujian h2{color:#000}
+    .field,.soal{background:#f2f2f2}
+    .field label,.soal .q{color:#000}
+    .opsi{color:#000}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+  <div class="nav-in">
+    <div class="brand">📘 IPA <span>ABI Center</span></div>
+    <div class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="index.html#respon">Respon</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <span class="badge">Bab 1 — Getaran, Gelombang, dan Bunyi • Pertemuan 2</span>
+  <h1>Gelombang</h1>
+  <p>Memahami bagaimana energi merambat tanpa memindahkan mediumnya — dari riak air, getaran tali, cahaya, hingga sinyal radio yang menghubungkan dunia.</p>
+  <div class="hero-btns">
+    <a class="btn-back" href="index.html">← Kembali ke Daftar Bab</a>
+    <a class="btn-start" href="#pendahuluan">Mulai Membaca</a>
+    <a class="btn-next" href="3.html">Pertemuan Berikutnya →</a>
+  </div>
+</header>
+
+<div class="container">
+
+<!-- ================= PENDAHULUAN ================= -->
+<section id="pendahuluan">
+  <h2>Pendahuluan</h2>
+  <p>Pernahkah Anda melempar batu ke kolam yang tenang? Riak air yang memancar keluar dari titik jatuhnya batu adalah salah satu contoh <strong>gelombang</strong> yang paling mudah diamati. Perhatikan: airnya sendiri tidak ikut bergerak menjauh — yang berpindah hanyalah <em>energi</em> dan <em>bentuk riak</em>. Inilah hakikat gelombang: <strong>perambatan energi tanpa perpindahan materi secara permanen</strong>.</p>
+  <p>Dalam kehidupan sehari-hari, kita dikelilingi berbagai jenis gelombang. Gelombang bunyi memungkinkan kita mendengar suara guru, gelombang cahaya memungkinkan kita melihat warna-warni dunia, gelombang radio membawa suara penyiar ke radio di rumah, dan gelombang seismik mengingatkan kita akan kekuatan alam saat terjadi gempa. Memahami gelombang adalah memahami "bahasa" alam dalam menyampaikan energi.</p>
+  <p>Pertemuan ini merupakan kelanjutan logis dari Pertemuan 1 (Getaran). Jika getaran adalah gerak bolak-balik di satu tempat, maka gelombang adalah getaran yang <em>merambat</em> melalui ruang atau medium. Tanpa pemahaman tentang getaran (periode, frekuensi, amplitudo), kita tidak akan dapat memahami gelombang secara utuh. Oleh karena itu, pastikan Anda telah menguasai konsep-konsep dasar getaran sebelum melanjutkan bab ini.</p>
+  <p>Secara ilmiah, gelombang didefinisikan sebagai gangguan yang merambat melalui ruang atau medium, membawa energi dari satu tempat ke tempat lain tanpa disertai perpindahan materi secara keseluruhan (Giancoli, 2014). Gelombang dapat diklasifikasikan berdasarkan arah getar, medium perambatan, dan amplitudonya — klasifikasi inilah yang akan kita pelajari secara sistematis.</p>
+
+  <div class="box video">
+    <h4>🎬 Video: Fenomena Gelombang di Sekitar Kita</h4>
+    <p>Simak video ini untuk melihat contoh gelombang mekanik (air, tali, slinky), gelombang bunyi, dan gelombang elektromagnetik (cahaya, radio) sebelum mempelajari konsepnya secara mendalam.</p>
+    <p class="sumber">Sumber: YouTube / Kanal Pendidikan IPA</p>
+  </div>
+
+  <div class="box key">
+    <h4>🔑 Konsep Kunci</h4>
+    <p><strong>Gelombang:</strong> perambatan energi melalui medium atau ruang tanpa disertai perpindahan materi secara permanen.</p>
+    <p><strong>Medium:</strong> zat (padat, cair, gas) yang dilalui gelombang mekanik. Gelombang elektromagnetik tidak memerlukan medium.</p>
+    <p><strong>Panjang gelombang (λ):</strong> jarak yang ditempuh dalam satu siklus gelombang.</p>
+    <p><strong>Cepat rambat (v):</strong> jarak yang ditempuh gelombang per satuan waktu. Rumus utama: <em>v = λ · f</em>.</p>
+  </div>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 1: Gelombang Tsunami Aceh 2004</h4>
+    <p>Pada 26 Desember 2004, gempa berkekuatan 9,1 SR di lepas pantai Aceh memicu gelombang tsunami yang merambat melintasi Samudra Hindia dengan kecepatan hingga 800 km/jam (setara pesawat jet) di laut dalam. Di laut dalam, amplitudo gelombang hanya sekitar 1 meter — hampir tak terlihat oleh kapal. Namun ketika mendekati pantai yang dangkal, kecepatannya berkurang, panjang gelombang memendek, dan amplitudonya melonjak hingga puluhan meter, menghancurkan pesisir Aceh dan 13 negara lainnya.</p>
+    <p class="hasil">Pembelajaran: Gelombang membawa energi yang sangat besar. Energi tsunami berasal dari pergeseran lempeng bumi yang merambat melalui air laut. Memahami sifat gelombang membantu kita mengembangkan sistem peringatan dini dan mitigasi bencana.</p>
+  </div>
+
+  <div class="box refleksi">
+    <h4>💭 Refleksi untuk Peserta Didik</h4>
+    <p>Alam semesta dipenuhi gelombang dalam berbagai bentuk — cahaya bintang yang merambat miliaran tahun cahaya untuk sampai ke mata kita, bunyi azan yang merambat melalui udara, hingga gelombang radio yang membawa informasi. Allah SWT berfirman: <em>"Dan di antara tanda-tanda kekuasaan-Nya ialah menciptakan langit dan bumi dan berlain-lainan bahasamu dan warna kulitmu."</em> (QS. Ar-Rum: 22). Keragaman gelombang dan cara ia merambat adalah bagian dari tanda kebesaran-Nya. Belajar gelombang adalah belajar membaca cara Allah "berbicara" melalui alam.</p>
+  </div>
+</section>
+
+<!-- ================= 2.1 ================= -->
+<section id="sub1">
+  <h2>2.1 Pengertian Gelombang dan Medium</h2>
+
+  <p>Gelombang (<em>wave</em>) adalah <strong>getaran yang merambat</strong> melalui suatu medium atau ruang, membawa energi dari satu tempat ke tempat lain tanpa disertai perpindahan materi secara permanen. Kuncinya ada dua: (1) ada <em>getaran</em> sebagai sumber, dan (2) ada <em>perambatan</em> energi.</p>
+
+  <h3>2.1.1 Perbedaan Getaran dan Gelombang</h3>
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Aspek</th><th>Getaran</th><th>Gelombang</th></tr>
+    <tr><td>Pengertian</td><td>Gerak bolak-balik di satu tempat</td><td>Getaran yang merambat melalui ruang/medium</td></tr>
+    <tr><td>Perpindahan energi</td><td>Energi tetap di benda yang bergetar</td><td>Energi merambat dari sumber ke tempat lain</td></tr>
+    <tr><td>Perpindahan materi</td><td>Tidak ada</td><td>Tidak ada (hanya energi yang berpindah)</td></tr>
+    <tr><td>Contoh</td><td>Bandul berayun, senar gitar bergetar</td><td>Riak air, bunyi, cahaya, gelombang radio</td></tr>
+    <tr><td>Hubungan</td><td>Sumber gelombang</td><td>Hasil perambatan getaran</td></tr>
+  </table>
+  </div>
+
+  <h3>2.1.2 Medium Gelombang</h3>
+  <p><strong>Medium</strong> adalah zat (padat, cair, atau gas) yang dilalui gelombang. Berdasarkan kebutuhan medium, gelombang dibedakan menjadi dua kelompok besar:</p>
+  <ul>
+    <li><strong>Gelombang mekanik:</strong> memerlukan medium untuk merambat. Contoh: gelombang bunyi, gelombang air, gelombang pada tali. Bunyi tidak dapat merambat di ruang hampa (vakum).</li>
+    <li><strong>Gelombang elektromagnetik:</strong> tidak memerlukan medium; dapat merambat di ruang hampa. Contoh: cahaya, gelombang radio, sinar-X, sinar gamma. Cahaya matahari sampai ke bumi melalui ruang hampa antariksa.</li>
+  </ul>
+
+  <div class="box tip">
+    <h4>💡 Eksperimen Pikiran: Lonceng dalam Ruang Hampa</h4>
+    <p>Bayangkan sebuah lonceng listrik diletakkan di dalam tabung kaca. Saat udara masih ada di dalam tabung, kita dapat mendengar bunyi lonceng. Namun ketika udara dipompa keluar hingga menjadi vakum, bunyi lonceng tidak terdengar lagi — meskipun kita dapat melihat pemukul lonceng tetap bergerak. Ini membuktikan bahwa <strong>bunyi (gelombang mekanik) memerlukan medium</strong>, sedangkan cahaya (gelombang elektromagnetik) tetap dapat keluar dari tabung.</p>
+  </div>
+</section>
+
+<!-- ================= 2.2 ================= -->
+<section id="sub2">
+  <h2>2.2 Jenis-Jenis Gelombang</h2>
+
+  <h3>2.2.1 Berdasarkan Arah Getar terhadap Arah Rambat</h3>
+  <p>Klasifikasi ini adalah yang paling fundamental dalam mempelajari gelombang.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Aspek</th><th>Gelombang Transversal</th><th>Gelombang Longitudinal</th></tr>
+    <tr><td>Pengertian</td><td>Arah getar <strong>tegak lurus</strong> terhadap arah rambat</td><td>Arah getar <strong>sejajar</strong> dengan arah rambat</td></tr>
+    <tr><td>Bentuk</td><td>Bukit dan lembah gelombang</td><td>Rapatan dan renggangan</td></tr>
+    <tr><td>Contoh</td><td>Gelombang pada tali yang digetarkan, gelombang cahaya, gelombang air</td><td>Gelombang bunyi, gelombang pada slinky yang didorong-maju-mundur</td></tr>
+    <tr><td>Visualisasi</td><td>Tali diikat di satu ujung, ujung lain digetarkan naik-turun → terbentuk bukit-lembah</td><td>Slinky di lantai didorong-maju-mundur → terbentuk rapatan-renggangan</td></tr>
+    <tr><td>Panjang gelombang (λ)</td><td>Jarak antara dua bukit berurutan atau dua lembah berurutan</td><td>Jarak antara dua rapatan berurutan atau dua renggangan berurutan</td></tr>
+    <tr><td>Medium yang dapat dilalui</td><td>Padat dan permukaan cair (cahaya: semua medium + vakum)</td><td>Padat, cair, dan gas</td></tr>
+  </table>
+  </div>
+
+  <h3>2.2.2 Berdasarkan Kebutuhan Medium</h3>
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Aspek</th><th>Gelombang Mekanik</th><th>Gelombang Elektromagnetik</th></tr>
+    <tr><td>Medium</td><td>Wajib ada (padat, cair, gas)</td><td>Tidak memerlukan medium (dapat merambat di vakum)</td></tr>
+    <tr><td>Kecepatan</td><td>Relatif lambat (bunyi di udara ≈ 340 m/s)</td><td>Sangat cepat (cahaya ≈ 3 × 10⁸ m/s)</td></tr>
+    <tr><td>Contoh</td><td>Bunyi, gelombang air, gelombang tali, gelombang seismik</td><td>Cahaya, gelombang radio, mikro, inframerah, ultraviolet, sinar-X, sinar gamma</td></tr>
+    <tr><td>Spektrum</td><td>Tidak ada</td><td>Spektrum elektromagnetik (dari radio hingga gamma)</td></tr>
+  </table>
+  </div>
+
+  <h3>2.2.3 Berdasarkan Amplitudo</h3>
+  <ul>
+    <li><strong>Gelombang berjalan:</strong> amplitudonya tetap di setiap titik yang dilalui (contoh ideal: gelombang pada tali yang digetarkan terus-menerus).</li>
+    <li><strong>Gelombang stasioner (diam):</strong> terbentuk dari interferensi dua gelombang berjalan yang berlawanan arah; memiliki titik <em>simpul</em> (amplitudo nol) dan <em>perut</em> (amplitudo maksimum). Contoh: senar gitar yang dipetik.</li>
+  </ul>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 2: Mengapa Kita Tidak Mendengar Suara di Bulan?</h4>
+    <p>Dalam film fiksi ilmiah, ledakan di luar angkasa sering digambarkan dengan suara gemuruh. Padahal, kenyataannya: <strong>di ruang hampa tidak ada bunyi</strong>. Bulan hampir tidak memiliki atmosfer, sehingga gelombang bunyi (yang merupakan gelombang mekanik) tidak memiliki medium untuk merambat. Astronot Apollo berkomunikasi menggunakan gelombang radio (elektromagnetik) yang dapat merambat di vakum, lalu diubah menjadi bunyi di dalam helm mereka.</p>
+    <p class="hasil">Pembelajaran: Jenis gelombang menentukan di mana ia dapat merambat. Ini penting dalam teknologi komunikasi antariksa dan pemahaman fenomena alam.</p>
+  </div>
+</section>
+
+<!-- ================= 2.3 ================= -->
+<section id="sub3">
+  <h2>2.3 Besaran-Besaran Gelombang</h2>
+
+  <p>Gelombang memiliki beberapa besaran pokok yang saling berkaitan. Pemahaman terhadap besaran-besaran ini adalah kunci untuk menganalisis perilaku gelombang.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Besaran</th><th>Lambang</th><th>Pengertian</th><th>Satuan SI</th></tr>
+    <tr><td>Panjang gelombang</td><td>λ (lambda)</td><td>Jarak yang ditempuh dalam satu siklus gelombang (jarak dua bukit/lembah berurutan pada transversal; dua rapatan/renggangan berurutan pada longitudinal)</td><td>meter (m)</td></tr>
+    <tr><td>Periode</td><td>T</td><td>Waktu yang dibutuhkan untuk menempuh satu panjang gelombang (satu siklus)</td><td>sekon (s)</td></tr>
+    <tr><td>Frekuensi</td><td>f</td><td>Banyaknya gelombang yang melewati suatu titik dalam satu sekon</td><td>hertz (Hz)</td></tr>
+    <tr><td>Cepat rambat</td><td>v</td><td>Jarak yang ditempuh gelombang per satuan waktu</td><td>meter/sekon (m/s)</td></tr>
+    <tr><td>Amplitudo</td><td>A</td><td>Simpangan maksimum dari posisi setimbang (tinggi bukit atau kedalaman lembah)</td><td>meter (m)</td></tr>
+  </table>
+  </div>
+
+  <p>Perhatikan bahwa periode dan frekuensi pada gelombang memiliki definisi yang sama dengan pada getaran — karena gelombang memang merupakan getaran yang merambat. Hubungan <em>f = 1/T</em> tetap berlaku.</p>
+
+  <div class="box tip">
+    <h4>💡 Cara Mengukur Panjang Gelombang</h4>
+    <ul>
+      <li><strong>Pada gelombang transversal (tali/air):</strong> ukur jarak dari puncak bukit ke puncak bukit berikutnya, atau dari dasar lembah ke dasar lembah berikutnya.</li>
+      <li><strong>Pada gelombang longitudinal (bunyi/slinky):</strong> ukur jarak dari tengah satu rapatan ke tengah rapatan berikutnya, atau dari tengah satu renggangan ke tengah renggangan berikutnya.</li>
+      <li>Satu panjang gelombang = satu siklus lengkap = jarak yang ditempuh dalam waktu satu periode.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= 2.4 ================= -->
+<section id="sub4">
+  <h2>2.4 Hubungan Cepat Rambat, Panjang Gelombang, dan Frekuensi</h2>
+
+  <p>Hubungan paling fundamental dalam fisika gelombang dirumuskan sebagai berikut:</p>
+
+  <div class="formula">v = λ · f &nbsp;&nbsp;&nbsp;&nbsp; atau &nbsp;&nbsp;&nbsp;&nbsp; v = λ / T</div>
+  <p>dengan: <em>v</em> = cepat rambat gelombang (m/s), <em>λ</em> = panjang gelombang (m), <em>f</em> = frekuensi (Hz), <em>T</em> = periode (s).</p>
+
+  <p>Rumus ini dapat diturunkan dari definisi kecepatan: <em>v = jarak/waktu</em>. Dalam satu periode (T), gelombang menempuh jarak sejauh satu panjang gelombang (λ), sehingga <em>v = λ/T</em>. Karena <em>f = 1/T</em>, maka <em>v = λ · f</em>.</p>
+
+  <h3>Contoh Soal dan Pembahasan</h3>
+
+  <p><strong>Contoh 1.</strong> Sebuah gelombang pada tali memiliki panjang gelombang 0,5 m dan frekuensi 4 Hz. Berapakah cepat rambat gelombang tersebut?</p>
+  <p><em>Diketahui:</em> λ = 0,5 m; f = 4 Hz. &nbsp; <em>Jawab:</em> v = λ · f = 0,5 × 4 = <strong>2 m/s</strong>.</p>
+
+  <p><strong>Contoh 2.</strong> Gelombang bunyi di udara merambat dengan kecepatan 340 m/s. Jika sebuah garpu tala bergetar dengan frekuensi 512 Hz, berapakah panjang gelombang bunyi yang dihasilkannya?</p>
+  <p><em>Jawab:</em> λ = v/f = 340/512 ≈ <strong>0,664 m ≈ 66,4 cm</strong>.</p>
+
+  <p><strong>Contoh 3 (kontekstual).</strong> Stasiun radio FM broadcasts pada frekuensi 100 MHz (100 × 10⁶ Hz). Jika gelombang radio merambat dengan kecepatan cahaya (3 × 10⁸ m/s), berapakah panjang gelombangnya?</p>
+  <p><em>Jawab:</em> λ = v/f = (3 × 10⁸)/(100 × 10⁶) = <strong>3 meter</strong>. Inilah sebabnya antena radio FM biasanya berukuran sekitar 1–1,5 meter (± ¼ hingga ½ panjang gelombang).</p>
+
+  <p><strong>Contoh 4.</strong> Dalam waktu 2 sekon, terdapat 4 gelombang yang melewati suatu titik. Jika panjang gelombang 0,8 m, berapakah cepat rambatnya?</p>
+  <p><em>Jawab:</em> f = n/t = 4/2 = 2 Hz; v = λ · f = 0,8 × 2 = <strong>1,6 m/s</strong>.</p>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 3: Mengukur Kedalaman Laut dengan Sonar</h4>
+    <p>Kapal penelitian mengirimkan pulsa gelombang ultrasonik (frekuensi &gt; 20.000 Hz) ke dasar laut. Gelombang merambat dengan kecepatan 1.500 m/s di air laut. Setelah 4 sekon, gema diterima kembali. Berapa kedalaman laut di titik tersebut?</p>
+    <p><em>Analisis:</em> Waktu tempuh pulang-pergi = 4 s, jadi waktu satu arah = 2 s. Kedalaman = v × t = 1.500 × 2 = <strong>3.000 meter</strong>.</p>
+    <p class="hasil">Pembelajaran: Prinsip v = λ·f dan pemantulan gelombang dimanfaatkan dalam teknologi sonar untuk memetakan dasar laut, mendeteksi kapal selam, dan membantu navigasi kapal.</p>
+  </div>
+</section>
+
+<!-- ================= 2.5 ================= -->
+<section id="sub5">
+  <h2>2.5 Sifat-Sifat Gelombang</h2>
+
+  <p>Gelombang memiliki beberapa sifat khas yang membedakannya dari gerak materi biasa. Sifat-sifat ini menjadi dasar berbagai teknologi modern.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Sifat</th><th>Pengertian</th><th>Contoh Penerapan</th></tr>
+    <tr><td><strong>Pemantulan (refleksi)</strong></td><td>Gelombang memantul saat mengenai bidang batas</td><td>Echo/gema, cermin, sonar, radar</td></tr>
+    <tr><td><strong>Pembiasan (refraksi)</strong></td><td>Gelombang membelok saat melewati dua medium berbeda kerapatan</td><td>Sedotan terlihat patah di gelas air, lensa kacamata, pelangi</td></tr>
+    <tr><td><strong>Pelenturan (difraksi)</strong></td><td>Gelombang membelok saat melewati celah sempit atau penghalang</td><td>Suara terdengar di balik dinding, gelombang air melewati celah</td></tr>
+    <tr><td><strong>Interferensi</strong></td><td>Dua gelombang bertemu dan saling memperkuat (konstruktif) atau melemahkan (destruktif)</td><td>Warna-warni pada gelembung sabun, teknologi noise-cancelling</td></tr>
+    <tr><td><strong>Dispersi</strong></td><td>Gelombang terurai menjadi komponen frekuensi berbeda</td><td>Pelangi (cahaya putih terurai jadi 7 warna oleh prisma)</td></tr>
+    <tr><td><strong>Polarisasi</strong></td><td>Gelombang transversal dapat disaring arah getarnya</td><td>Kacamata hitam polaroid, layar LCD, fotografi</td></tr>
+  </table>
+  </div>
+
+  <p>Catatan penting: <strong>polarisasi hanya terjadi pada gelombang transversal</strong>. Gelombang longitudinal (seperti bunyi) tidak dapat dipolarisasi karena arah getarnya sudah sejajar dengan arah rambat.</p>
+
+  <div class="box tip">
+    <h4>💡 Mengapa Suara Dapat Terdengar di Balik Dinding?</h4>
+    <p>Ketika seseorang berbicara di balik dinding, kita tetap dapat mendengarnya meskipun tidak melihat orangnya. Ini karena gelombang bunyi mengalami <strong>difraksi</strong> — membelok saat melewati celah pintu atau tepi dinding. Gelombang bunyi memiliki panjang gelombang yang relatif besar (sentimeter hingga meter), sehingga mudah terdifraksi oleh penghalang berukuran manusia. Sebaliknya, cahaya memiliki panjang gelombang sangat kecil (nanometer), sehingga hampir tidak terdifraksi oleh penghalang sehari-hari — itulah sebabnya kita tidak dapat "melihat" di balik dinding.</p>
+  </div>
+</section>
+
+<!-- ================= 2.6 ================= -->
+<section id="sub6">
+  <h2>2.6 Gelombang dalam Kehidupan Sehari-hari dan Tanda Kebesaran Allah</h2>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Bidang</th><th>Jenis Gelombang</th><th>Penerapan</th></tr>
+    <tr><td>Komunikasi</td><td>Gelombang radio, mikro</td><td>Radio, TV, Wi-Fi, Bluetooth, telepon seluler, satelit</td></tr>
+    <tr><td>Kesehatan</td><td>Ultrasonik, sinar-X</td><td>USG untuk melihat janin, rontgen untuk foto tulang, terapi fisik</td></tr>
+    <tr><td>Masak rumah tangga</td><td>Gelombang mikro</td><td>Oven microwave memanaskan makanan dengan menggetarkan molekul air</td></tr>
+    <tr><td>Transportasi</td><td>Gelombang radio, ultrasonik</td><td>Radar pesawat, sonar kapal, sensor parkir mobil</td></tr>
+    <tr><td>Alam &amp; bumi</td><td>Gelombang seismik</td><td>Gempa bumi, deteksi struktur interior bumi oleh ahli geofisika</td></tr>
+    <tr><td>Penglihatan</td><td>Cahaya (elektromagnetik)</td><td>Melihat warna, fotosintesis, teknologi laser, fiber optik</td></tr>
+    <tr><td>Keamanan</td><td>Sinar-X, inframerah</td><td>Scanner bandara, kamera termal, remote control</td></tr>
+  </table>
+  </div>
+
+  <div class="box dalil">
+    <h4>🕌 Ayat Al-Qur'an tentang Cahaya sebagai Gelombang Elektromagnetik</h4>
+    <div class="arab">اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ</div>
+    <p class="translit">"Allāhu nūrus-samāwāti wal-arḍ."</p>
+    <p><em>"Allah adalah cahaya langit dan bumi."</em> — QS. An-Nur [24]: 35</p>
+    <p>Cahaya adalah gelombang elektromagnetik yang memungkinkan kita melihat. Allah menyifati diri-Nya sebagai "cahaya" — metafora yang dalam tentang petunjuk, ilmu, dan keberadaan-Nya yang menerangi seluruh alam semesta. Cahaya matahari merambat 150 juta km melalui ruang hampa selama ± 8 menit 20 detik untuk sampai ke bumi, memberikan kehidupan bagi seluruh makhluk.</p>
+    <div class="arab">أَفَلَمْ يَنْظُرُوا إِلَى السَّمَاءِ فَوْقَهُمْ كَيْفَ بَنَيْنَاهَا وَزَيَّنَّاهَا وَمَا لَهَا مِنْ فُرُوجٍ</div>
+    <p><em>"Maka apakah mereka tidak memperhatikan langit di atas mereka, bagaimana Kami meninggikannya dan menghiasinya dan langit itu tidak mempunyai retak-retak?"</em> — QS. Qaf [50]: 6</p>
+    <p>Langit yang "tidak berretak" adalah ruang hampa yang dilalui gelombang elektromagnetik (cahaya bintang, kosmik) tanpa hambatan — bukti ketelitian ciptaan Allah.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4>📜 Hadits tentang Menuntut Ilmu</h4>
+    <p>طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ</p>
+    <p><em>"Menuntut ilmu adalah kewajiban bagi setiap muslim."</em> — HR. Ibnu Majah no. 224 (hasan)</p>
+    <p>Memahami gelombang — salah satu hukum alam yang Allah tetapkan — adalah bagian dari menuntut ilmu yang diperintahkan. Dengan memahami gelombang, kita dapat mengembangkan teknologi yang bermanfaat (komunikasi, kesehatan, energi) sebagai bentuk amal jariyah.</p>
+  </div>
+</section>
+
+<!-- ================= 2.7 ================= -->
+<section id="sub7">
+  <h2>2.7 Eksperimen Sederhana: Mengamati Gelombang</h2>
+
+  <h3>Percobaan 1 — Gelombang Transversal pada Tali</h3>
+  <ol>
+    <li>Ikat satu ujung tali (panjang ± 3 m) pada tiang atau pegangan pintu. Pegang ujung lainnya.</li>
+    <li>Getarkan ujung yang Anda pegang naik-turun secara teratur. Amati bukit dan lembah yang merambat.</li>
+    <li>Ubah kecepatan getaran (frekuensi). Apa yang terjadi pada panjang gelombang?</li>
+    <li><strong>Kesimpulan:</strong> frekuensi makin tinggi → panjang gelombang makin pendek (karena v tetap, λ = v/f).</li>
+  </ol>
+
+  <h3>Percobaan 2 — Gelombang Longitudinal pada Slinky</h3>
+  <ol>
+    <li>Letakkan slinky (pegas mainan) di lantai yang licin. Minta teman memegang satu ujung.</li>
+    <li>Dorong dan tarik ujung slinky secara horizontal (sejajar dengan lantai). Amati rapatan dan renggangan yang merambat.</li>
+    <li>Bandingkan dengan percobaan 1: pada transversal, tali bergerak naik-turun; pada longitudinal, slinky bergerak maju-mundur.</li>
+  </ol>
+
+  <h3>Percobaan 3 — Mengukur Cepat Rambat Gelombang Air</h3>
+  <ol>
+    <li>Isi baki/baskom dengan air sedalam ± 2 cm. Letakkan di atas meja dengan alas putih agar riak terlihat.</li>
+    <li>Sentuhkan ujung pensil ke permukaan air secara periodik (misal 2 ketukan per detik).</li>
+    <li>Amati riak yang merambat. Ukur jarak antara dua puncak riak berurutan (λ) dengan penggaris.</li>
+    <li>Hitung cepat rambat: v = λ · f. Misal λ = 2 cm = 0,02 m; f = 2 Hz → v = 0,04 m/s.</li>
+  </ol>
+
+  <div class="box warn">
+    <h4>⚠️ Kesalahan yang Sering Terjadi</h4>
+    <ul>
+      <li>Menganggap materi ikut berpindah bersama gelombang (padahal hanya energi).</li>
+      <li>Menyamakan gelombang transversal dengan longitudinal — perhatikan arah getar vs arah rambat.</li>
+      <li>Lupa mengonversi satuan: MHz harus diubah ke Hz (× 10⁶), cm ke m (÷ 100).</li>
+      <li>Menganggap cepat rambat gelombang bunyi sama di semua medium — padahal bunyi merambat paling cepat di zat padat, paling lambat di gas.</li>
+      <li>Pada sonar, lupa membagi waktu tempuh dengan 2 (karena waktu yang diukur adalah pulang-pergi).</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= KESIMPULAN ================= -->
+<section>
+  <h2>Kesimpulan</h2>
+  <ol>
+    <li>Gelombang adalah perambatan energi tanpa perpindahan materi secara permanen; getaran adalah sumber gelombang.</li>
+    <li>Berdasarkan arah getar: gelombang transversal (tegak lurus; bukit-lembah) dan longitudinal (sejajar; rapatan-renggangan). Berdasarkan medium: mekanik (butuh medium) dan elektromagnetik (tidak butuh medium).</li>
+    <li>Besaran pokok gelombang: panjang gelombang (λ), periode (T), frekuensi (f), cepat rambat (v), dan amplitudo (A), dengan hubungan fundamental <em>v = λ · f = λ/T</em>.</li>
+    <li>Sifat-sifat gelombang: pemantulan, pembiasan, pelenturan, interferensi, dispersi, dan polarisasi (khusus transversal) — menjadi dasar berbagai teknologi modern.</li>
+    <li>Gelombang hadir di mana-mana: dari cahaya yang memungkinkan kita melihat, bunyi yang memungkinkan kita mendengar, gelombang radio yang menghubungkan dunia, hingga gelombang seismik yang mengingatkan kita akan kekuatan alam. Semua itu adalah tanda kebesaran Allah (QS. An-Nur: 35; QS. Qaf: 6) yang patut kita pelajari dan syukuri.</li>
+  </ol>
+</section>
+
+<!-- ================= PUSTAKA ================= -->
+<section>
+  <h2>Daftar Pustaka</h2>
+  <ol>
+    <li>Al-Qur'an al-Karim. QS. An-Nur [24]: 35; QS. Qaf [50]: 6; QS. Ar-Rum [30]: 22.</li>
+    <li>Imam Ibnu Majah. <em>Sunan Ibnu Majah</em>, Kitab al-Muqaddimah, no. 224.</li>
+    <li>Kanginan, M. (2017). <em>Ilmu Pengetahuan Alam SMP/MTs Kelas VIII</em>. Jakarta: Erlangga.</li>
+    <li>Giancoli, D. C. (2014). <em>Physics: Principles with Applications</em> (7th ed.). Boston: Pearson.</li>
+    <li>Halliday, D., Resnick, R., &amp; Walker, J. (2014). <em>Fundamentals of Physics</em> (10th ed.). Hoboken: Wiley.</li>
+    <li>Hewitt, P. G. (2010). <em>Conceptual Physics</em> (11th ed.). San Francisco: Pearson.</li>
+    <li>Serway, R. A., &amp; Jewett, J. W. (2018). <em>Physics for Scientists and Engineers</em> (10th ed.). Boston: Cengage.</li>
+    <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2022). <em>Buku Panduan Guru Ilmu Pengetahuan Alam untuk SMP/MTs Kelas VIII</em>. Jakarta: Pusat Kurikulum dan Perbukuan.</li>
+    <li>Hasanah, U. (2026). <em>Ilmu Pengetahuan Alam: Getaran, Gelombang, Bunyi, Cahaya, Bumi, Cuaca, dan Tekanan</em>. Batusangkar: SMP IT ABI Center.</li>
+  </ol>
+</section>
+
+<div class="foot-nav">
+  <a href="index.html">← Kembali ke Daftar Bab</a> |
+  <a href="#top">↑ Ke Atas</a> |
+  <a href="3.html">Pertemuan 3: Gelombang Bunyi →</a>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<div class="ujian" id="ujian">
+  <h2>📋 Uji Formatif 2: Gelombang</h2>
+  <div class="meta">
+    📝 <strong>Bagian A:</strong> Pilihan Ganda (10 soal × skor 10 = 100) &nbsp;•&nbsp; ✍️ <strong>Bagian B:</strong> Essay (5 soal × skor 20 = 100)<br>
+    📚 <strong>Materi:</strong> Pengertian gelombang, jenis gelombang, besaran gelombang, cepat rambat, sifat-sifat gelombang<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </div>
+
+  <form id="formUjian" action="https://formsubmit.co/uswatun.hasanah92679@guru.smp.belajar.id" method="POST">
+    <!-- Konfigurasi formSubmit -->
+    <input type="hidden" name="_subject" id="fSubject" value="">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="Mata Pelajaran" value="IPA — Pertemuan 2: Gelombang">
+    <input type="hidden" name="Skor Bagian A (PG)" id="fSkorPG" value="">
+    <input type="hidden" name="Status Bagian B (Essay)" value="Menunggu penilaian guru">
+    <input type="hidden" name="Waktu Kirim" id="fWaktuKirim" value="">
+    <input type="hidden" name="Rangkuman Jawaban PG" id="fRangkumanPG" value="">
+
+    <div class="field"><label>📋 Data Siswa</label></div>
+    <div class="field"><label>Nama Lengkap *</label><input type="text" name="Nama Lengkap" id="dNama" placeholder="Contoh: Aisyah Nur Ramadhani" required></div>
+    <div class="field"><label>NIS / NISN *</label><input type="text" name="NIS/NISN" id="dNis" placeholder="Nomor induk siswa" required></div>
+    <div class="field"><label>No. Absen</label><input type="number" name="No. Absen" id="dAbsen" min="1" placeholder="Contoh: 12"></div>
+    <div class="field"><label>Kelas *</label>
+      <select name="Kelas" id="dKelas" required>
+        <option value="">— Pilih Kelas —</option>
+        <option value="VII">VII (Tujuh)</option>
+        <option value="VIII" selected>VIII (Delapan)</option>
+        <option value="IX">IX (Sembilan)</option>
+      </select>
+    </div>
+    <div class="field"><label>Semester *</label>
+      <select name="Semester" id="dSem" required>
+        <option value="">— Pilih Semester —</option>
+        <option value="Ganjil">Ganjil</option>
+        <option value="Genap">Genap</option>
+      </select>
+    </div>
+    <div class="field"><label>📅 Tanggal Ujian *</label><input type="date" name="Tanggal Ujian" id="dTanggal" required></div>
+    <div class="field"><label>Sekolah</label><input type="text" name="Sekolah" value="SMP IT ABI Center" readonly></div>
+
+    <div class="field"><label>📋 Bagian A — Pilihan Ganda (pilih satu jawaban tiap soal)</label></div>
+
+    <div class="soal"><div class="q">1. Pernyataan yang paling tepat tentang gelombang adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 1" value="a"><span>a. Perambatan materi dari satu tempat ke tempat lain</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="b"><span>b. Perambatan energi tanpa perpindahan materi secara permanen</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="c"><span>c. Gerak bolak-balik benda pada satu tempat</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="d"><span>d. Perpindahan zat cair dari tempat tinggi ke rendah</span></label></div>
+
+    <div class="soal"><div class="q">2. Gelombang yang arah getarnya tegak lurus terhadap arah rambatnya disebut...</div>
+      <label class="opsi"><input type="radio" name="Soal 2" value="a"><span>a. Gelombang longitudinal</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="b"><span>b. Gelombang transversal</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="c"><span>c. Gelombang mekanik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="d"><span>d. Gelombang elektromagnetik</span></label></div>
+
+    <div class="soal"><div class="q">3. Berikut ini yang merupakan contoh gelombang longitudinal adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 3" value="a"><span>a. Gelombang pada tali yang digetarkan naik-turun</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="b"><span>b. Gelombang cahaya</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="c"><span>c. Gelombang bunyi di udara</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="d"><span>d. Gelombang pada permukaan air</span></label></div>
+
+    <div class="soal"><div class="q">4. Gelombang yang TIDAK memerlukan medium untuk merambat adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 4" value="a"><span>a. Gelombang bunyi</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="b"><span>b. Gelombang air</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="c"><span>c. Gelombang pada tali</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="d"><span>d. Gelombang cahaya</span></label></div>
+
+    <div class="soal"><div class="q">5. Jarak antara dua bukit gelombang yang berurutan disebut...</div>
+      <label class="opsi"><input type="radio" name="Soal 5" value="a"><span>a. Amplitudo</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="b"><span>b. Periode</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="c"><span>c. Panjang gelombang</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="d"><span>d. Frekuensi</span></label></div>
+
+    <div class="soal"><div class="q">6. Sebuah gelombang memiliki panjang gelombang 2 m dan frekuensi 5 Hz. Cepat rambat gelombang tersebut adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 6" value="a"><span>a. 2,5 m/s</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="b"><span>b. 7 m/s</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="c"><span>c. 10 m/s</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="d"><span>d. 0,4 m/s</span></label></div>
+
+    <div class="soal"><div class="q">7. Gelombang bunyi merambat di udara dengan kecepatan 340 m/s. Jika frekuensi bunyi 680 Hz, panjang gelombangnya adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 7" value="a"><span>a. 0,5 m</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="b"><span>b. 2 m</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="c"><span>c. 340 m</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="d"><span>d. 1.020 m</span></label></div>
+
+    <div class="soal"><div class="q">8. Peristiwa pembelokan gelombang saat melewati celah sempit disebut...</div>
+      <label class="opsi"><input type="radio" name="Soal 8" value="a"><span>a. Refleksi</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="b"><span>b. Refraksi</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="c"><span>c. Difraksi</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="d"><span>d. Dispersi</span></label></div>
+
+    <div class="soal"><div class="q">9. Sifat gelombang yang HANYA dapat terjadi pada gelombang transversal adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 9" value="a"><span>a. Pemantulan</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="b"><span>b. Pembiasan</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="c"><span>c. Interferensi</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="d"><span>d. Polarisasi</span></label></div>
+
+    <div class="soal"><div class="q">10. Dalam waktu 4 sekon, terdapat 8 gelombang yang melewati suatu titik. Jika panjang gelombang 0,5 m, cepat rambat gelombang tersebut adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 10" value="a"><span>a. 0,25 m/s</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="b"><span>b. 1 m/s</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="c"><span>c. 2 m/s</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="d"><span>d. 4 m/s</span></label></div>
+
+    <div class="field"><label>✍️ Bagian B — Essay (jawab dengan uraian sendiri)</label></div>
+
+    <div class="soal"><div class="q">1. Jelaskan perbedaan mendasar antara gelombang transversal dan gelombang longitudinal! Berikan masing-masing dua contoh konkret dari kehidupan sehari-hari dan gambarkan (dengan kata-kata) bagaimana arah getar dan arah rambatnya!</div>
+      <textarea name="Essay 1" id="e1" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">2. Sebuah gelombang merambat dengan cepat rambat 20 m/s dan frekuensi 4 Hz. Hitunglah panjang gelombang dan periodenya! Jelaskan makna fisis dari kedua nilai tersebut!</div>
+      <textarea name="Essay 2" id="e2" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">3. Mengapa kita dapat mendengar suara orang yang berbicara di balik dinding, tetapi tidak dapat melihat orang tersebut? Jelaskan dengan menggunakan konsep sifat gelombang yang tepat!</div>
+      <textarea name="Essay 3" id="e3" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">4. Jelaskan prinsip kerja sonar dalam mengukur kedalaman laut! Jika sebuah kapal mengirimkan pulsa ultrasonik dan menerima gema setelah 3 sekon (cepat rambat bunyi di air laut = 1.500 m/s), berapakah kedalaman laut di titik tersebut?</div>
+      <textarea name="Essay 4" id="e4" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">5. Renungkan QS. An-Nur ayat 35: "Allah adalah cahaya langit dan bumi." Bagaimana pemahaman Anda tentang gelombang cahaya (elektromagnetik) dapat memperkuat keimanan terhadap kebesaran Allah SWT? Berikan minimal dua contoh fenomena alam yang menunjukkan keagungan ciptaan-Nya melalui gelombang!</div>
+      <textarea name="Essay 5" id="e5" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="status" id="statusMsg"></div>
+
+    <div class="hasil-box" id="hasilBox">
+      <div style="font-weight:700;color:var(--primary-dark)">📊 Hasil Uji Formatif</div>
+      <div class="big" id="skorPG">0</div>
+      <div id="skorDetail">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru</div>
+    </div>
+
+    <div class="btn-row no-print">
+      <button type="button" class="btn-submit" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn-pdf" onclick="window.print()">📥 UNDUH PDF LENGKAP (Cetak/Simpan PDF)</button>
+      <button type="button" class="btn-score" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn-mail" onclick="kirimEmailGuru()">✉️ KIRIM EMAIL GURU</button>
+      <button type="button" class="btn-reset" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+  </form>
+</div>
+
+</div><!-- /container -->
+
+<footer class="page">
+  © 2026 Uswatun Hasanah, S.Pd., Gr — SMP IT ABI Center<br>
+  📧 <a href="mailto:uswatun.hasanah92679@guru.smp.belajar.id" style="color:var(--accent)">uswatun.hasanah92679@guru.smp.belajar.id</a>
+</footer>
+
+<script>
+/* ============================================================
+   FUNGSI UJI FORMATIF — GELOMBANG
+   ============================================================ */
+const KUNCI = { "Soal 1":"b","Soal 2":"b","Soal 3":"c","Soal 4":"d","Soal 5":"c",
+                "Soal 6":"c","Soal 7":"a","Soal 8":"c","Soal 9":"d","Soal 10":"b" };
+const form = document.getElementById('formUjian');
+
+function tampilkanStatus(msg){
+  const s = document.getElementById('statusMsg');
+  s.textContent = msg; s.style.display = 'block';
+  s.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function hitungSkor(){
+  let benar = 0, rangkuman = [];
+  for (const q in KUNCI){
+    const sel = form.querySelector('input[name="'+q+'"]:checked');
+    const val = sel ? sel.value : '(kosong)';
+    if (sel && sel.value === KUNCI[q]) benar++;
+    rangkuman.push(q.replace('Soal ','') + ':' + val);
+  }
+  return { skor: benar * 10, rangkuman: rangkuman.join(' | ') };
+}
+
+function kirimJawaban(){
+  // 1. Validasi data siswa
+  const nama = document.getElementById('dNama').value.trim();
+  const nis  = document.getElementById('dNis').value.trim();
+  const kelas= document.getElementById('dKelas').value;
+  const sem  = document.getElementById('dSem').value;
+  const tgl  = document.getElementById('dTanggal').value;
+  if(!nama || !nis || !kelas || !sem || !tgl){
+    tampilkanStatus('⚠️ Mohon lengkapi semua data siswa (Nama, NIS/NISN, Kelas, Semester, Tanggal Ujian) terlebih dahulu!'); return;
+  }
+  // 2. Validasi PG
+  for (const q in KUNCI){
+    if (!form.querySelector('input[name="'+q+'"]:checked')){
+      tampilkanStatus('⚠️ Soal pilihan ganda nomor ' + q.replace('Soal ','') + ' belum dijawab!'); return;
+    }
+  }
+  // 3. Validasi essay
+  for (let i=1;i<=5;i++){
+    if (!document.getElementById('e'+i).value.trim()){
+      tampilkanStatus('⚠️ Essay nomor ' + i + ' belum dijawab! Mohon isi semua 5 soal essay.'); return;
+    }
+  }
+  // 4. Hitung & tampilkan skor
+  const { skor, rangkuman } = hitungSkor();
+  document.getElementById('skorPG').textContent = skor;
+  document.getElementById('skorDetail').textContent =
+    'Bagian A (PG): ' + skor + '/100 | Bagian B (Essay): dinilai oleh guru';
+  document.getElementById('hasilBox').scrollIntoView({behavior:'smooth'});
+
+  // 5. Isi field tersembunyi untuk email formSubmit
+  document.getElementById('fSkorPG').value = skor + '/100';
+  document.getElementById('fRangkumanPG').value = rangkuman;
+  document.getElementById('fWaktuKirim').value = new Date().toLocaleString('id-ID');
+  document.getElementById('fSubject').value =
+    'Hasil Uji Formatif 2 - Gelombang | ' + nama + ' (Kelas ' + kelas + ') | Skor PG: ' + skor + '/100';
+
+  // 6. Simpan skor lokal lalu kirim
+  try { localStorage.setItem('ujf2_gelombang', JSON.stringify({nama:nama, skor:skor})); } catch(e){}
+  setTimeout(()=> form.submit(), 1200);
+}
+
+function unduhSkor(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const tgl = document.getElementById('dTanggal').value || '-';
+  const isi =
+'==============================================\n' +
+' HASIL UJI FORMATIF 2 — GELOMBANG\n' +
+' Buku: ILMU PENGETAHUAN ALAM — SMP IT ABI Center\n' +
+'==============================================\n' +
+' Nama        : ' + nama + '\n' +
+' Kelas       : ' + kelas + '\n' +
+' Tanggal     : ' + tgl + '\n' +
+'----------------------------------------------\n' +
+' Bagian A (PG)     : ' + skor + ' / 100\n' +
+' Bagian B (Essay)  : dinilai oleh guru\n' +
+'----------------------------------------------\n' +
+' Catatan: Skor PG dihitung otomatis dari 10 soal.\n' +
+' Nilai akhir = (PG + Essay) / 2\n' +
+'==============================================\n';
+  const blob = new Blob([isi], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'Skor-Uji-Formatif-2-Gelombang.txt';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+function kirimEmailGuru(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const body =
+    'Assalamu\'alaikum Wr. Wb.%0D%0A%0D%0A' +
+    'Yth. Ibu Uswatun Hasanah, S.Pd., Gr%0D%0A%0D%0A' +
+    'Berikut hasil Uji Formatif 2 (Gelombang):%0D%0A%0D%0A' +
+    'Nama   : ' + encodeURIComponent(nama) + '%0D%0A' +
+    'Kelas  : ' + kelas + '%0D%0A' +
+    'Skor PG: ' + skor + '/100%0D%0A%0D%0A' +
+    'Jawaban lengkap telah dikirim melalui form uji formatif.%0D%0A%0D%0A' +
+    'Wassalamu\'alaikum Wr. Wb.';
+  window.location.href = 'mailto:uswatun.hasanah92679@guru.smp.belajar.id?subject=' +
+    encodeURIComponent('Hasil Uji Formatif 2 - Gelombang - ' + nama) + '&body=' + body;
+}
+
+function mulaiUlang(){
+  if (confirm('Yakin ingin mengosongkan semua jawaban dan memulai ulang ujian?')){
+    form.reset();
+    document.getElementById('skorPG').textContent = '0';
+    document.getElementById('skorDetail').textContent = 'Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru';
+    document.getElementById('statusMsg').style.display = 'none';
+    document.getElementById('ujian').scrollIntoView({behavior:'smooth'});
+  }
+}
+
+// Isi tanggal otomatis + pulihkan skor terakhir (opsional)
+window.addEventListener('DOMContentLoaded', ()=>{
+  document.getElementById('dTanggal').valueAsDate = new Date();
+  try {
+    const last = JSON.parse(localStorage.getItem('ujf2_gelombang') || 'null');
+    if (last && last.skor !== undefined){
+      document.getElementById('skorDetail').textContent =
+        'Bagian A (PG): ' + last.skor + '/100 | Bagian B (Essay): dinilai oleh guru (percobaan ' + (last.nama||'-') + ' lalu)';
+    }
+  } catch(e){}
+});
+</script>
+
+</body>
+</html>

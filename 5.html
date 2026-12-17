@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="id" id="top">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 5: Cahaya — ILMU PENGETAHUAN ALAM | Uswatun Hasanah, S.Pd., Gr</title>
+<meta name="description" content="Materi Cahaya: sumber cahaya, sifat-sifat cahaya (merambat lurus, dipantulkan, dibiaskan, diuraikan), hukum pemantulan & pembiasan, dispersi, serat optik, dan penerapannya — Buku IPA SMP IT ABI Center.">
+<style>
+  :root{--primary:#0e7c66;--primary-dark:#0a5a4a;--ink:#14312a;--accent:#f2a541;--bg:#f6faf8;--card:#fff;--line:#dce9e4;--soft:#eef6f2}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+  img{max-width:100%}
+  a{text-decoration:none;color:var(--primary)}
+  .container{max-width:960px;margin:0 auto;padding:0 20px}
+  section{margin-bottom:44px}
+  h2{color:var(--primary-dark);font-size:1.6rem;margin-bottom:14px;border-bottom:3px solid var(--accent);display:inline-block;padding-bottom:6px}
+  h3{color:var(--primary);font-size:1.25rem;margin:26px 0 10px}
+  h4{color:var(--primary-dark);margin:18px 0 8px}
+  p{margin-bottom:12px;text-align:justify}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+
+  nav{position:sticky;top:0;z-index:50;background:var(--primary-dark);box-shadow:0 2px 10px rgba(0,0,0,.2)}
+  .nav-in{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 20px}
+  .brand{color:#fff;font-weight:700}
+  .brand span{color:var(--accent)}
+  .nav-links{display:flex;flex-wrap:wrap;gap:4px}
+  .nav-links a{color:#dff0ea;padding:7px 12px;border-radius:8px;font-size:.9rem}
+  .nav-links a:hover{background:rgba(255,255,255,.15)}
+
+  .hero{background:linear-gradient(135deg,var(--primary-dark),var(--primary));color:#fff;padding:56px 20px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--accent);color:#3a2405;font-weight:700;padding:6px 18px;border-radius:20px;margin-bottom:14px}
+  .hero h1{font-size:2.3rem;margin-bottom:10px}
+  .hero p{max-width:680px;margin:0 auto 22px;color:#d7efe7}
+  .hero-btns a{display:inline-block;margin:5px 6px;padding:12px 22px;border-radius:10px;font-weight:700;transition:.25s}
+  .btn-back{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn-start{background:var(--accent);color:#3a2405}
+  .btn-next{background:#fff;color:var(--primary-dark)}
+  .hero-btns a:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+
+  .box{border-radius:12px;padding:20px 24px;margin:22px 0;border-left:6px solid var(--primary);background:var(--card);box-shadow:0 4px 14px rgba(0,0,0,.05)}
+  .box.key{border-left-color:var(--primary-dark);background:#e7f4ef}
+  .box.case{border-left-color:var(--accent);background:#fdf6ea}
+  .box.refleksi{border-left-color:#7b5ea7;background:#f4effa}
+  .box.tip{border-left-color:#2e8b57;background:#ecf7f0}
+  .box.warn{border-left-color:#c0392b;background:#fdeeec}
+  .box.dalil{border-left-color:#0e7c66;background:#e7f4ef}
+  .box.video{border-left-color:#b03060;background:#fbf0f5;text-align:center}
+  .box h4{margin-top:0}
+  .box .hasil{font-weight:700;color:var(--primary-dark);margin-top:10px}
+  .arab{font-family:'Traditional Arabic','Scheherazade New','Amiri',serif;font-size:1.7rem;line-height:2.1;text-align:right;direction:rtl;color:var(--primary-dark);background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 20px;margin:12px 0}
+  .translit{font-style:italic;color:#5b7a72;font-size:.95rem}
+  .sumber{font-size:.85rem;color:#7a9a90;margin-top:8px}
+
+  .tbl-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.06);font-size:.93rem}
+  th{background:var(--primary-dark);color:#fff;padding:11px 14px;text-align:left}
+  td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#f4faf7}
+  tr:last-child td{border-bottom:none}
+  .formula{background:#fff;border:1px dashed var(--primary);border-radius:10px;padding:14px 18px;text-align:center;font-size:1.15rem;margin:14px 0;font-weight:600;color:var(--primary-dark)}
+
+  .ujian{background:var(--primary-dark);border-radius:18px;color:#fff;padding:34px 26px;margin-top:50px}
+  .ujian h2{color:#fff;border-color:var(--accent)}
+  .ujian .meta{background:rgba(255,255,255,.1);border-radius:10px;padding:12px 16px;font-size:.9rem;margin-bottom:20px}
+  .field{background:rgba(255,255,255,.07);border-radius:10px;padding:12px 16px;margin-bottom:14px}
+  .field label{display:block;font-weight:700;margin-bottom:6px;font-size:.92rem}
+  .field input,.field select,.field textarea{width:100%;padding:11px 13px;border:none;border-radius:8px;font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink)}
+  .field textarea{min-height:90px;resize:vertical}
+  .soal{background:rgba(255,255,255,.07);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+  .soal .q{font-weight:700;margin-bottom:10px}
+  .opsi{display:block;padding:8px 12px;margin:5px 0;border-radius:8px;cursor:pointer;transition:.2s;background:rgba(255,255,255,.06)}
+  .opsi:hover{background:rgba(255,255,255,.18)}
+  .opsi input{margin-right:10px;accent-color:var(--accent)}
+  .opsi input:checked + span{color:var(--accent);font-weight:700}
+  .status{display:none;background:#ffe9e9;color:#8a1f1f;border-radius:10px;padding:12px 16px;margin:14px 0;font-weight:600}
+  .hasil-box{background:#fff;color:var(--ink);border-radius:12px;padding:22px;text-align:center;margin:18px 0}
+  .hasil-box .big{font-size:2.6rem;font-weight:800;color:var(--primary)}
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+  .btn-row button,.btn-row a{border:none;cursor:pointer;padding:13px 20px;border-radius:10px;font-weight:700;font-size:.92rem;transition:.2s;display:inline-block}
+  .btn-submit{background:var(--accent);color:#3a2405}
+  .btn-pdf{background:#fff;color:var(--primary-dark)}
+  .btn-score{background:#dff0ea;color:var(--primary-dark)}
+  .btn-mail{background:#cfe8ff;color:#0a3a5a}
+  .btn-reset{background:#ffb3ab;color:#5a0f0f}
+  .btn-row button:hover,.btn-row a:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.3)}
+
+  .foot-nav{text-align:center;margin:40px 0;font-size:.95rem}
+  .foot-nav a{margin:0 10px;font-weight:600}
+  footer.page{background:#0b2c25;color:#bfe3d8;text-align:center;padding:26px 20px;font-size:.88rem}
+
+  @media(max-width:640px){.hero h1{font-size:1.6rem}.arab{font-size:1.35rem}}
+  @media print{
+    nav,.hero-btns,.btn-row,.no-print,.status{display:none!important}
+    body{background:#fff}
+    .hero{background:#fff;color:#000;padding:20px}
+    .hero p{color:#333}
+    .ujian{background:#fff;color:#000;border:2px solid #000}
+    .ujian h2{color:#000}
+    .field,.soal{background:#f2f2f2}
+    .field label,.soal .q{color:#000}
+    .opsi{color:#000}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <div class="brand">📘 IPA <span>ABI Center</span></div>
+    <div class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="index.html#respon">Respon</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <span class="badge">Bab 2 — Cahaya dan Materi • Pertemuan 5</span>
+  <h1>Cahaya</h1>
+  <p>Memahami sifat-sifat cahaya — merambat lurus, dipantulkan, dibiaskan, dan diuraikan — dari pelangi di langit, serat optik di dasar laut, hingga ayat Allah yang menyebut-Nya sebagai "cahaya langit dan bumi".</p>
+  <div class="hero-btns">
+    <a class="btn-back" href="index.html">← Kembali ke Daftar Bab</a>
+    <a class="btn-start" href="#pendahuluan">Mulai Membaca</a>
+    <a class="btn-next" href="6.html">Pertemuan Berikutnya →</a>
+  </div>
+</header>
+
+<div class="container">
+
+<section id="pendahuluan">
+  <h2>Pendahuluan</h2>
+  <p>Buka mata Anda sejenak. Apa yang Anda lihat? Warna dinding, cahaya matahari yang masuk melalui jendela, wajah teman di sebelah Anda — semua itu hadir karena satu fenomena fisika yang luar biasa: <strong>cahaya</strong>. Tanpa cahaya, dunia ini gelap gulita; tidak ada warna, tidak ada bayangan, tidak ada keindahan visual. Cahaya adalah "bahasa" alam semesta dalam berkomunikasi dengan mata kita.</p>
+  <p>Pertemuan ini menandai awal <strong>Bab 2: Cahaya dan Materi</strong>. Setelah pada Bab 1 Anda mempelajari getaran, gelombang, dan bunyi (gelombang mekanik), kini saatnya mempelajari <strong>gelombang elektromagnetik</strong> yang paling akrab dengan kehidupan sehari-hari: cahaya tampak. Cahaya memiliki sifat-sifat unik yang tidak dimiliki bunyi — ia dapat merambat di ruang hampa, bergerak dengan kecepatan luar biasa (300.000 km/s), dan dapat diuraikan menjadi warna-warni pelangi.</p>
+  <p>Secara ilmiah, cahaya adalah gelombang elektromagnetik yang dapat dideteksi oleh mata manusia, dengan panjang gelombang antara 400–700 nanometer (nm). Cahaya merambat dalam bentuk <em>foton</em> — paket-paket energi yang berperilaku sekaligus sebagai gelombang dan partikel (dualisme gelombang-partikel), sebagaimana dijelaskan oleh Albert Einstein pada 1905 melalui efek fotolistrik.</p>
+  <p>Menariknya, Al-Qur'an telah menyebut cahaya (<em>an-nur</em>) lebih dari 40 kali, dan Allah bahkan menyifati diri-Nya sebagai <em>"Nurussamawati wal-ardh"</em> — Cahaya langit dan bumi (QS. An-Nur: 35). Lebih menakjubkan lagi, QS. Yunus: 5 secara eksplisit membedakan matahari sebagai <em>diya'</em> (cahaya yang memancar) dan bulan sebagai <em>nur</em> (cahaya pantulan) — sebuah perbedaan fisika yang baru dibuktikan sains modern berabad-abad kemudian. Bulan tidak menghasilkan cahaya sendiri; ia hanya memantulkan cahaya matahari. Inilah salah satu mukjizat ilmiah Al-Qur'an.</p>
+  <p>Dalam pertemuan ini, Anda akan mempelajari sumber cahaya, lima sifat utama cahaya, hukum pemantulan dan pembiasan, dispersi cahaya (pelangi), serta aplikasi teknologi modern seperti serat optik, kamera, dan teleskop. Pemahaman ini akan menjadi fondasi bagi materi selanjutnya: cermin, lensa, dan alat optik.</p>
+
+  <div class="box video">
+    <h4>🎬 Video: Fenomena Cahaya di Sekitar Kita</h4>
+    <p>Simak video ini untuk melihat demonstrasi sifat-sifat cahaya: merambat lurus melalui celah sempit, dipantulkan oleh cermin, dibiaskan oleh air, dan diuraikan menjadi pelangi oleh prisma.</p>
+    <p class="sumber">Sumber: YouTube / Kanal Pendidikan IPA</p>
+  </div>
+
+  <div class="box key">
+    <h4>🔑 Konsep Kunci</h4>
+    <p><strong>Cahaya:</strong> gelombang elektromagnetik yang dapat dideteksi mata manusia (λ = 400–700 nm).</p>
+    <p><strong>Sumber cahaya:</strong> benda yang menghasilkan cahaya sendiri (matahari, lampu, api).</p>
+    <p><strong>Sifat-sifat cahaya:</strong> (1) merambat lurus, (2) dapat dipantulkan, (3) dapat dibiaskan, (4) dapat diuraikan, (5) dapat diserap.</p>
+    <p><strong>Cepat rambat cahaya:</strong> c ≈ 3 × 10⁸ m/s di ruang hampa — benda tercepat di alam semesta.</p>
+    <p><strong>Hukum Pemantulan:</strong> sudut datang (i) = sudut pantul (r).</p>
+    <p><strong>Hukum Pembiasan (Snellius):</strong> n₁ sin i = n₂ sin r.</p>
+  </div>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 1: Mengapa Bulan Bersinar di Malam Hari?</h4>
+    <p>Banyak orang mengira bulan adalah "bola lampu" raksasa yang menyala di langit malam. Padahal, <strong>bulan tidak menghasilkan cahaya sendiri</strong>. Bulan bersinar karena <em>memantulkan cahaya matahari</em>. Hanya sekitar 12% cahaya matahari yang dipantulkan bulan (albedo = 0,12), selebihnya diserap permukaan bulan yang gelap seperti aspal.</p>
+    <p>Inilah sebabnya bulan memiliki <em>fase</em>: bulan purnama (terang penuh), bulan separuh, bulan sabit, hingga bulan baru (tidak terlihat). Fase-fase ini terjadi karena posisi relatif matahari–bumi–bulan berubah, sehingga bagian bulan yang terkena matahari dan menghadap bumi berbeda-beda.</p>
+    <p class="hasil">Pembelajaran: Bulan adalah contoh sempurna pemantulan cahaya. Ia bukan sumber cahaya, melainkan "cermin raksasa" di langit yang memantulkan cahaya matahari ke bumi.</p>
+  </div>
+
+  <div class="box refleksi">
+    <h4>💭 Refleksi untuk Peserta Didik</h4>
+    <p>Perhatikan firman Allah: <em>"Dialah yang menjadikan matahari bersinar dan bulan bercahaya dan ditetapkan-Nya manzilah-manzilah (tempat-tempat) bagi perjalanan bulan itu, supaya kamu mengetahui bilangan tahun dan perhitungan (waktu). Allah tidak menciptakan yang demikian itu melainkan dengan hak. Dia menjelaskan tanda-tanda (kebesaran-Nya) kepada orang-orang yang mengetahui."</em> (QS. Yunus: 5). Ayat ini membedakan dengan tegas: matahari <em>bersinar</em> (diya' — cahaya aktif), bulan <em>bercahaya</em> (nur — cahaya pantulan). Perbedaan ini baru dibuktikan sains modern, namun telah disebut Al-Qur'an 1.400 tahun lalu. Membaca ayat ini sambil mempelajari cahaya adalah latihan tafakkur — merenungkan kebesaran Sang Pencipta.</p>
+  </div>
+</section>
+
+<section id="sub1">
+  <h2>5.1 Sumber Cahaya dan Benda Gelap</h2>
+
+  <p><strong>Sumber cahaya</strong> adalah benda yang dapat menghasilkan cahaya sendiri. Berdasarkan asalnya, sumber cahaya dibedakan menjadi dua:</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Jenis Sumber Cahaya</th><th>Pengertian</th><th>Contoh</th></tr>
+    <tr><td><strong>Alami</strong></td><td>Sumber cahaya yang dihasilkan oleh alam, bukan buatan manusia</td><td>Matahari, bintang, kunang-kunang, ubur-ubur bercahaya (bioluminesensi), gunung berapi (lava pijar), kilat</td></tr>
+    <tr><td><strong>Buatan</strong></td><td>Sumber cahaya yang dibuat oleh manusia</td><td>Lampu pijar, lampu LED, lampu neon, lilin, obor, layar TV/HP, laser</td></tr>
+  </table>
+  </div>
+
+  <h3>5.1.1 Benda Berdasarkan Kemampuan Meneruskan Cahaya</h3>
+  <p>Tidak semua benda merespons cahaya dengan cara yang sama. Berdasarkan kemampuan meneruskan cahaya, benda dibedakan menjadi tiga:</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Jenis Benda</th><th>Sifat terhadap Cahaya</th><th>Contoh</th><th>Aplikasi</th></tr>
+    <tr><td><strong>Benda bening (transparan)</strong></td><td>Meneruskan <strong>hampir semua</strong> cahaya; objek di belakangnya terlihat jelas</td><td>Kaca bening, air jernih, udara, plastik bening</td><td>Jendela, lensa kacamata, akuarium</td></tr>
+    <tr><td><strong>Benda tembus cahaya (translusen)</strong></td><td>Meneruskan <strong>sebagian</strong> cahaya; objek di belakangnya terlihat samar</td><td>Kaca es, kertas minyak, air keruh, plastik susu</td><td>Lampu kamar mandi, kap lampu, jendela privasi</td></tr>
+    <tr><td><strong>Benda gelap (opak)</strong></td><td><strong>Tidak meneruskan</strong> cahaya; cahaya diserap atau dipantulkan seluruhnya</td><td>Kayu, batu, logam, buku, dinding, tubuh manusia</td><td>Membentuk bayangan, perisai cahaya</td></tr>
+  </table>
+  </div>
+
+  <div class="box tip">
+    <h4>💡 Mengapa Benda Memiliki Warna?</h4>
+    <p>Sebuah benda berwarna merah bukan karena ia "memancarkan" warna merah, melainkan karena benda itu <strong>memantulkan cahaya merah</strong> dan <strong>menyerap warna-warna lain</strong> (hijau, biru, kuning, dll). Benda putih memantulkan semua warna; benda hitam menyerap semua warna. Inilah sebabnya pakaian hitam terasa lebih panas di bawah matahari — ia menyerap lebih banyak energi cahaya dan mengubahnya menjadi panas.</p>
+  </div>
+</section>
+
+<section id="sub2">
+  <h2>5.2 Sifat-Sifat Cahaya</h2>
+
+  <p>Cahaya memiliki lima sifat utama yang membedakannya dari bunyi dan gelombang lainnya. Kelima sifat ini akan kita pelajari satu per satu.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>No.</th><th>Sifat Cahaya</th><th>Penjelasan Singkat</th><th>Contoh Fenomena</th></tr>
+    <tr><td>1</td><td><strong>Merambat lurus</strong></td><td>Cahaya merambat dalam garis lurus melalui medium homogen</td><td>Bayangan benda, berkas sinar matahari melalui celah, senter di malam hari</td></tr>
+    <tr><td>2</td><td><strong>Dapat dipantulkan (refleksi)</strong></td><td>Cahaya memantul saat mengenai permukaan bidang batas</td><td>Berbayang di cermin, kilau permukaan air, bulan memantulkan cahaya matahari</td></tr>
+    <tr><td>3</td><td><strong>Dapat dibiaskan (refraksi)</strong></td><td>Cahaya membelok saat melewati dua medium berbeda kerapatan</td><td>Sedotan terlihat patah di gelas air, dasar kolam terlihat lebih dangkal, fatamorgana</td></tr>
+    <tr><td>4</td><td><strong>Dapat diuraikan (dispersi)</strong></td><td>Cahaya putih terurai menjadi warna-warna penyusunnya</td><td>Pelangi, warna-warni pada CD, prisma kaca</td></tr>
+    <tr><td>5</td><td><strong>Dapat diserap (absorpsi)</strong></td><td>Cahaya diserap oleh benda dan diubah menjadi energi lain (biasanya panas)</td><td>Pakaian hitam panas di matahari, panel surya mengubah cahaya menjadi listrik</td></tr>
+  </table>
+  </div>
+
+  <h3>5.2.1 Cahaya Merambat Lurus</h3>
+  <p>Cahaya merambat dalam garis lurus melalui medium yang homogen (seragam). Bukti paling sederhana adalah <strong>bayangan</strong>: ketika cahaya mengenai benda gelap, terbentuk bayangan di belakang benda karena cahaya tidak dapat "membelok" mengelilingi benda tersebut.</p>
+  <ul>
+    <li><strong>Bayangan umbra:</strong> bayangan inti yang sangat gelap (tidak ada cahaya yang mencapai daerah ini).</li>
+    <li><strong>Bayangan penumbra:</strong> bayangan kabur di sekitar umbra (sebagian cahaya masih mencapai daerah ini).</li>
+  </ul>
+  <p>Contoh nyata: <strong>gerhana matahari</strong> terjadi ketika bulan berada di antara matahari dan bumi, sehingga bayangan bulan jatuh ke permukaan bumi. Daerah umbra mengalami gerhana total; daerah penumbra mengalami gerhana sebagian.</p>
+
+  <h3>5.2.2 Cahaya Dapat Dipantulkan</h3>
+  <p>Saat cahaya mengenai permukaan suatu benda, sebagian atau seluruhnya dipantulkan. Berdasarkan kekasaran permukaan, pemantulan dibedakan menjadi dua:</p>
+  <ul>
+    <li><strong>Pemantulan teratur (specular):</strong> terjadi pada permukaan rata (cermin, air tenang). Sinar-sinar sejajar dipantulkan sejajar → menghasilkan bayangan jelas.</li>
+    <li><strong>Pemantulan baur (diffuse):</strong> terjadi pada permukaan kasar (kertas, dinding, kain). Sinar-sinar sejajar dipantulkan ke berbagai arah → tidak menghasilkan bayangan, tetapi membuat benda terlihat dari segala arah.</li>
+  </ul>
+
+  <div class="formula">Hukum Pemantulan: i = r &nbsp;&nbsp; (sudut datang = sudut pantul)</div>
+</section>
+
+<section id="sub3">
+  <h2>5.3 Pemantulan Cahaya pada Cermin Datar</h2>
+
+  <p>Cermin datar adalah permukaan pemantul yang paling sederhana dan paling sering kita temui — di kamar mandi, di kaca mobil, di toko pakaian. Bayangan yang dibentuk cermin datar memiliki sifat-sifat khas:</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Sifat Bayangan pada Cermin Datar</th><th>Keterangan</th></tr>
+    <tr><td><strong>Maya (semu)</strong></td><td>Bayangan tidak dapat ditangkap layar; terbentuk dari perpanjangan sinar pantul di belakang cermin</td></tr>
+    <tr><td><strong>Tegak</strong></td><td>Orientasi bayangan sama dengan benda (tidak terbalik)</td></tr>
+    <tr><td><strong>Sama besar</strong></td><td>Ukuran bayangan = ukuran benda (perbesaran M = 1)</td></tr>
+    <tr><td><strong>Jarak bayangan = jarak benda</strong></td><td>Jika benda 2 m di depan cermin, bayangan 2 m di "belakang" cermin</td></tr>
+    <tr><td><strong>Terbalik sisi (lateral inversion)</strong></td><td>Kiri-kanan bertukar: tangan kanan Anda tampak sebagai tangan kiri bayangan</td></tr>
+  </table>
+  </div>
+
+  <h3>Rumus Jumlah Bayangan pada Dua Cermin Datar</h3>
+  <p>Jika dua cermin datar membentuk sudut α, jumlah bayangan (n) yang terbentuk adalah:</p>
+  <div class="formula">n = (360° / α) − 1</div>
+  <p><strong>Contoh:</strong> dua cermin membentuk sudut 90° → n = (360/90) − 1 = 4 − 1 = <strong>3 bayangan</strong>. Inilah sebabnya di ruang ganti toko yang menggunakan dua cermin bersudut, Anda melihat beberapa bayangan diri.</p>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 2: Periskop — Mengintip dari Dalam Tank</h4>
+    <p><strong>Periskop</strong> adalah alat optik sederhana yang menggunakan dua cermin datar (atau prisma) yang dipasang sejajar dengan sudut 45°. Cahaya dari objek di atas dipantulkan oleh cermin atas ke cermin bawah, lalu ke mata pengamat. Dengan periskop, seseorang dapat melihat objek yang berada di atas penghalang — seperti tentara di dalam tank yang mengintai musuh tanpa exposing diri, atau penumpang kapal selam yang mengamati permukaan laut.</p>
+    <p class="hasil">Pembelajaran: Pemantulan cahaya pada cermin datar dimanfaatkan dalam teknologi militer dan maritim sejak abad ke-16.</p>
+  </div>
+</section>
+
+<section id="sub4">
+  <h2>5.4 Pembiasan Cahaya</h2>
+
+  <p><strong>Pembiasan (refraksi)</strong> adalah pembelokan arah rambat cahaya saat melewati dua medium yang berbeda kerapatan optiknya. Peristiwa ini terjadi karena <em>cepat rambat cahaya berbeda</em> di setiap medium.</p>
+
+  <h3>5.4.1 Indeks Bias</h3>
+  <p><strong>Indeks bias (n)</strong> suatu medium adalah perbandingan cepat rambat cahaya di ruang hampa (c) dengan cepat rambat cahaya di medium tersebut (v):</p>
+  <div class="formula">n = c / v</div>
+  <p>dengan c = 3 × 10⁸ m/s. Semakin besar indeks bias, semakin lambat cahaya merambat di medium tersebut, dan semakin kuat cahaya dibiaskan.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Medium</th><th>Indeks Bias (n)</th><th>Cepat Rambat Cahaya (m/s)</th></tr>
+    <tr><td>Ruang hampa</td><td>1,000</td><td>3,00 × 10⁸</td></tr>
+    <tr><td>Udara</td><td>1,0003</td><td>≈ 3,00 × 10⁸</td></tr>
+    <tr><td>Air</td><td>1,333</td><td>2,25 × 10⁸</td></tr>
+    <tr><td>Kaca biasa</td><td>1,500</td><td>2,00 × 10⁸</td></tr>
+    <tr><td>Kaca flint (keras)</td><td>1,650</td><td>1,82 × 10⁸</td></tr>
+    <tr><td>Intan</td><td>2,417</td><td>1,24 × 10⁸</td></tr>
+  </table>
+  </div>
+
+  <h3>5.4.2 Hukum Pembiasan (Hukum Snellius)</h3>
+  <p>Willebrord Snellius (1580–1626), matematikawan Belanda, merumuskan hukum pembiasan yang dikenal sebagai <strong>Hukum Snellius</strong>:</p>
+  <div class="formula">n₁ · sin i = n₂ · sin r</div>
+  <p>dengan: <em>n₁</em> = indeks bias medium asal, <em>n₂</em> = indeks bias medium tujuan, <em>i</em> = sudut datang (terhadap garis normal), <em>r</em> = sudut bias (terhadap garis normal).</p>
+
+  <p><strong>Aturan praktis pembiasan:</strong></p>
+  <ul>
+    <li>Cahaya dari medium <em>kurang rapat</em> ke medium <em>lebih rapat</em> (misal udara → air): dibiaskan <strong>mendekati</strong> garis normal (r &lt; i).</li>
+    <li>Cahaya dari medium <em>lebih rapat</em> ke medium <em>kurang rapat</em> (misal air → udara): dibiaskan <strong>menjauhi</strong> garis normal (r &gt; i).</li>
+    <li>Cahaya datang tegak lurus bidang batas (i = 0°): <strong>tidak dibiaskan</strong>, terus lurus.</li>
+  </ul>
+
+  <h3>Contoh Soal</h3>
+  <p><strong>Contoh 1.</strong> Cahaya merambat dari udara (n = 1) ke air (n = 1,33) dengan sudut datang 30°. Berapakah sudut biasnya?</p>
+  <p><em>Jawab:</em> n₁ sin i = n₂ sin r → 1 × sin 30° = 1,33 × sin r → 0,5 = 1,33 sin r → sin r = 0,376 → r ≈ <strong>22°</strong>. (Cahaya dibiaskan mendekati normal ✓)</p>
+
+  <p><strong>Contoh 2.</strong> Berapakah cepat rambat cahaya di dalam air (n = 1,33)?</p>
+  <p><em>Jawab:</em> v = c/n = (3 × 10⁸)/1,33 ≈ <strong>2,25 × 10⁸ m/s</strong>.</p>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 3: Fatamorgana di Gurun</h4>
+    <p>Di gurun yang panas, pengembara sering "melihat" genangan air di kejauhan yang sebenarnya tidak ada. Fenomena ini disebut <strong>fatamorgana</strong>. Penyebabnya: udara dekat permukaan pasir sangat panas (kurang rapat), sedangkan udara di atasnya lebih dingin (lebih rapat). Cahaya dari langit dibiaskan secara bertahap saat melewati lapisan udara dengan kerapatan berbeda, sehingga jalurnya melengkung ke atas. Mata pengamat "mengira" cahaya itu datang dari permukaan tanah — dan menafsirkannya sebagai pantulan air.</p>
+    <p class="hasil">Pembelajaran: Fatamorgana adalah bukti nyata bahwa cahaya dapat dibiaskan oleh medium tidak homogen (udara dengan gradien suhu).</p>
+  </div>
+</section>
+
+<section id="sub5">
+  <h2>5.5 Dispersi Cahaya dan Pelangi</h2>
+
+  <p><strong>Dispersi cahaya</strong> adalah penguraian cahaya putih (polikromatik) menjadi warna-warna penyusunnya (spektrum) saat melewati medium transparan seperti prisma atau tetesan air. Peristiwa ini terjadi karena <em>setiap warna cahaya memiliki panjang gelombang berbeda</em>, sehingga dibiaskan dengan sudut yang berbeda pula.</p>
+
+  <h3>5.5.1 Spektrum Cahaya Tampak</h3>
+  <p>Cahaya putih matahari terdiri dari tujuh warna utama (disingkat <strong>MeJiKuHiBiU</strong>):</p>
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Warna</th><th>Panjang Gelombang (nm)</th><th>Frekuensi (THz)</th><th>Indeks Bias di Kaca</th></tr>
+    <tr><td>🔴 Merah</td><td>620–700</td><td>430–480</td><td>Paling kecil → paling sedikit dibiaskan</td></tr>
+    <tr><td>🟠 Jingga</td><td>590–620</td><td>480–510</td><td>—</td></tr>
+    <tr><td>🟡 Kuning</td><td>570–590</td><td>510–530</td><td>—</td></tr>
+    <tr><td>🟢 Hijau</td><td>495–570</td><td>530–600</td><td>—</td></tr>
+    <tr><td>🔵 Biru</td><td>450–495</td><td>600–670</td><td>—</td></tr>
+    <tr><td>🔵 Nila</td><td>420–450</td><td>670–710</td><td>—</td></tr>
+    <tr><td>🟣 Ungu</td><td>380–420</td><td>710–790</td><td>Paling besar → paling banyak dibiaskan</td></tr>
+  </table>
+  </div>
+  <p>Perhatikan: <strong>merah</strong> memiliki panjang gelombang paling besar → frekuensi paling kecil → indeks bias paling kecil → paling sedikit dibiaskan. Sebaliknya, <strong>ungu</strong> memiliki panjang gelombang paling kecil → frekuensi paling besar → indeks bias paling besar → paling banyak dibiaskan. Inilah sebabnya pada pelangi, warna merah selalu di bagian atas (luar) dan ungu di bagian bawah (dalam).</p>
+
+  <h3>5.5.2 Bagaimana Pelangi Terbentuk?</h3>
+  <p>Pelangi terbentuk melalui tiga proses sekaligus di dalam <strong>tetesan air hujan</strong>:</p>
+  <ol>
+    <li><strong>Pembiasan masuk:</strong> cahaya matahari masuk ke tetesan air dan dibiaskan (terurai menjadi spektrum).</li>
+    <li><strong>Pemantulan internal:</strong> cahaya dipantulkan di dinding dalam tetesan air.</li>
+    <li><strong>Pembiasan keluar:</strong> cahaya keluar dari tetesan air dan dibiaskan kembali, terurai semakin jelas.</li>
+  </ol>
+  <p>Pelangi selalu terlihat di arah <em>berlawanan</em> dengan matahari. Untuk melihat pelangi, matahari harus berada di belakang pengamat.</p>
+
+  <div class="box tip">
+    <h4>💡 Percobaan Sederhana: Membuat Pelangi di Rumah</h4>
+    <ol>
+      <li>Siapkan gelas berisi air bening dan senter (atau sinar matahari).</li>
+      <li>Letakkan kertas putih di belakang gelas.</li>
+      <li>Arahkan cahaya melalui gelas ke kertas putih.</li>
+      <li>Anda akan melihat spektrum warna pelangi di kertas! Gelas air berperan sebagai prisma sederhana.</li>
+    </ol>
+  </div>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 4: Isaac Newton dan Prisma (1666)</h4>
+    <p>Pada 1666, ilmuwan Inggris <strong>Isaac Newton</strong> melakukan eksperimen bersejarah: ia mengarahkan seberkas cahaya matahari melalui prisma kaca ke dinding gelap. Hasilnya mengejutkan — cahaya putih terurai menjadi pita warna: merah, jingga, kuning, hijau, biru, nila, ungu. Newton menyimpulkan bahwa <strong>cahaya putih bukan warna tunggal</strong>, melainkan campuran dari semua warna spektrum.</p>
+    <p>Ia kemudian membuktikan dengan eksperimen kedua: menggunakan prisma kedua untuk "menyatukan kembali" warna-warna tersebut menjadi cahaya putih. Penemuan ini meruntuhkan anggapan Aristoteles yang telah bertahan 2.000 tahun bahwa warna adalah campuran cahaya dan kegelapan.</p>
+    <p class="hasil">Pembelajaran: Eksperimen sederhana dapat mengubah paradigma sains dunia. Newton membuktikan bahwa cahaya putih adalah polikromatik — terdiri dari banyak warna.</p>
+  </div>
+</section>
+
+<section id="sub6">
+  <h2>5.6 Pemantulan Sempurna dan Serat Optik</h2>
+
+  <p>Ketika cahaya merambat dari medium <em>lebih rapat</em> ke medium <em>kurang rapat</em> (misal dari air ke udara), cahaya dibiaskan <em>menjauhi</em> garis normal. Jika sudut datang diperbesar terus-menerus, akan tiba saatnya sudut bias mencapai 90° — cahaya tidak lagi keluar ke medium kedua, melainkan <strong>dipantulkan seluruhnya</strong> kembali ke medium asal. Peristiwa ini disebut <strong>pemantulan sempurna (total internal reflection)</strong>.</p>
+
+  <div class="formula">sin i<sub>k</sub> = n₂ / n₁ &nbsp;&nbsp; (i<sub>k</sub> = sudut kritis)</div>
+  <p>Syarat pemantulan sempurna: (1) cahaya dari medium lebih rapat ke kurang rapat, (2) sudut datang &gt; sudut kritis.</p>
+
+  <h3>Aplikasi: Serat Optik</h3>
+  <p><strong>Serat optik</strong> (<em>fiber optic</em>) adalah kabel tipis dari kaca atau plastik yang mentransmisikan cahaya dengan prinsip pemantulan sempurna. Cahaya yang masuk ke serat optik akan <em>dipantulkan sempurna</em> berulang-ulang di dinding dalam serat, sehingga dapat merambat sangat jauh dengan sedikit kehilangan energi.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Aspek</th><th>Kabel Tembaga (Konvensional)</th><th>Serat Optik</th></tr>
+    <tr><td>Medium transmisi</td><td>Sinyal listrik melalui tembaga</td><td>Cahaya melalui kaca/plastik</td></tr>
+    <tr><td>Kecepatan transmisi</td><td>Relatif lambat (MHz–GHz)</td><td>Sangat cepat (THz)</td></tr>
+    <tr><td>Jarak jangkau</td><td>Terbatas, perlu repeater sering</td><td>Jauh, kehilangan sinyal minimal</td></tr>
+    <tr><td>Kebal terhadap</td><td>Gangguan elektromagnetik</td><td>Tidak terganggu gelombang EM</td></tr>
+    <tr><td>Aplikasi</td><td>Telepon lama, kabel listrik</td><td>Internet broadband, TV kabel, endoskopi medis, sensor</td></tr>
+  </table>
+  </div>
+
+  <p>Serat optik adalah tulang punggung internet modern. Kabel serat optik bawah laut (seperti yang menghubungkan Indonesia dengan Singapura, Jepang, dan Amerika) membawa data dengan kecepatan cahaya — memungkinkan Anda menonton video dari server di luar negeri hanya dalam hitungan milidetik.</p>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 5: Endoskopi — Melihat Dalam Tubuh Tanpa Operasi</h4>
+    <p><strong>Endoskop</strong> adalah alat medis yang menggunakan serat optik untuk melihat organ dalam tubuh tanpa sayatan besar. Serat optik dimasukkan melalui lubang alami (mulut, hidung) atau sayatan kecil. Cahaya dari luar dikirim melalui serat optik ke dalam tubuh, dan gambar organ dalam dikirim kembali melalui serat optik lain ke kamera. Dokter dapat melihat lambung, usus, paru-paru, bahkan sendi dengan jelas — tanpa operasi terbuka.</p>
+    <p class="hasil">Pembelajaran: Pemantulan sempurna pada serat optik telah merevolusi dunia medis, telekomunikasi, dan internet. Satu penemuan fisika sederhana mengubah peradaban.</p>
+  </div>
+</section>
+
+<section id="sub7">
+  <h2>5.7 Cahaya dalam Kehidupan Sehari-hari dan Tanda Kebesaran Allah</h2>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Bidang</th><th>Aplikasi Cahaya</th><th>Sifat Cahaya yang Dimanfaatkan</th></tr>
+    <tr><td>Telekomunikasi</td><td>Serat optik, internet broadband</td><td>Pemantulan sempurna</td></tr>
+    <tr><td>Kesehatan</td><td>Endoskopi, laser bedah, terapi cahaya</td><td>Pemantulan sempurna, fokus cahaya</td></tr>
+    <tr><td>Fotografi</td><td>Kamera, lensa, filter</td><td>Pembiasan, pemantulan, absorpsi</td></tr>
+    <tr><td>Astronomi</td><td>Teleskop, observatorium</td><td>Pemantulan (cermin), pembiasan (lensa)</td></tr>
+    <tr><td>Energi</td><td>Panel surya (solar cell)</td><td>Absorpsi → energi listrik</td></tr>
+    <tr><td>Transportasi</td><td>Lampu lalu lintas, reflektor, rambu</td><td>Dispersi, pemantulan</td></tr>
+    <tr><td>Seni &amp; hiburan</td><td>Laser show, hologram, prisma dekoratif</td><td>Dispersi, interferensi</td></tr>
+    <tr><td>Alam</td><td>Pelangi, fatamorgana, warna langit biru, sunset merah</td><td>Dispersi, pembiasan, hamburan Rayleigh</td></tr>
+  </table>
+  </div>
+
+  <div class="box dalil">
+    <h4>🕌 Ayat Al-Qur'an tentang Cahaya</h4>
+    <div class="arab">اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ ۚ مَثَلُ نُورِهِ كَمِشْكَاةٍ فِيهَا مِصْبَاحٌ ۖ الْمِصْبَاحُ فِي زُجَاجَةٍ ۖ الزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌ دُرِّيٌّ</div>
+    <p class="translit">"Allāhu nūrus-samāwāti wal-arḍ. Mathalu nūrihi kamisykātin fīhā miṣbāḥ. Al-miṣbāḥu fī zujājah. Az-zujājatu ka-annahā kaukabun durriyyun."</p>
+    <p><em>"Allah adalah cahaya langit dan bumi. Perumpamaan cahaya-Nya seperti sebuah lubang yang tak tembus, yang di dalamnya ada pelita besar. Pelita itu di dalam kaca. Kaca itu seakan-akan bintang (yang bercahaya) seperti mutiara."</em> — QS. An-Nur [24]: 35</p>
+    <p>Ayat ini menggunakan metafora optik yang sangat kaya: <em>misykah</em> (ceruk/lubang), <em>miṣbah</em> (pelita/sumber cahaya), <em>zujajah</em> (kaca/transparan), <em>kaukab durriyy</em> (bintang berkilau). Para ulama tafsir menjelaskan bahwa ini menggambarkan bagaimana cahaya iman menerangi hati manusia — melalui sumber (Al-Qur'an), wadah (hati), dan pelindung (amal saleh).</p>
+
+    <div class="arab">هُوَ الَّذِي جَعَلَ الشَّمْسَ ضِيَاءً وَالْقَمَرَ نُورًا وَقَدَّرَهُ مَنَازِلَ لِتَعْلَمُوا عَدَدَ السِّنِينَ وَالْحِسَابَ</div>
+    <p class="translit">"Huwal-ladzī ja'alasy-syamsa ḍiyā'an wal-qamara nūraw wa qaddarahu manāzila lita'lamū 'adadas-sinīna wal-ḥisāb."</p>
+    <p><em>"Dialah yang menjadikan matahari bersinar (diya') dan bulan bercahaya (nur) dan ditetapkan-Nya manzilah-manzilah (tempat-tempat) bagi perjalanan bulan itu, supaya kamu mengetahui bilangan tahun dan perhitungan (waktu)."</em> — QS. Yunus [10]: 5</p>
+    <p>Perbedaan kata <em>ḍiyā'</em> (cahaya aktif/memancar) untuk matahari dan <em>nūr</em> (cahaya pantulan) untuk bulan adalah <strong>mukjizat ilmiah</strong> Al-Qur'an. Sains modern baru membuktikan bahwa bulan tidak menghasilkan cahaya sendiri pada abad ke-17, namun Al-Qur'an telah menyebutkannya 1.000 tahun sebelumnya.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4>📜 Hadits tentang Cahaya Ilmu</h4>
+    <p>الْعِلْمُ نُورٌ يَقْذِفُهُ اللَّهُ فِي قَلْبِ مَنْ يَشَاءُ</p>
+    <p><em>"Ilmu adalah cahaya yang Allah letakkan di dalam hati siapa yang Dia kehendaki."</em> — HR. Baihaqi, dalam <em>Syua'b al-Iman</em> (hasan)</p>
+    <p>Hadits ini mengaitkan ilmu dengan cahaya — tepat sebagaimana cahaya fisik menerangi ruangan, ilmu menerangi hati dan pikiran. Mempelajari sifat-sifat cahaya adalah salah satu cara kita mensyukuri anugerah penglihatan dan akal yang Allah berikan.</p>
+  </div>
+</section>
+
+<section id="sub8">
+  <h2>5.8 Eksperimen Sederhana: Mengamati Sifat Cahaya</h2>
+
+  <h3>Percobaan 1 — Cahaya Merambat Lurus</h3>
+  <ol>
+    <li>Siapkan 3 karton tebal berukuran sama, lubangi bagian tengahnya dengan paku (diameter ± 5 mm).</li>
+    <li>Jajarkan ketiga karton dengan jarak ± 10 cm. Pastikan lubang segaris.</li>
+    <li>Letakkan lilin menyala di ujung satu sisi, amati dari sisi lain.</li>
+    <li>Api lilin terlihat. Sekarang geser salah satu karton sehingga lubangnya tidak segaris.</li>
+    <li><strong>Kesimpulan:</strong> api tidak terlihat lagi → cahaya merambat lurus, tidak dapat membelok sendiri.</li>
+  </ol>
+
+  <h3>Percobaan 2 — Pemantulan pada Cermin Datar</h3>
+  <ol>
+    <li>Letakkan cermin datar tegak di atas kertas putih. Gambar garis normal (tegak lurus cermin).</li>
+    <li>Arahkan senter ke cermin dengan sudut tertentu. Tandai jalur sinar datang dan sinar pantul.</li>
+    <li>Ukur sudut datang (i) dan sudut pantul (r) dengan busur derajat.</li>
+    <li>Ulangi untuk 3 sudut berbeda.</li>
+    <li><strong>Kesimpulan:</strong> i = r → Hukum Pemantulan terbukti.</li>
+  </ol>
+
+  <h3>Percobaan 3 — Pembiasan Cahaya (Sedotan "Patah")</h3>
+  <ol>
+    <li>Isi gelas bening dengan air hingga 3/4 penuh.</li>
+    <li>Celupkan pensil/sedotan miring ke dalam air.</li>
+    <li>Amati dari samping: pensil terlihat "patah" di permukaan air.</li>
+    <li><strong>Penjelasan:</strong> cahaya dari pensil di dalam air dibiaskan saat keluar ke udara → mata "mengira" pensil berada di posisi yang berbeda.</li>
+  </ol>
+
+  <h3>Percobaan 4 — Membuat Pelangi Mini</h3>
+  <ol>
+    <li>Isi baki dangkal dengan air. Letakkan cermin datar miring di dalam air.</li>
+    <li>Arahkan sinar matahari (atau senter kuat) ke cermin melalui air.</li>
+    <li>Pantulkan cahaya ke dinding putih.</li>
+    <li>Anda akan melihat spektrum warna pelangi di dinding!</li>
+    <li><strong>Kesimpulan:</strong> air + cermin berperan sebagai prisma → cahaya putih terurai menjadi MeJiKuHiBiU.</li>
+  </ol>
+
+  <div class="box warn">
+    <h4>⚠️ Kesalahan yang Sering Terjadi</h4>
+    <ul>
+      <li>Menganggap bulan adalah sumber cahaya — padahal bulan hanya memantulkan cahaya matahari.</li>
+      <li>Menyamakan benda bening dengan benda tembus cahaya — bening meneruskan hampir semua cahaya (kaca), tembus cahaya hanya sebagian (kertas minyak).</li>
+      <li>Mengukur sudut datang terhadap <em>bidang pantul</em>, bukan terhadap <em>garis normal</em>.</li>
+      <li>Menganggap cahaya dari medium rapat ke kurang rapat dibiaskan mendekati normal — padahal sebaliknya (menjauhi normal).</li>
+      <li>Menganggap pelangi adalah "benda" yang bisa didekati — padahal pelangi adalah fenomena optik yang posisinya bergantung pada posisi pengamat.</li>
+      <li>Tidak memperhatikan bahwa pemantulan sempurna hanya terjadi dari medium lebih rapat ke kurang rapat dengan sudut datang &gt; sudut kritis.</li>
+      <li>Mengira warna benda berasal dari benda itu sendiri — padahal warna adalah hasil pantulan selektif terhadap cahaya putih.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Kesimpulan</h2>
+  <ol>
+    <li>Cahaya adalah gelombang elektromagnetik (λ = 400–700 nm) yang dapat dideteksi mata manusia. Cepat rambatnya di ruang hampa c ≈ 3 × 10⁸ m/s — tercepat di alam semesta.</li>
+    <li>Sumber cahaya dibedakan menjadi alami (matahari, bintang, kunang-kunang) dan buatan (lampu, laser, layar). Benda berdasarkan kemampuan meneruskan cahaya: bening (transparan), tembus cahaya (translusen), dan gelap (opak).</li>
+    <li>Lima sifat utama cahaya: (1) merambat lurus (membentuk bayangan), (2) dapat dipantulkan (cermin, bulan), (3) dapat dibiaskan (sedotan patah di air), (4) dapat diuraikan (pelangi, prisma), (5) dapat diserap (panel surya, pakaian hitam panas).</li>
+    <li>Hukum Pemantulan: i = r. Cermin datar menghasilkan bayangan maya, tegak, sama besar, jarak bayangan = jarak benda, terbalik sisi.</li>
+    <li>Hukum Pembiasan (Snellius): n₁ sin i = n₂ sin r. Cahaya dari medium kurang rapat ke lebih rapat dibiaskan mendekati normal; sebaliknya dibiaskan menjauhi normal.</li>
+    <li>Dispersi cahaya: cahaya putih terurai menjadi MeJiKuHiBiU. Merah paling sedikit dibiaskan, ungu paling banyak. Pelangi terbentuk dari pembiasan + pemantulan internal + pembiasan keluar di tetesan air hujan.</li>
+    <li>Pemantulan sempurna terjadi ketika cahaya dari medium lebih rapat ke kurang rapat dengan sudut datang &gt; sudut kritis. Ini adalah prinsip kerja serat optik — tulang punggung internet dan endoskopi modern.</li>
+    <li>Al-Qur'an telah membedakan matahari (ḍiyā' — cahaya aktif) dan bulan (nūr — cahaya pantulan) dalam QS. Yunus: 5, serta menyebut Allah sebagai "cahaya langit dan bumi" dalam QS. An-Nur: 35. Mempelajari cahaya adalah tafakkur — merenungkan kebesaran Sang Pencipta.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Daftar Pustaka</h2>
+  <ol>
+    <li>Al-Qur'an al-Karim. QS. An-Nur [24]: 35; QS. Yunus [10]: 5; QS. Al-Isra [17]: 14; QS. Nuh [71]: 16.</li>
+    <li>Imam al-Baihaqi. <em>Syua'b al-Iman</em>, hadits tentang ilmu sebagai cahaya.</li>
+    <li>Kanginan, M. (2017). <em>Ilmu Pengetahuan Alam SMP/MTs Kelas VIII</em>. Jakarta: Erlangga.</li>
+    <li>Giancoli, D. C. (2014). <em>Physics: Principles with Applications</em> (7th ed.). Boston: Pearson.</li>
+    <li>Halliday, D., Resnick, R., &amp; Walker, J. (2014). <em>Fundamentals of Physics</em> (10th ed.). Hoboken: Wiley.</li>
+    <li>Hewitt, P. G. (2010). <em>Conceptual Physics</em> (11th ed.). San Francisco: Pearson.</li>
+    <li>Hecht, E. (2017). <em>Optics</em> (5th ed.). Boston: Pearson.</li>
+    <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2022). <em>Buku Panduan Guru Ilmu Pengetahuan Alam untuk SMP/MTs Kelas VIII</em>. Jakarta: Pusat Kurikulum dan Perbukuan.</li>
+    <li>Hasanah, U. (2026). <em>Ilmu Pengetahuan Alam: Getaran, Gelombang, Bunyi, Cahaya, Bumi, Cuaca, dan Tekanan</em>. Batusangkar: SMP IT ABI Center.</li>
+  </ol>
+</section>
+
+<div class="foot-nav">
+  <a href="index.html">← Kembali ke Daftar Bab</a> |
+  <a href="#top">↑ Ke Atas</a> |
+  <a href="6.html">Pertemuan 6: Senyawa dan Campuran →</a>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<div class="ujian" id="ujian">
+  <h2>📋 Uji Formatif 5: Cahaya</h2>
+  <div class="meta">
+    📝 <strong>Bagian A:</strong> Pilihan Ganda (10 soal × skor 10 = 100) &nbsp;•&nbsp; ✍️ <strong>Bagian B:</strong> Essay (5 soal × skor 20 = 100)<br>
+    📚 <strong>Materi:</strong> Sumber cahaya, sifat-sifat cahaya, pemantulan, pembiasan, dispersi, serat optik<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </div>
+
+  <form id="formUjian" action="https://formsubmit.co/uswatun.hasanah92679@guru.smp.belajar.id" method="POST">
+    <input type="hidden" name="_subject" id="fSubject" value="">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="Mata Pelajaran" value="IPA — Pertemuan 5: Cahaya">
+    <input type="hidden" name="Skor Bagian A (PG)" id="fSkorPG" value="">
+    <input type="hidden" name="Status Bagian B (Essay)" value="Menunggu penilaian guru">
+    <input type="hidden" name="Waktu Kirim" id="fWaktuKirim" value="">
+    <input type="hidden" name="Rangkuman Jawaban PG" id="fRangkumanPG" value="">
+
+    <div class="field"><label>📋 Data Siswa</label></div>
+    <div class="field"><label>Nama Lengkap *</label><input type="text" name="Nama Lengkap" id="dNama" placeholder="Contoh: Aisyah Nur Ramadhani" required></div>
+    <div class="field"><label>NIS / NISN *</label><input type="text" name="NIS/NISN" id="dNis" placeholder="Nomor induk siswa" required></div>
+    <div class="field"><label>No. Absen</label><input type="number" name="No. Absen" id="dAbsen" min="1" placeholder="Contoh: 12"></div>
+    <div class="field"><label>Kelas *</label>
+      <select name="Kelas" id="dKelas" required>
+        <option value="">— Pilih Kelas —</option>
+        <option value="VII">VII (Tujuh)</option>
+        <option value="VIII" selected>VIII (Delapan)</option>
+        <option value="IX">IX (Sembilan)</option>
+      </select>
+    </div>
+    <div class="field"><label>Semester *</label>
+      <select name="Semester" id="dSem" required>
+        <option value="">— Pilih Semester —</option>
+        <option value="Ganjil">Ganjil</option>
+        <option value="Genap">Genap</option>
+      </select>
+    </div>
+    <div class="field"><label>📅 Tanggal Ujian *</label><input type="date" name="Tanggal Ujian" id="dTanggal" required></div>
+    <div class="field"><label>Sekolah</label><input type="text" name="Sekolah" value="SMP IT ABI Center" readonly></div>
+
+    <div class="field"><label>📋 Bagian A — Pilihan Ganda (pilih satu jawaban tiap soal)</label></div>
+
+    <div class="soal"><div class="q">1. Berikut ini yang merupakan sumber cahaya <strong>alami</strong> adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 1" value="a"><span>a. Matahari dan kunang-kunang</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="b"><span>b. Lampu LED dan lilin</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="c"><span>c. Bulan dan layar TV</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="d"><span>d. Cermin dan air</span></label></div>
+
+    <div class="soal"><div class="q">2. Peristiwa yang membuktikan bahwa cahaya merambat lurus adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 2" value="a"><span>a. Terjadinya pelangi</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="b"><span>b. Terbentuknya bayangan pada benda gelap</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="c"><span>c. Sedotan terlihat patah di dalam air</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="d"><span>d. Warna-warni pada gelembung sabun</span></label></div>
+
+    <div class="soal"><div class="q">3. Hukum pemantulan cahaya menyatakan bahwa...</div>
+      <label class="opsi"><input type="radio" name="Soal 3" value="a"><span>a. Sudut datang lebih besar dari sudut pantul</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="b"><span>b. Sudut datang lebih kecil dari sudut pantul</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="c"><span>c. Sudut datang sama dengan sudut pantul</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="d"><span>d. Sudut datang dan sudut pantul saling tegak lurus</span></label></div>
+
+    <div class="soal"><div class="q">4. Bayangan yang dibentuk oleh cermin datar bersifat...</div>
+      <label class="opsi"><input type="radio" name="Soal 4" value="a"><span>a. Nyata, terbalik, diperbesar</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="b"><span>b. Maya, tegak, sama besar</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="c"><span>c. Nyata, tegak, diperkecil</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="d"><span>d. Maya, terbalik, sama besar</span></label></div>
+
+    <div class="soal"><div class="q">5. Ketika cahaya merambat dari udara ke air, cahaya akan dibiaskan...</div>
+      <label class="opsi"><input type="radio" name="Soal 5" value="a"><span>a. Mendekati garis normal</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="b"><span>b. Menjauhi garis normal</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="c"><span>c. Tegak lurus garis normal</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="d"><span>d. Tidak dibiaskan sama sekali</span></label></div>
+
+    <div class="soal"><div class="q">6. Cepat rambat cahaya di ruang hampa adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 6" value="a"><span>a. 3 × 10⁶ m/s</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="b"><span>b. 3 × 10⁷ m/s</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="c"><span>c. 3 × 10⁸ m/s</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="d"><span>d. 3 × 10⁹ m/s</span></label></div>
+
+    <div class="soal"><div class="q">7. Peristiwa terurainya cahaya putih menjadi warna-warna penyusunnya disebut...</div>
+      <label class="opsi"><input type="radio" name="Soal 7" value="a"><span>a. Refleksi</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="b"><span>b. Dispersi</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="c"><span>c. Refraksi</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="d"><span>d. Absorpsi</span></label></div>
+
+    <div class="soal"><div class="q">8. Serat optik bekerja berdasarkan prinsip...</div>
+      <label class="opsi"><input type="radio" name="Soal 8" value="a"><span>a. Pemantulan sempurna (total internal reflection)</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="b"><span>b. Dispersi cahaya</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="c"><span>c. Penyerapan cahaya</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="d"><span>d. Difraksi cahaya</span></label></div>
+
+    <div class="soal"><div class="q">9. Warna yang paling <strong>banyak</strong> dibiaskan saat cahaya putih melewati prisma adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 9" value="a"><span>a. Merah</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="b"><span>b. Hijau</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="c"><span>c. Ungu</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="d"><span>d. Kuning</span></label></div>
+
+    <div class="soal"><div class="q">10. Benda yang meneruskan <strong>hampir semua</strong> cahaya sehingga objek di belakangnya terlihat jelas disebut benda...</div>
+      <label class="opsi"><input type="radio" name="Soal 10" value="a"><span>a. Gelap (opak)</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="b"><span>b. Bening (transparan)</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="c"><span>c. Tembus cahaya (translusen)</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="d"><span>d. Memantulkan sempurna</span></label></div>
+
+    <div class="field"><label>✍️ Bagian B — Essay (jawab dengan uraian sendiri)</label></div>
+
+    <div class="soal"><div class="q">1. Jelaskan lima sifat utama cahaya dan berikan masing-masing satu contoh fenomena dalam kehidupan sehari-hari! Mengapa cahaya dapat merambat di ruang hampa sedangkan bunyi tidak?</div>
+      <textarea name="Essay 1" id="e1" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">2. Sebuah benda diletakkan 30 cm di depan cermin datar. Tentukan: (a) jarak bayangan dari cermin, (b) sifat-sifat bayangan, dan (c) jika dua cermin datar membentuk sudut 60°, berapa banyak bayangan yang terbentuk?</div>
+      <textarea name="Essay 2" id="e2" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">3. Jelaskan dengan hukum Snellius mengapa sedotan terlihat "patah" saat dicelupkan ke dalam air! Hitunglah cepat rambat cahaya di dalam kaca (n = 1,5) jika cepat rambat cahaya di ruang hampa 3 × 10⁸ m/s!</div>
+      <textarea name="Essay 3" id="e3" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">4. Uraikan proses terbentuknya pelangi secara lengkap! Mengapa warna merah selalu berada di bagian atas (luar) pelangi, sedangkan ungu di bagian bawah (dalam)? Hubungkan jawaban Anda dengan konsep dispersi dan panjang gelombang!</div>
+      <textarea name="Essay 4" id="e4" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">5. Renungkan QS. Yunus ayat 5 yang membedakan matahari (ḍiyā') dan bulan (nūr). Bagaimana pemahaman Anda tentang cahaya dan pemantulannya dapat memperkuat keimanan terhadap kebesaran Allah? Berikan minimal dua contoh fenomena alam lain yang menunjukkan "tanda-tanda" kebesaran-Nya melalui cahaya!</div>
+      <textarea name="Essay 5" id="e5" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="status" id="statusMsg"></div>
+
+    <div class="hasil-box" id="hasilBox">
+      <div style="font-weight:700;color:var(--primary-dark)">📊 Hasil Uji Formatif</div>
+      <div class="big" id="skorPG">0</div>
+      <div id="skorDetail">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru</div>
+    </div>
+
+    <div class="btn-row no-print">
+      <button type="button" class="btn-submit" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn-pdf" onclick="window.print()">📥 UNDUH PDF LENGKAP (Cetak/Simpan PDF)</button>
+      <button type="button" class="btn-score" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn-mail" onclick="kirimEmailGuru()">✉️ KIRIM EMAIL GURU</button>
+      <button type="button" class="btn-reset" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+  </form>
+</div>
+
+</div><!-- /container -->
+
+<footer class="page">
+  © 2026 Uswatun Hasanah, S.Pd., Gr — SMP IT ABI Center<br>
+  📧 <a href="mailto:uswatun.hasanah92679@guru.smp.belajar.id" style="color:var(--accent)">uswatun.hasanah92679@guru.smp.belajar.id</a>
+</footer>
+
+<script>
+/* ============================================================
+   FUNGSI UJI FORMATIF — CAHAYA
+   ============================================================ */
+const KUNCI = { "Soal 1":"a","Soal 2":"b","Soal 3":"c","Soal 4":"b","Soal 5":"a",
+                "Soal 6":"c","Soal 7":"b","Soal 8":"a","Soal 9":"c","Soal 10":"b" };
+const form = document.getElementById('formUjian');
+
+function tampilkanStatus(msg){
+  const s = document.getElementById('statusMsg');
+  s.textContent = msg; s.style.display = 'block';
+  s.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function hitungSkor(){
+  let benar = 0, rangkuman = [];
+  for (const q in KUNCI){
+    const sel = form.querySelector('input[name="'+q+'"]:checked');
+    const val = sel ? sel.value : '(kosong)';
+    if (sel && sel.value === KUNCI[q]) benar++;
+    rangkuman.push(q.replace('Soal ','') + ':' + val);
+  }
+  return { skor: benar * 10, rangkuman: rangkuman.join(' | ') };
+}
+
+function kirimJawaban(){
+  const nama = document.getElementById('dNama').value.trim();
+  const nis  = document.getElementById('dNis').value.trim();
+  const kelas= document.getElementById('dKelas').value;
+  const sem  = document.getElementById('dSem').value;
+  const tgl  = document.getElementById('dTanggal').value;
+  if(!nama || !nis || !kelas || !sem || !tgl){
+    tampilkanStatus('⚠️ Mohon lengkapi semua data siswa (Nama, NIS/NISN, Kelas, Semester, Tanggal Ujian) terlebih dahulu!'); return;
+  }
+  for (const q in KUNCI){
+    if (!form.querySelector('input[name="'+q+'"]:checked')){
+      tampilkanStatus('⚠️ Soal pilihan ganda nomor ' + q.replace('Soal ','') + ' belum dijawab!'); return;
+    }
+  }
+  for (let i=1;i<=5;i++){
+    if (!document.getElementById('e'+i).value.trim()){
+      tampilkanStatus('⚠️ Essay nomor ' + i + ' belum dijawab! Mohon isi semua 5 soal essay.'); return;
+    }
+  }
+  const { skor, rangkuman } = hitungSkor();
+  document.getElementById('skorPG').textContent = skor;
+  document.getElementById('skorDetail').textContent =
+    'Bagian A (PG): ' + skor + '/100 | Bagian B (Essay): dinilai oleh guru';
+  document.getElementById('hasilBox').scrollIntoView({behavior:'smooth'});
+
+  document.getElementById('fSkorPG').value = skor + '/100';
+  document.getElementById('fRangkumanPG').value = rangkuman;
+  document.getElementById('fWaktuKirim').value = new Date().toLocaleString('id-ID');
+  document.getElementById('fSubject').value =
+    'Hasil Uji Formatif 5 - Cahaya | ' + nama + ' (Kelas ' + kelas + ') | Skor PG: ' + skor + '/100';
+
+  try { localStorage.setItem('ujf5_cahaya', JSON.stringify({nama:nama, skor:skor})); } catch(e){}
+  setTimeout(()=> form.submit(), 1200);
+}
+
+function unduhSkor(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const tgl = document.getElementById('dTanggal').value || '-';
+  const isi =
+'==============================================\n' +
+' HASIL UJI FORMATIF 5 — CAHAYA\n' +
+' Buku: ILMU PENGETAHUAN ALAM — SMP IT ABI Center\n' +
+'==============================================\n' +
+' Nama        : ' + nama + '\n' +
+' Kelas       : ' + kelas + '\n' +
+' Tanggal     : ' + tgl + '\n' +
+'----------------------------------------------\n' +
+' Bagian A (PG)     : ' + skor + ' / 100\n' +
+' Bagian B (Essay)  : dinilai oleh guru\n' +
+'----------------------------------------------\n' +
+' Catatan: Skor PG dihitung otomatis dari 10 soal.\n' +
+' Nilai akhir = (PG + Essay) / 2\n' +
+'==============================================\n';
+  const blob = new Blob([isi], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'Skor-Uji-Formatif-5-Cahaya.txt';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+function kirimEmailGuru(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const body =
+    'Assalamu\'alaikum Wr. Wb.%0D%0A%0D%0A' +
+    'Yth. Ibu Uswatun Hasanah, S.Pd., Gr%0D%0A%0D%0A' +
+    'Berikut hasil Uji Formatif 5 (Cahaya):%0D%0A%0D%0A' +
+    'Nama   : ' + encodeURIComponent(nama) + '%0D%0A' +
+    'Kelas  : ' + kelas + '%0D%0A' +
+    'Skor PG: ' + skor + '/100%0D%0A%0D%0A' +
+    'Jawaban lengkap telah dikirim melalui form uji formatif.%0D%0A%0D%0A' +
+    'Wassalamu\'alaikum Wr. Wb.';
+  window.location.href = 'mailto:uswatun.hasanah92679@guru.smp.belajar.id?subject=' +
+    encodeURIComponent('Hasil Uji Formatif 5 - Cahaya - ' + nama) + '&body=' + body;
+}
+
+function mulaiUlang(){
+  if (confirm('Yakin ingin mengosongkan semua jawaban dan memulai ulang ujian?')){
+    form.reset();
+    document.getElementById('skorPG').textContent = '0';
+    document.getElementById('skorDetail').textContent = 'Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru';
+    document.getElementById('statusMsg').style.display = 'none';
+    document.getElementById('ujian').scrollIntoView({behavior:'smooth'});
+  }
+}
+
+window.addEventListener('DOMContentLoaded', ()=>{
+  document.getElementById('dTanggal').valueAsDate = new Date();
+  try {
+    const last = JSON.parse(localStorage.getItem('ujf5_cahaya') || 'null');
+    if (last && last.skor !== undefined){
+      document.getElementById('skorDetail').textContent =
+        'Bagian A (PG): ' + last.skor + '/100 | Bagian B (Essay): dinilai oleh guru (percobaan ' + (last.nama||'-') + ' lalu)';
+    }
+  } catch(e){}
+});
+</script>
+
+</body>
+</html>

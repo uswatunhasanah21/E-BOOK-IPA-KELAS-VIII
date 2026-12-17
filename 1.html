@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="id" id="top">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 1: Getaran — ILMU PENGETAHUAN ALAM | Uswatun Hasanah, S.Pd., Gr</title>
+<meta name="description" content="Materi Getaran: pengertian, simpangan, amplitudo, periode, frekuensi, getaran bandul dan pegas, jenis getaran, energi, dan penerapannya — Buku IPA SMP IT ABI Center.">
+<style>
+  :root{--primary:#0e7c66;--primary-dark:#0a5a4a;--ink:#14312a;--accent:#f2a541;--bg:#f6faf8;--card:#fff;--line:#dce9e4;--soft:#eef6f2}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+  img{max-width:100%}
+  a{text-decoration:none;color:var(--primary)}
+  .container{max-width:960px;margin:0 auto;padding:0 20px}
+  section{margin-bottom:44px}
+  h2{color:var(--primary-dark);font-size:1.6rem;margin-bottom:14px;border-bottom:3px solid var(--accent);display:inline-block;padding-bottom:6px}
+  h3{color:var(--primary);font-size:1.25rem;margin:26px 0 10px}
+  h4{color:var(--primary-dark);margin:18px 0 8px}
+  p{margin-bottom:12px;text-align:justify}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;background:var(--primary-dark);box-shadow:0 2px 10px rgba(0,0,0,.2)}
+  .nav-in{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 20px}
+  .brand{color:#fff;font-weight:700}
+  .brand span{color:var(--accent)}
+  .nav-links{display:flex;flex-wrap:wrap;gap:4px}
+  .nav-links a{color:#dff0ea;padding:7px 12px;border-radius:8px;font-size:.9rem}
+  .nav-links a:hover{background:rgba(255,255,255,.15)}
+
+  /* HERO */
+  .hero{background:linear-gradient(135deg,var(--primary-dark),var(--primary));color:#fff;padding:56px 20px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--accent);color:#3a2405;font-weight:700;padding:6px 18px;border-radius:20px;margin-bottom:14px}
+  .hero h1{font-size:2.3rem;margin-bottom:10px}
+  .hero p{max-width:680px;margin:0 auto 22px;color:#d7efe7}
+  .hero-btns a{display:inline-block;margin:5px 6px;padding:12px 22px;border-radius:10px;font-weight:700;transition:.25s}
+  .btn-back{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn-start{background:var(--accent);color:#3a2405}
+  .btn-next{background:#fff;color:var(--primary-dark)}
+  .hero-btns a:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+
+  /* BOXES */
+  .box{border-radius:12px;padding:20px 24px;margin:22px 0;border-left:6px solid var(--primary);background:var(--card);box-shadow:0 4px 14px rgba(0,0,0,.05)}
+  .box.key{border-left-color:var(--primary-dark);background:#e7f4ef}
+  .box.case{border-left-color:var(--accent);background:#fdf6ea}
+  .box.refleksi{border-left-color:#7b5ea7;background:#f4effa}
+  .box.tip{border-left-color:#2e8b57;background:#ecf7f0}
+  .box.warn{border-left-color:#c0392b;background:#fdeeec}
+  .box.dalil{border-left-color:#0e7c66;background:#e7f4ef}
+  .box.video{border-left-color:#b03060;background:#fbf0f5;text-align:center}
+  .box h4{margin-top:0}
+  .box .hasil{font-weight:700;color:var(--primary-dark);margin-top:10px}
+  .arab{font-family:'Traditional Arabic','Scheherazade New','Amiri',serif;font-size:1.7rem;line-height:2.1;text-align:right;direction:rtl;color:var(--primary-dark);background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 20px;margin:12px 0}
+  .translit{font-style:italic;color:#5b7a72;font-size:.95rem}
+  .sumber{font-size:.85rem;color:#7a9a90;margin-top:8px}
+
+  /* TABLES */
+  .tbl-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.06);font-size:.93rem}
+  th{background:var(--primary-dark);color:#fff;padding:11px 14px;text-align:left}
+  td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#f4faf7}
+  tr:last-child td{border-bottom:none}
+  .formula{background:#fff;border:1px dashed var(--primary);border-radius:10px;padding:14px 18px;text-align:center;font-size:1.15rem;margin:14px 0;font-weight:600;color:var(--primary-dark)}
+
+  /* UJIAN */
+  .ujian{background:var(--primary-dark);border-radius:18px;color:#fff;padding:34px 26px;margin-top:50px}
+  .ujian h2{color:#fff;border-color:var(--accent)}
+  .ujian .meta{background:rgba(255,255,255,.1);border-radius:10px;padding:12px 16px;font-size:.9rem;margin-bottom:20px}
+  .field{background:rgba(255,255,255,.07);border-radius:10px;padding:12px 16px;margin-bottom:14px}
+  .field label{display:block;font-weight:700;margin-bottom:6px;font-size:.92rem}
+  .field input,.field select,.field textarea{width:100%;padding:11px 13px;border:none;border-radius:8px;font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink)}
+  .field textarea{min-height:90px;resize:vertical}
+  .soal{background:rgba(255,255,255,.07);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+  .soal .q{font-weight:700;margin-bottom:10px}
+  .opsi{display:block;padding:8px 12px;margin:5px 0;border-radius:8px;cursor:pointer;transition:.2s;background:rgba(255,255,255,.06)}
+  .opsi:hover{background:rgba(255,255,255,.18)}
+  .opsi input{margin-right:10px;accent-color:var(--accent)}
+  .opsi input:checked + span{color:var(--accent);font-weight:700}
+  .status{display:none;background:#ffe9e9;color:#8a1f1f;border-radius:10px;padding:12px 16px;margin:14px 0;font-weight:600}
+  .hasil-box{background:#fff;color:var(--ink);border-radius:12px;padding:22px;text-align:center;margin:18px 0}
+  .hasil-box .big{font-size:2.6rem;font-weight:800;color:var(--primary)}
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+  .btn-row button,.btn-row a{border:none;cursor:pointer;padding:13px 20px;border-radius:10px;font-weight:700;font-size:.92rem;transition:.2s;display:inline-block}
+  .btn-submit{background:var(--accent);color:#3a2405}
+  .btn-pdf{background:#fff;color:var(--primary-dark)}
+  .btn-score{background:#dff0ea;color:var(--primary-dark)}
+  .btn-mail{background:#cfe8ff;color:#0a3a5a}
+  .btn-reset{background:#ffb3ab;color:#5a0f0f}
+  .btn-row button:hover,.btn-row a:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.3)}
+
+  .foot-nav{text-align:center;margin:40px 0;font-size:.95rem}
+  .foot-nav a{margin:0 10px;font-weight:600}
+  footer.page{background:#0b2c25;color:#bfe3d8;text-align:center;padding:26px 20px;font-size:.88rem}
+
+  @media(max-width:640px){.hero h1{font-size:1.6rem}.arab{font-size:1.35rem}}
+  @media print{
+    nav,.hero-btns,.btn-row,.no-print,.status{display:none!important}
+    body{background:#fff}
+    .hero{background:#fff;color:#000;padding:20px}
+    .hero p{color:#333}
+    .ujian{background:#fff;color:#000;border:2px solid #000}
+    .ujian h2{color:#000}
+    .field,.soal{background:#f2f2f2}
+    .field label,.soal .q{color:#000}
+    .opsi{color:#000}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+  <div class="nav-in">
+    <div class="brand">📘 IPA <span>ABI Center</span></div>
+    <div class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="index.html#respon">Respon</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <span class="badge">Bab 1 — Getaran, Gelombang, dan Bunyi • Pertemuan 1</span>
+  <h1>Getaran</h1>
+  <p>Memahami konsep gerak bolak-balik yang berulang: simpangan, amplitudo, periode, dan frekuensi — dari ayunan taman hingga getaran senar gitar dan beredar matahari-malam sesuai hitungan.</p>
+  <div class="hero-btns">
+    <a class="btn-back" href="index.html">← Kembali ke Daftar Bab</a>
+    <a class="btn-start" href="#pendahuluan">Mulai Membaca</a>
+    <a class="btn-next" href="2.html">Pertemuan Berikutnya →</a>
+  </div>
+</header>
+
+<div class="container">
+
+<!-- ================= PENDAHULUAN ================= -->
+<section id="pendahuluan">
+  <h2>Pendahuluan</h2>
+  <p>Pernahkah Anda bermain ayunan di taman? Mengetik di ponsel hingga bergetar? Memetik senar gitar, atau mengamati jarum jam bandul yang berayun teratur? Semua peristiwa itu memiliki satu kesamaan: <strong>getaran</strong> — gerak bolak-balik yang berulang secara periodik di sekitar posisi setimbang. Getaran adalah pintu gerbang untuk memahami gelombang dan bunyi, dua topik lanjutan yang menjadi fondasi ilmu fisika di jenjang SMP.</p>
+  <p>Secara ilmiah, getaran (<em>vibration/oscillation</em>) didefinisikan sebagai gerak periodic suatu benda pada posisi kesetimbangan melalui garis atau titik tertentu (Kanginan, 2017). Benda yang bergetar selalu memiliki <em>posisi setimbang</em>, <em>simpangan</em>, <em>amplitudo</em>, <em>periode</em>, dan <em>frekuensi</em>. Kelima besaran inilah yang akan kita bangun pemahamannya pada pertemuan pertama ini.</p>
+  <p>Menariknya, alam semesta sendiri adalah "orkestra getaran" yang agung. Allah SWT berfirman bahwa matahari dan bulan bergerak <em>bihusban</em> — menurut perhitungan dan ketetapan waktu yang teratur (QS. Ar-Rahman: 5). Peredaran itu pada hakikatnya adalah gerak periodik berskala kosmik. Dengan mempelajari getaran, kita tidak hanya menguasai rumus, tetapi juga belajar mengakui keteraturan ciptaan Allah.</p>
+  <p>Bagi peserta didik, penguasaan konsep getaran sangat penting karena menjadi prasyarat memahami gelombang (Pertemuan 2), bunyi (Pertemuan 3–4), hingga fenomena gempa bumi (Pertemuan 9). Kesalahan miskonsepsi pada tahap ini — misalnya menganggap satu getaran sama dengan satu ayunan bolak-balik yang salah hitung — akan terbawa pada materi berikutnya. Karena itu, pertemuan ini dirancang dengan penekanan pada pengamatan langsung dan percobaan sederhana.</p>
+
+  <div class="box video">
+    <h4>🎬 Video: Fenomena Getaran di Sekitar Kita</h4>
+    <p>Simak video ini untuk melihat contoh getaran pada bandul, pegas, senar, dan garpu tala sebelum mempelajari konsepnya secara mendalam.</p>
+    <p class="sumber">Sumber: YouTube / Kanal Pendidikan IPA</p>
+  </div>
+
+  <div class="box key">
+    <h4>🔑 Konsep Kunci</h4>
+    <p><strong>Getaran:</strong> gerak bolak-balik suatu benda melalui titik kesetimbangan yang berlangsung secara periodik (berulang-ulang dalam selang waktu yang sama).</p>
+    <p><strong>Satu getaran penuh:</strong> satu siklus gerak lengkap, misalnya bandul menempuh lintasan A → O → B → O → A.</p>
+    <p><strong>Periode (T):</strong> waktu yang dibutuhkan untuk satu getaran penuh. &nbsp; <strong>Frekuensi (f):</strong> banyaknya getaran dalam satu sekon.</p>
+  </div>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 1: Ayunan yang Salah Hitung</h4>
+    <p>Di sebuah SMP, siswa diminta menghitung frekuensi ayunan. Ia menghitung "A → O → B" sebagai satu getaran dan memperoleh frekuensi dua kali lebih besar dari seharusnya. Ketika hasilnya dibandingkan dengan pengukuran teman yang menghitung "A → O → B → O → A", keduanya berbeda jauh. Guru kemudian menggunakan kejadian ini untuk meluruskan konsep <em>satu getaran penuh</em>.</p>
+    <p class="hasil">Pembelajaran: Kesalahan menghitung satu getaran adalah miskonsepsi paling umum pada materi getaran. Satu getaran selalu berarti satu siklus lengkap dan kembali ke titik asal dengan arah gerak yang sama.</p>
+  </div>
+
+  <div class="box refleksi">
+    <h4>💭 Refleksi untuk Peserta Didik</h4>
+    <p>Sebagai pelajar di sekolah Islam terpadu, renungkanlah: getaran ayunan, detak jantung, siang-malam yang berganti tepat waktu — semuanya tunduk pada ketetapan Allah. "Dan Dialah yang telah menciptakan malam dan siang, matahari dan bulan. Masing-masing dari keduanya itu beredar di dalam garis edarnya." (QS. Al-Anbiya: 33). Belajar getaran adalah belajar membaca keteraturan alam, dan keteraturan itu menumbuhkan rasa syukur serta keimanan.</p>
+  </div>
+</section>
+
+<!-- ================= 1.1 ================= -->
+<section id="sub1">
+  <h2>1.1 Pengertian Getaran, Posisi Setimbang, Simpangan, dan Amplitudo</h2>
+
+  <h3>1.1.1 Posisi Setimbang dan Simpangan</h3>
+  <p>Bayangkan sebuah bandul sederhana: seutas tali dengan beban di ujungnya yang digantung pada titik tetap. Ketika beban dibiarkan diam, ia berada pada posisi <strong>setimbang (O)</strong> — posisi di mana resultan gaya yang bekerja pada benda sama dengan nol. Jika beban ditarik sedikit ke samping lalu dilepaskan, benda akan bergerak bolak-balik melewati titik O. Perpindahan benda dari posisi setimbang pada setiap saat disebut <strong>simpangan (y)</strong>.</p>
+  <ul>
+    <li><strong>Posisi setimbang (O):</strong> titik di mana benda diam jika tidak diganggu; pusat gerak bolak-balik.</li>
+    <li><strong>Simpangan (y):</strong> jarak benda dari posisi setimbang pada suatu saat tertentu; nilainya berubah-ubah, bertanda positif atau negatif tergantung arah.</li>
+    <li><strong>Satu getaran:</strong> satu kali siklus gerak lengkap kembali ke keadaan awal. Pada bandul dengan titik balik A dan B, satu getaran = A → O → B → O → A. Pada pegas dengan titik balik B dan C melewati setimbang O, satu getaran = O → B → O → C → O.</li>
+  </ul>
+
+  <h3>1.1.2 Amplitudo</h3>
+  <p><strong>Amplitudo (A)</strong> adalah simpangan terbesar dari posisi setimbang, atau jarak titik balik (A atau B pada bandul) terhadap titik setimbang O. Amplitudo menunjukkan "seberapa jauh" benda bergetar dan menentukan besarnya energi getaran. Pada ayunan, semakin tinggi kita menarik ayunan sebelum dilepas, semakin besar amplitudonya.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Istilah</th><th>Lambang</th><th>Pengertian</th><th>Satuan SI</th></tr>
+    <tr><td>Posisi setimbang</td><td>O</td><td>Kedudukan benda saat resultan gaya nol</td><td>meter (m)</td></tr>
+    <tr><td>Simpangan</td><td>y</td><td>Jarak benda dari posisi setimbang pada suatu saat</td><td>meter (m)</td></tr>
+    <tr><td>Amplitudo</td><td>A</td><td>Simpangan terbesar dari posisi setimbang</td><td>meter (m)</td></tr>
+    <tr><td>Periode</td><td>T</td><td>Waktu untuk satu getaran penuh</td><td>sekon (s)</td></tr>
+    <tr><td>Frekuensi</td><td>f</td><td>Banyaknya getaran per sekon</td><td>hertz (Hz)</td></tr>
+    <tr><td>Jumlah getaran</td><td>n</td><td>Cacah siklus lengkap yang ditempuh</td><td>— (tanpa satuan)</td></tr>
+  </table>
+  </div>
+
+  <div class="box tip">
+    <h4>💡 Tips Praktis Menghitung Getaran</h4>
+    <ul>
+      <li>Gunakan satu titik acuan (misal titik A) dan hitung setiap kali benda <em>kembali</em> ke titik acuan tersebut dengan arah yang sama sebagai <strong>1 getaran</strong>.</li>
+      <li>Lintasan A → O → B saja hanyalah <strong>½ getaran</strong>, bukan satu getaran.</li>
+      <li>Simpangan maksimum = amplitudo; simpangan di titik setimbang = nol.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= 1.2 ================= -->
+<section id="sub2">
+  <h2>1.2 Periode dan Frekuensi Getaran</h2>
+  <p><strong>Periode (T)</strong> adalah waktu yang dibutuhkan untuk melakukan satu getaran penuh, sedangkan <strong>frekuensi (f)</strong> adalah banyaknya getaran yang terjadi dalam satu sekon. Keduanya merupakan besaran yang saling berkebalikan.</p>
+
+  <div class="formula">T = t / n &nbsp;&nbsp;&nbsp;&nbsp; f = n / t &nbsp;&nbsp;&nbsp;&nbsp; f = 1 / T &nbsp;&nbsp;&nbsp;&nbsp; T = 1 / f</div>
+  <p>dengan: <em>T</em> = periode (s), <em>f</em> = frekuensi (Hz), <em>t</em> = total waktu (s), <em>n</em> = jumlah getaran.</p>
+  <p>Satuan hertz diambil dari nama Heinrich Rudolf Hertz (1857–1894), fisikawan Jerman yang membuktikan keberadaan gelombang elektromagnetik sebagaimana diprediksi oleh Maxwell. Satu hertz berarti satu getaran (satu siklus) per sekon.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Aspek</th><th>Periode (T)</th><th>Frekuensi (f)</th></tr>
+    <tr><td>Pengertian</td><td>Waktu untuk satu getaran penuh</td><td>Banyaknya getaran dalam satu sekon</td></tr>
+    <tr><td>Rumus</td><td>T = t / n</td><td>f = n / t</td></tr>
+    <tr><td>Satuan SI</td><td>sekon (s)</td><td>hertz (Hz)</td></tr>
+    <tr><td>Hubungan</td><td>T = 1 / f</td><td>f = 1 / T</td></tr>
+    <tr><td>Sifat</td><td>Berbanding terbalik dengan f</td><td>Berbanding terbalik dengan T</td></tr>
+    <tr><td>Contoh makna</td><td>T = 0,5 s → 1 getaran butuh 0,5 s</td><td>f = 2 Hz → dalam 1 s terjadi 2 getaran</td></tr>
+    <tr><td>Analogi</td><td>"Berapa lama sekali ayun?"</td><td>"Berapa kali ayun tiap detik?"</td></tr>
+  </table>
+  </div>
+
+  <h3>Contoh Soal dan Pembahasan</h3>
+  <p><strong>Contoh 1.</strong> Sebuah bandul berayun 40 kali dalam waktu 10 sekon. Berapakah periode dan frekuensinya?</p>
+  <p><em>Diketahui:</em> n = 40, t = 10 s. &nbsp; <em>Jawab:</em> T = t/n = 10/40 = <strong>0,25 s</strong>; f = n/t = 40/10 = <strong>4 Hz</strong>. (Cek: f = 1/T = 1/0,25 = 4 Hz ✓)</p>
+  <p><strong>Contoh 2.</strong> Getaran pegas memiliki periode 0,02 s. Berapa frekuensinya, dan berapa getaran yang terjadi dalam 1 menit?</p>
+  <p><em>Jawab:</em> f = 1/T = 1/0,02 = <strong>50 Hz</strong>. Dalam 1 menit (60 s): n = f × t = 50 × 60 = <strong>3.000 getaran</strong>.</p>
+  <p><strong>Contoh 3 (kontekstual).</strong> Pita suara manusia bergetar sekitar 100–250 Hz saat berbicara. Jika seorang siswa berbicara dengan frekuensi 200 Hz, berapa waktu yang dibutuhkan pita suaranya untuk satu getaran?</p>
+  <p><em>Jawab:</em> T = 1/f = 1/200 = <strong>0,005 s</strong> (5 milisekon) — sangat cepat, sehingga suara terdengar kontinu.</p>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 2: Galileo dan Lampu Katedral Pisa</h4>
+    <p>Sekitar tahun 1583, Galileo Galilei (1564–1642) mengamati lampu gantung Katedral Pisa yang berayun ditiup angin. Karena tidak memiliki stopwatch, ia menghitung ayunan menggunakan denyut nadinya sendiri. Ia menemukan bahwa ayunan lampu memerlukan waktu yang hampir sama, baik saat ayunannya besar maupun kecil. Penemuan ini disebut <strong>isokronisme bandul</strong> dan menjadi dasar pembuatan jam bandul oleh Christiaan Huygens pada 1656.</p>
+    <p class="hasil">Pembelajaran: Periode bandul sederhana tidak bergantung pada amplitudo (untuk simpangan kecil), melainkan pada panjang tali dan percepatan gravitasi. Observasi sederhana dapat melahirkan konsep fisika yang mengubah peradaban.</p>
+  </div>
+</section>
+
+<!-- ================= 1.3 ================= -->
+<section id="sub3">
+  <h2>1.3 Getaran pada Bandul dan Pegas</h2>
+
+  <h3>1.3.1 Bandul Sederhana</h3>
+  <p>Bandul sederhana terdiri atas beban bermassa <em>m</em> yang digantung pada tali ringan panjang <em>L</em>. Ketika beban ditarik lalu dilepas, gaya pemulih berupa komponen berat beban (mg sin θ) menariknya kembali ke titik setimbang. Untuk simpangan kecil (θ &lt; 15°), periode bandul memenuhi:</p>
+  <div class="formula">T = 2π √(L / g)</div>
+  <p>dengan <em>g</em> = percepatan gravitasi (≈ 9,8 m/s² di permukaan bumi). Perhatikan: <strong>periode bandul tidak bergantung pada massa beban</strong>, hanya pada panjang tali dan gravitasi. Tali makin panjang → periode makin besar (ayunan makin "malas").</p>
+
+  <h3>1.3.2 Getaran Pegas</h3>
+  <p>Pegas yang diberi beban lalu ditarik akan bergetar karena gaya pemulihnya mengikuti <em>Hukum Hooke</em>: F = −k·x, dengan k = konstanta pegas (N/m) dan x = pertambahan/simpangan. Periode getaran pegas:</p>
+  <div class="formula">T = 2π √(m / k)</div>
+  <p>Beban makin berat → periode makin besar. Pegas makin kaku (k besar) → periode makin kecil.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Aspek</th><th>Bandul Sederhana</th><th>Pegas + Beban</th></tr>
+    <tr><td>Gaya pemulih</td><td>Komponen berat: mg sin θ</td><td>Gaya pegas (Hooke): −k·x</td></tr>
+    <tr><td>Rumus periode</td><td>T = 2π√(L/g)</td><td>T = 2π√(m/k)</td></tr>
+    <tr><td>Dipengaruhi oleh</td><td>Panjang tali (L) &amp; gravitasi (g)</td><td>Massa beban (m) &amp; kekakuan pegas (k)</td></tr>
+    <tr><td>Tidak dipengaruhi</td><td>Massa beban, amplitudo (simpangan kecil)</td><td>Amplitudo (selama batas elastis)</td></tr>
+    <tr><td>Contoh nyata</td><td>Jam bandul, ayunan taman</td><td>Suspensi kendaraan, nercha pegas, kasur per</td></tr>
+    <tr><td>Titik setimbang</td><td>Titik terendah lintasan</td><td>Posisi pegas tanpa regangan/beban awal</td></tr>
+  </table>
+  </div>
+
+  <p><strong>Contoh 4.</strong> Bandul sepanjang 0,25 m berada di tempat dengan g = 10 m/s². Hitung periode dan frekuensinya! (π ≈ 3,14)</p>
+  <p><em>Jawab:</em> T = 2 × 3,14 × √(0,25/10) = 6,28 × 0,158 ≈ <strong>0,99 s ≈ 1 s</strong>; f = 1/T ≈ <strong>1 Hz</strong>. Inilah sebabnya jam bandul klasik sering dirancang dengan panjang tali ± 1 m agar berdetak kira-kira satu getaran per sekon.</p>
+</section>
+
+<!-- ================= 1.4 ================= -->
+<section id="sub4">
+  <h2>1.4 Jenis-Jenis Getaran</h2>
+  <p>Berdasarkan ada tidaknya gaya penggerak dan redaman, getaran dibedakan menjadi tiga jenis utama:</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Jenis Getaran</th><th>Pengertian</th><th>Contoh</th><th>Ciri Khas</th></tr>
+    <tr><td>Getaran bebas</td><td>Getaran yang terjadi setelah gaya penggerak awal berhenti; frekuensinya ditentukan sifat benda sendiri</td><td>Senar gitar setelah dipetik; garpu tala setelah diketuk</td><td>Amplitudo tetap idealnya; pada kenyataan melambat karena gesekan</td></tr>
+    <tr><td>Getaran paksa (terpaksa)</td><td>Getaran yang ditimbulkan oleh gaya penggerak yang bekerja berulang-ulang</td><td>Ayunan yang terus didorong; getaran mesin pada ponsel</td><td>Frekuensi mengikuti frekuensi gaya penggerak</td></tr>
+    <tr><td>Getaran teredam</td><td>Getaran yang amplitudonya makin lama makin kecil karena gaya hambat (gesekan, udara)</td><td>Pegas mobil setelah melewati polisi tidur; bandul di udara</td><td>Energi berubah menjadi panas; akhirnya berhenti</td></tr>
+  </table>
+  </div>
+
+  <p>Salah satu bentuk getaran paksa yang istimewa adalah <strong>resonansi</strong>, yaitu ikut bergetarnya suatu benda karena benda lain bergetar dengan frekuensi yang sama atau mendekati frekuensi alaminya. Contoh sederhana: mendorong ayunan anak tepat pada saat ayunan kembali ke posisi awal akan membuat ayunan makin tinggi — dorongan yang "tepat waktu" memperkuat getaran.</p>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 3: Kaca yang Pecah oleh Nyanyian</h4>
+    <p>Seorang penyanyi opera mampu memecahkan gelas kaca dengan suaranya jika frekuensi nada yang dinyanyikan sama dengan frekuensi alami gelas. Getaran udara dari suara memaksa dinding gelas bergetar (getaran paksa); saat terjadi resonansi, amplitudo getaran gelas melampaui batas elastisitasnya sehingga gelas pecah.</p>
+    <p class="hasil">Pembelajaran: Resonansi membuktikan bahwa getaran membawa energi yang dapat diperkuat. Prinsip ini dimanfaatkan pada alat musik, dan diwaspadai pada bangunan serta jembatan yang harus menghindari frekuensi angin atau gempa.</p>
+  </div>
+</section>
+
+<!-- ================= 1.5 ================= -->
+<section id="sub5">
+  <h2>1.5 Energi pada Getaran</h2>
+  <p>Getaran adalah wujud dari <strong>perubahan energi</strong>. Pada bandul, ketika beban berada di titik tertinggi (titik balik A atau B), seluruh energinya berupa energi potensial gravitasi dan benda sesaat diam. Saat meluncur ke titik setimbang O, energi potensial berubah menjadi energi kinetik — di titik O inilah kecepatan dan energi kinetik maksimum. Selanjutnya beban naik kembali dan energi kinetik berubah lagi menjadi potensial.</p>
+  <ul>
+    <li><strong>Di titik setimbang (O):</strong> simpangan = 0, kecepatan maksimum, energi kinetik maksimum.</li>
+    <li><strong>Di titik balik (A atau B):</strong> simpangan = amplitudo, kecepatan = 0, energi potensial maksimum.</li>
+    <li><strong>Amplitudo makin besar</strong> → energi getaran makin besar (pada pegas, E = ½k·A²).</li>
+  </ul>
+  <p>Contoh konkret: pada ayunan, anak yang didorong lebih tinggi (amplitudo besar) akan meluncur lebih cepat di titik terendah — energi yang tersimpan lebih besar. Pada pegas kendaraan, getaran dengan amplitudo besar akibat jalan rusak harus diredam oleh <em>shock absorber</em> agar energi berubah menjadi panas, bukan terus mengayun.</p>
+</section>
+
+<!-- ================= 1.6 ================= -->
+<section id="sub6">
+  <h2>1.6 Getaran dalam Kehidupan Sehari-hari dan Tanda Kebesaran Allah</h2>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Bidang</th><th>Contoh Getaran</th><th>Penjelasan Singkat</th></tr>
+    <tr><td>Kesehatan</td><td>Detak jantung, USG</td><td>Otot jantung bergetar ritmis; USG memakai getaran ultrasonik (>20.000 Hz) untuk citra janin</td></tr>
+    <tr><td>Musik</td><td>Senar gitar, garpu tala, kendang</td><td>Senar bergetar menghasilkan bunyi bernada; panjang &amp; tegangan senar menentukan frekuensi</td></tr>
+    <tr><td>Teknologi</td><td>Ponsel bergetar, jam bandul, suspensi mobil</td><td>Motor kecil berputar eksentrik menghasilkan getaran; peredam meredam getaran jalan</td></tr>
+    <tr><td>Bumi &amp; alam</td><td>Getaran tanah saat gempa</td><td>Getaran merambat sebagai gelombang seismik (dibahas pada Pertemuan 9)</td></tr>
+    <tr><td>Diri manusia</td><td>Pita suara, gendang telinga</td><td>Udara paru memaksa pita suara bergetar; gendang telinga ikut bergetar saat menerima bunyi</td></tr>
+  </table>
+  </div>
+
+  <div class="box dalil">
+    <h4>🕌 Ayat Al-Qur'an tentang Keteraturan Gerak Periodik</h4>
+    <div class="arab">وَالشَّمْسُ وَالْقَمَرُ بِحُسْبَانٍ</div>
+    <p class="translit">"Wasysyamsu wal-qamaru biḥusbān."</p>
+    <p><em>"Dan matahari dan bulan (beredar) menurut perhitungan (ketetapan waktu yang teratur)."</em> — QS. Ar-Rahman [55]: 5</p>
+    <div class="arab">وَهُوَ الَّذِي خَلَقَ اللَّيْلَ وَالنَّهَارَ وَالشَّمْسَ وَالْقَمَرَ ۖ كُلٌّ فِي فَلَكٍ يَسْبَحُونَ</div>
+    <p><em>"Dan Dialah yang telah menciptakan malam dan siang, matahari dan bulan. Masing-masing dari keduanya itu beredar di dalam garis edarnya."</em> — QS. Al-Anbiya [21]: 33</p>
+    <p>Peredaran matahari dan bulan yang tepat waktu adalah "getaran kosmik" dengan periode yang sangat teliti: 24 jam untuk rotasi bumi (siang–malam) dan ±29,5 hari untuk revolusi bulan (kalender hijriah). Keteraturan ini adalah bukti (ayat) kebesaran Allah bagi kaum yang berpikir.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4>📜 Hadits tentang Semangat Mempelajari Alam</h4>
+    <p>مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ طَرِيقًا إِلَى الْجَنَّةِ</p>
+    <p><em>"Barangsiapa menempuh suatu jalan untuk menuntut ilmu, niscaya Allah mudahkan baginya jalan menuju surga."</em> — HR. Muslim no. 2699</p>
+    <p>Mempelajari getaran — salah satu hukum alam ciptaan-Nya — bernilai ibadah jika diniatkan untuk mengenal kebesaran Allah dan memberi manfaat bagi sesama.</p>
+  </div>
+</section>
+
+<!-- ================= 1.7 ================= -->
+<section id="sub7">
+  <h2>1.7 Eksperimen Sederhana: Mengamati Getaran</h2>
+
+  <h3>Percobaan 1 — Penggaris Bergetar</h3>
+  <ol>
+    <li>Tekan satu ujung penggaris plastik di tepi meja (± 10 cm menjulur), ujung lain digetarkan dengan jari.</li>
+    <li>Amati dan dengarkan bunyinya. Ubah panjang juluran menjadi 5 cm dan 20 cm, lalu getarkan kembali.</li>
+    <li><strong>Kesimpulan:</strong> juluran makin pendek → getaran makin cepat (frekuensi besar, bunyi tinggi); juluran makin panjang → getaran makin lambat (frekuensi kecil, bunyi rendah).</li>
+  </ol>
+
+  <h3>Percobaan 2 — Bandul dan Panjang Tali</h3>
+  <p>Alat: benang 40 cm, beban (kelereng/baut), stopwatch HP, busur.</p>
+  <ol>
+    <li>Gantung beban; tarik simpangan kecil (≤ 15°) lalu lepaskan.</li>
+    <li>Hitung waktu untuk 10 getaran (n = 10); ulangi 3 kali, rata-ratakan.</li>
+    <li>Ulangi untuk panjang tali 30 cm dan 20 cm. Isi tabel berikut:</li>
+  </ol>
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Panjang tali L (cm)</th><th>Waktu 10 getaran t (s)</th><th>Periode T = t/10 (s)</th><th>Frekuensi f = 1/T (Hz)</th></tr>
+    <tr><td>40</td><td>……</td><td>……</td><td>……</td></tr>
+    <tr><td>30</td><td>……</td><td>……</td><td>……</td></tr>
+    <tr><td>20</td><td>……</td><td>……</td><td>……</td></tr>
+  </table>
+  </div>
+  <p><strong>Kesimpulan yang diharapkan:</strong> makin panjang tali, makin besar periode dan makin kecil frekuensi — sesuai T = 2π√(L/g). Ganti beban dengan massa berbeda (panjang tetap): periode tetap sama → periode tidak bergantung pada massa.</p>
+
+  <div class="box warn">
+    <h4>⚠️ Kesalahan yang Sering Terjadi</h4>
+    <ul>
+      <li>Menghitung A → O → B sebagai satu getaran (padahal ½ getaran).</li>
+      <li>Menyamakan amplitudo dengan periode (amplitudo = jarak terjauh; periode = waktu).</li>
+      <li>Menganggap frekuensi besar berarti periode besar — padahal keduanya berkebalikan: f = 1/T.</li>
+      <li>Simpangan bandul terlalu besar (&gt; 15°) saat percobaan sehingga hasil periode meleset.</li>
+      <li>Melepaskan bandul dengan dorongan, bukan membiarkannya jatuh bebas dari posisi tarikan.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= KESIMPULAN ================= -->
+<section>
+  <h2>Kesimpulan</h2>
+  <ol>
+    <li>Getaran adalah gerak bolak-balik melalui titik setimbang yang berlangsung periodik; satu getaran penuh berarti satu siklus lengkap (misal A–O–B–O–A).</li>
+    <li>Besaran pokok getaran: simpangan (y), amplitudo (A), periode (T = t/n), dan frekuensi (f = n/t), dengan hubungan f = 1/T.</li>
+    <li>Periode bandul bergantung pada panjang tali dan gravitasi (T = 2π√(L/g)), sedangkan periode pegas bergantung pada massa dan konstanta pegas (T = 2π√(m/k)) — keduanya tidak bergantung pada amplitudo selama simpangan kecil.</li>
+    <li>Getaran dibedakan menjadi getaran bebas, paksa, dan teredam; getaran paksa pada frekuensi alami menimbulkan resonansi yang bermanfaat (alat musik) maupun berbahaya (kerusakan bangunan).</li>
+    <li>Getaran menyimpan energi yang berubah antara potensial dan kinetik, serta hadir di mana-mana — dari pita suara hingga peredaran matahari dan bulan "menurut perhitungan" (QS. Ar-Rahman: 5). Mempelajarinya meneguhkan keimanan sekaligus meningkatkan literasi sains.</li>
+  </ol>
+</section>
+
+<!-- ================= PUSTAKA ================= -->
+<section>
+  <h2>Daftar Pustaka</h2>
+  <ol>
+    <li>Al-Qur'an al-Karim. QS. Ar-Rahman [55]: 5; QS. Al-Anbiya [21]: 33; QS. Yasin [36]: 38–40.</li>
+    <li>Imam Muslim ibn al-Hajjaj. <em>Shahih Muslim</em>, Kitab az-Zikr wa ad-Du'a, no. 2699.</li>
+    <li>Kanginan, M. (2017). <em>Ilmu Pengetahuan Alam SMP/MTs Kelas VIII</em>. Jakarta: Erlangga.</li>
+    <li>Giancoli, D. C. (2014). <em>Physics: Principles with Applications</em> (7th ed.). Boston: Pearson.</li>
+    <li>Halliday, D., Resnick, R., &amp; Walker, J. (2014). <em>Fundamentals of Physics</em> (10th ed.). Hoboken: Wiley.</li>
+    <li>Hewitt, P. G. (2010). <em>Conceptual Physics</em> (11th ed.). San Francisco: Pearson.</li>
+    <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2022). <em>Buku Panduan Guru Ilmu Pengetahuan Alam untuk SMP/MTs Kelas VIII</em>. Jakarta: Pusat Kurikulum dan Perbukuan.</li>
+    <li>Hasanah, U. (2026). <em>Ilmu Pengetahuan Alam: Getaran, Gelombang, Bunyi, Cahaya, Bumi, Cuaca, dan Tekanan</em>. Batusangkar: SMP IT ABI Center.</li>
+  </ol>
+</section>
+
+<div class="foot-nav">
+  <a href="index.html">← Kembali ke Daftar Bab</a> |
+  <a href="#top">↑ Ke Atas</a> |
+  <a href="2.html">Pertemuan 2: Gelombang →</a>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<div class="ujian" id="ujian">
+  <h2>📋 Uji Formatif 1: Getaran</h2>
+  <div class="meta">
+    📝 <strong>Bagian A:</strong> Pilihan Ganda (10 soal × skor 10 = 100) &nbsp;•&nbsp; ✍️ <strong>Bagian B:</strong> Essay (5 soal × skor 20 = 100)<br>
+    📚 <strong>Materi:</strong> Pengertian getaran, simpangan, amplitudo, periode, frekuensi, bandul &amp; pegas, jenis getaran, energi<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </div>
+
+  <form id="formUjian" action="https://formsubmit.co/uswatun.hasanah92679@guru.smp.belajar.id" method="POST">
+    <!-- Konfigurasi formSubmit -->
+    <input type="hidden" name="_subject" id="fSubject" value="">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="Mata Pelajaran" value="IPA — Pertemuan 1: Getaran">
+    <input type="hidden" name="Skor Bagian A (PG)" id="fSkorPG" value="">
+    <input type="hidden" name="Status Bagian B (Essay)" value="Menunggu penilaian guru">
+    <input type="hidden" name="Waktu Kirim" id="fWaktuKirim" value="">
+    <input type="hidden" name="Rangkuman Jawaban PG" id="fRangkumanPG" value="">
+
+    <div class="field"><label>📋 Data Siswa</label></div>
+    <div class="field"><label>Nama Lengkap *</label><input type="text" name="Nama Lengkap" id="dNama" placeholder="Contoh: Aisyah Nur Ramadhani" required></div>
+    <div class="field"><label>NIS / NISN *</label><input type="text" name="NIS/NISN" id="dNis" placeholder="Nomor induk siswa" required></div>
+    <div class="field"><label>No. Absen</label><input type="number" name="No. Absen" id="dAbsen" min="1" placeholder="Contoh: 12"></div>
+    <div class="field"><label>Kelas *</label>
+      <select name="Kelas" id="dKelas" required>
+        <option value="">— Pilih Kelas —</option>
+        <option value="VII">VII (Tujuh)</option>
+        <option value="VIII" selected>VIII (Delapan)</option>
+        <option value="IX">IX (Sembilan)</option>
+      </select>
+    </div>
+    <div class="field"><label>Semester *</label>
+      <select name="Semester" id="dSem" required>
+        <option value="">— Pilih Semester —</option>
+        <option value="Ganjil">Ganjil</option>
+        <option value="Genap">Genap</option>
+      </select>
+    </div>
+    <div class="field"><label>📅 Tanggal Ujian *</label><input type="date" name="Tanggal Ujian" id="dTanggal" required></div>
+    <div class="field"><label>Sekolah</label><input type="text" name="Sekolah" value="SMP IT ABI Center" readonly></div>
+
+    <div class="field"><label>📋 Bagian A — Pilihan Ganda (pilih satu jawaban tiap soal)</label></div>
+
+    <div class="soal"><div class="q">1. Gerak bolak-balik suatu benda melalui titik kesetimbangan secara berulang-ulang disebut...</div>
+      <label class="opsi"><input type="radio" name="Soal 1" value="a"><span>a. Gerak lurus beraturan</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="b"><span>b. Getaran</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="c"><span>c. Gerak memutar</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="d"><span>d. Gerak jatuh bebas</span></label></div>
+
+    <div class="soal"><div class="q">2. Lintasan yang merupakan satu getaran penuh pada bandul dengan titik balik A dan B serta titik setimbang O adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 2" value="a"><span>a. A → O → B</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="b"><span>b. O → A → O → B</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="c"><span>c. A → O → B → O → A</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="d"><span>d. A → B → A → O</span></label></div>
+
+    <div class="soal"><div class="q">3. Satuan internasional (SI) untuk frekuensi adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 3" value="a"><span>a. Sekon (s)</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="b"><span>b. Meter (m)</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="c"><span>c. Hertz (Hz)</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="d"><span>d. Newton (N)</span></label></div>
+
+    <div class="soal"><div class="q">4. Periode getaran didefinisikan sebagai...</div>
+      <label class="opsi"><input type="radio" name="Soal 4" value="a"><span>a. Waktu yang dibutuhkan untuk satu getaran penuh</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="b"><span>b. Banyaknya getaran dalam satu sekon</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="c"><span>c. Simpangan terbesar dari titik setimbang</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="d"><span>d. Kelajuan gerak bolak-balik benda</span></label></div>
+
+    <div class="soal"><div class="q">5. Amplitudo adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 5" value="a"><span>a. Banyaknya getaran tiap sekon</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="b"><span>b. Waktu satu getaran penuh</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="c"><span>c. Simpangan maksimum dari posisi setimbang</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="d"><span>d. Lintasan satu getaran penuh</span></label></div>
+
+    <div class="soal"><div class="q">6. Sebuah bandul berayun 60 kali dalam waktu 15 sekon. Frekuensi getaran tersebut adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 6" value="a"><span>a. 4 Hz</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="b"><span>b. 0,25 Hz</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="c"><span>c. 45 Hz</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="d"><span>d. 900 Hz</span></label></div>
+
+    <div class="soal"><div class="q">7. Dari soal nomor 6, periode getaran bandul tersebut adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 7" value="a"><span>a. 4 sekon</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="b"><span>b. 0,25 sekon</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="c"><span>c. 15 sekon</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="d"><span>d. 60 sekon</span></label></div>
+
+    <div class="soal"><div class="q">8. Suatu benda bergetar dengan periode 0,02 sekon. Frekuensi getarannya adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 8" value="a"><span>a. 0,02 Hz</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="b"><span>b. 2 Hz</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="c"><span>c. 50 Hz</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="d"><span>d. 200 Hz</span></label></div>
+
+    <div class="soal"><div class="q">9. Hubungan yang benar antara periode (T) dan frekuensi (f) adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 9" value="a"><span>a. f = T</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="b"><span>b. f = 1/T</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="c"><span>c. f = T²</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="d"><span>d. f = 2πT</span></label></div>
+
+    <div class="soal"><div class="q">10. Berikut ini yang BUKAN contoh getaran dalam kehidupan sehari-hari adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 10" value="a"><span>a. Senar gitar yang dipetik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="b"><span>b. Ayunan anak yang bergerak bolak-balik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="c"><span>c. Mobil melaju lurus di jalan tol dengan kecepatan tetap</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="d"><span>d. Garpu tala yang diketuk lalu bergetar</span></label></div>
+
+    <div class="field"><label>✍️ Bagian B — Essay (jawab dengan uraian sendiri)</label></div>
+
+    <div class="soal"><div class="q">1. Jelaskan perbedaan antara simpangan, amplitudo, periode, dan frekuensi! Sertakan satuan SI masing-masing dan satu contoh konkret untuk tiap besaran.</div>
+      <textarea name="Essay 1" id="e1" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">2. Sebuah pegas bergetar 120 kali dalam waktu 30 sekon. Hitunglah periode dan frekuensinya, kemudian jelaskan makna fisis dari hasil perhitungan Anda!</div>
+      <textarea name="Essay 2" id="e2" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">3. Mengapa periode bandul sederhana tidak bergantung pada massa beban, melainkan hanya pada panjang tali dan percepatan gravitasi? Jelaskan disertai contoh percobaan yang dapat Anda lakukan di rumah!</div>
+      <textarea name="Essay 3" id="e3" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">4. Sebutkan tiga contoh getaran pada kehidupan sehari-hari, lalu tentukan untuk masing-masing contoh: apa yang menjadi titik setimbang, amplitudo, dan perkiraan periodenya!</div>
+      <textarea name="Essay 4" id="e4" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">5. Perhatikan QS. Ar-Rahman ayat 5: "Dan matahari dan bulan (beredar) menurut perhitungan." Refleksikan bagaimana konsep getaran dan gerak periodik yang Anda pelajari dapat memperkuat keimanan terhadap kebesaran Allah SWT!</div>
+      <textarea name="Essay 5" id="e5" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="status" id="statusMsg"></div>
+
+    <div class="hasil-box" id="hasilBox">
+      <div style="font-weight:700;color:var(--primary-dark)">📊 Hasil Uji Formatif</div>
+      <div class="big" id="skorPG">0</div>
+      <div id="skorDetail">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru</div>
+    </div>
+
+    <div class="btn-row no-print">
+      <button type="button" class="btn-submit" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn-pdf" onclick="window.print()">📥 UNDUH PDF LENGKAP (Cetak/Simpan PDF)</button>
+      <button type="button" class="btn-score" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn-mail" onclick="kirimEmailGuru()">✉️ KIRIM EMAIL GURU</button>
+      <button type="button" class="btn-reset" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+  </form>
+</div>
+
+</div><!-- /container -->
+
+<footer class="page">
+  © 2026 Uswatun Hasanah, S.Pd., Gr — SMP IT ABI Center<br>
+  📧 <a href="mailto:uswatun.hasanah92679@guru.smp.belajar.id" style="color:var(--accent)">uswatun.hasanah92679@guru.smp.belajar.id</a>
+</footer>
+
+<script>
+/* ============================================================
+   FUNGSI UJI FORMATIF — GETARAN
+   ============================================================ */
+const KUNCI = { "Soal 1":"b","Soal 2":"c","Soal 3":"c","Soal 4":"a","Soal 5":"c",
+                "Soal 6":"a","Soal 7":"b","Soal 8":"c","Soal 9":"b","Soal 10":"c" };
+const form = document.getElementById('formUjian');
+
+function tampilkanStatus(msg){
+  const s = document.getElementById('statusMsg');
+  s.textContent = msg; s.style.display = 'block';
+  s.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function hitungSkor(){
+  let benar = 0, rangkuman = [];
+  for (const q in KUNCI){
+    const sel = form.querySelector('input[name="'+q+'"]:checked');
+    const val = sel ? sel.value : '(kosong)';
+    if (sel && sel.value === KUNCI[q]) benar++;
+    rangkuman.push(q.replace('Soal ','') + ':' + val);
+  }
+  return { skor: benar * 10, rangkuman: rangkuman.join(' | ') };
+}
+
+function kirimJawaban(){
+  // 1. Validasi data siswa
+  const nama = document.getElementById('dNama').value.trim();
+  const nis  = document.getElementById('dNis').value.trim();
+  const kelas= document.getElementById('dKelas').value;
+  const sem  = document.getElementById('dSem').value;
+  const tgl  = document.getElementById('dTanggal').value;
+  if(!nama || !nis || !kelas || !sem || !tgl){
+    tampilkanStatus('⚠️ Mohon lengkapi semua data siswa (Nama, NIS/NISN, Kelas, Semester, Tanggal Ujian) terlebih dahulu!'); return;
+  }
+  // 2. Validasi PG
+  for (const q in KUNCI){
+    if (!form.querySelector('input[name="'+q+'"]:checked')){
+      tampilkanStatus('⚠️ Soal pilihan ganda nomor ' + q.replace('Soal ','') + ' belum dijawab!'); return;
+    }
+  }
+  // 3. Validasi essay
+  for (let i=1;i<=5;i++){
+    if (!document.getElementById('e'+i).value.trim()){
+      tampilkanStatus('⚠️ Essay nomor ' + i + ' belum dijawab! Mohon isi semua 5 soal essay.'); return;
+    }
+  }
+  // 4. Hitung & tampilkan skor
+  const { skor, rangkuman } = hitungSkor();
+  document.getElementById('skorPG').textContent = skor;
+  document.getElementById('skorDetail').textContent =
+    'Bagian A (PG): ' + skor + '/100 | Bagian B (Essay): dinilai oleh guru';
+  document.getElementById('hasilBox').scrollIntoView({behavior:'smooth'});
+
+  // 5. Isi field tersembunyi untuk email formSubmit
+  document.getElementById('fSkorPG').value = skor + '/100';
+  document.getElementById('fRangkumanPG').value = rangkuman;
+  document.getElementById('fWaktuKirim').value = new Date().toLocaleString('id-ID');
+  document.getElementById('fSubject').value =
+    'Hasil Uji Formatif 1 - Getaran | ' + nama + ' (Kelas ' + kelas + ') | Skor PG: ' + skor + '/100';
+
+  // 6. Simpan skor lokal lalu kirim
+  try { localStorage.setItem('ujf1_getaran', JSON.stringify({nama:nama, skor:skor})); } catch(e){}
+  setTimeout(()=> form.submit(), 1200); // beri jeda agar skor sempat terlihat
+}
+
+function unduhSkor(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const tgl = document.getElementById('dTanggal').value || '-';
+  const isi =
+'==============================================\n' +
+' HASIL UJI FORMATIF 1 — GETARAN\n' +
+' Buku: ILMU PENGETAHUAN ALAM — SMP IT ABI Center\n' +
+'==============================================\n' +
+' Nama        : ' + nama + '\n' +
+' Kelas       : ' + kelas + '\n' +
+' Tanggal     : ' + tgl + '\n' +
+'----------------------------------------------\n' +
+' Bagian A (PG)     : ' + skor + ' / 100\n' +
+' Bagian B (Essay)  : dinilai oleh guru\n' +
+'----------------------------------------------\n' +
+' Catatan: Skor PG dihitung otomatis dari 10 soal.\n' +
+' Nilai akhir = (PG + Essay) / 2\n' +
+'==============================================\n';
+  const blob = new Blob([isi], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'Skor-Uji-Formatif-1-Getaran.txt';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+function kirimEmailGuru(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const body =
+    'Assalamu\'alaikum Wr. Wb.%0D%0A%0D%0A' +
+    'Yth. Ibu Uswatun Hasanah, S.Pd., Gr%0D%0A%0D%0A' +
+    'Berikut hasil Uji Formatif 1 (Getaran):%0D%0A%0D%0A' +
+    'Nama   : ' + encodeURIComponent(nama) + '%0D%0A' +
+    'Kelas  : ' + kelas + '%0D%0A' +
+    'Skor PG: ' + skor + '/100%0D%0A%0D%0A' +
+    'Jawaban lengkap telah dikirim melalui form uji formatif.%0D%0A%0D%0A' +
+    'Wassalamu\'alaikum Wr. Wb.';
+  window.location.href = 'mailto:uswatun.hasanah92679@guru.smp.belajar.id?subject=' +
+    encodeURIComponent('Hasil Uji Formatif 1 - Getaran - ' + nama) + '&body=' + body;
+}
+
+function mulaiUlang(){
+  if (confirm('Yakin ingin mengosongkan semua jawaban dan memulai ulang ujian?')){
+    form.reset();
+    document.getElementById('skorPG').textContent = '0';
+    document.getElementById('skorDetail').textContent = 'Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru';
+    document.getElementById('statusMsg').style.display = 'none';
+    document.getElementById('ujian').scrollIntoView({behavior:'smooth'});
+  }
+}
+
+// Isi tanggal otomatis + pulihkan skor terakhir (opsional)
+window.addEventListener('DOMContentLoaded', ()=>{
+  document.getElementById('dTanggal').valueAsDate = new Date();
+  try {
+    const last = JSON.parse(localStorage.getItem('ujf1_getaran') || 'null');
+    if (last && last.skor !== undefined){
+      document.getElementById('skorDetail').textContent =
+        'Bagian A (PG): ' + last.skor + '/100 | Bagian B (Essay): dinilai oleh guru (percobaan ' + (last.nama||'-') + ' lalu)';
+    }
+  } catch(e){}
+});
+</script>
+
+</body>
+</html>

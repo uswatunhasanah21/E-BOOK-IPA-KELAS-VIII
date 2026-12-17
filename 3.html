@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="id" id="top">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 3: Gelombang Bunyi — ILMU PENGETAHUAN ALAM | Uswatun Hasanah, S.Pd., Gr</title>
+<meta name="description" content="Materi Gelombang Bunyi: pengertian, syarat terjadinya bunyi, sumber bunyi, cepat rambat, frekuensi (infrasonik, audiosonik, ultrasonik), pemantulan (gaung & gema), resonansi, dan penerapannya — Buku IPA SMP IT ABI Center.">
+<style>
+  :root{--primary:#0e7c66;--primary-dark:#0a5a4a;--ink:#14312a;--accent:#f2a541;--bg:#f6faf8;--card:#fff;--line:#dce9e4;--soft:#eef6f2}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+  img{max-width:100%}
+  a{text-decoration:none;color:var(--primary)}
+  .container{max-width:960px;margin:0 auto;padding:0 20px}
+  section{margin-bottom:44px}
+  h2{color:var(--primary-dark);font-size:1.6rem;margin-bottom:14px;border-bottom:3px solid var(--accent);display:inline-block;padding-bottom:6px}
+  h3{color:var(--primary);font-size:1.25rem;margin:26px 0 10px}
+  h4{color:var(--primary-dark);margin:18px 0 8px}
+  p{margin-bottom:12px;text-align:justify}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+
+  nav{position:sticky;top:0;z-index:50;background:var(--primary-dark);box-shadow:0 2px 10px rgba(0,0,0,.2)}
+  .nav-in{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 20px}
+  .brand{color:#fff;font-weight:700}
+  .brand span{color:var(--accent)}
+  .nav-links{display:flex;flex-wrap:wrap;gap:4px}
+  .nav-links a{color:#dff0ea;padding:7px 12px;border-radius:8px;font-size:.9rem}
+  .nav-links a:hover{background:rgba(255,255,255,.15)}
+
+  .hero{background:linear-gradient(135deg,var(--primary-dark),var(--primary));color:#fff;padding:56px 20px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--accent);color:#3a2405;font-weight:700;padding:6px 18px;border-radius:20px;margin-bottom:14px}
+  .hero h1{font-size:2.3rem;margin-bottom:10px}
+  .hero p{max-width:680px;margin:0 auto 22px;color:#d7efe7}
+  .hero-btns a{display:inline-block;margin:5px 6px;padding:12px 22px;border-radius:10px;font-weight:700;transition:.25s}
+  .btn-back{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn-start{background:var(--accent);color:#3a2405}
+  .btn-next{background:#fff;color:var(--primary-dark)}
+  .hero-btns a:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+
+  .box{border-radius:12px;padding:20px 24px;margin:22px 0;border-left:6px solid var(--primary);background:var(--card);box-shadow:0 4px 14px rgba(0,0,0,.05)}
+  .box.key{border-left-color:var(--primary-dark);background:#e7f4ef}
+  .box.case{border-left-color:var(--accent);background:#fdf6ea}
+  .box.refleksi{border-left-color:#7b5ea7;background:#f4effa}
+  .box.tip{border-left-color:#2e8b57;background:#ecf7f0}
+  .box.warn{border-left-color:#c0392b;background:#fdeeec}
+  .box.dalil{border-left-color:#0e7c66;background:#e7f4ef}
+  .box.video{border-left-color:#b03060;background:#fbf0f5;text-align:center}
+  .box h4{margin-top:0}
+  .box .hasil{font-weight:700;color:var(--primary-dark);margin-top:10px}
+  .arab{font-family:'Traditional Arabic','Scheherazade New','Amiri',serif;font-size:1.7rem;line-height:2.1;text-align:right;direction:rtl;color:var(--primary-dark);background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 20px;margin:12px 0}
+  .translit{font-style:italic;color:#5b7a72;font-size:.95rem}
+  .sumber{font-size:.85rem;color:#7a9a90;margin-top:8px}
+
+  .tbl-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.06);font-size:.93rem}
+  th{background:var(--primary-dark);color:#fff;padding:11px 14px;text-align:left}
+  td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#f4faf7}
+  tr:last-child td{border-bottom:none}
+  .formula{background:#fff;border:1px dashed var(--primary);border-radius:10px;padding:14px 18px;text-align:center;font-size:1.15rem;margin:14px 0;font-weight:600;color:var(--primary-dark)}
+
+  .ujian{background:var(--primary-dark);border-radius:18px;color:#fff;padding:34px 26px;margin-top:50px}
+  .ujian h2{color:#fff;border-color:var(--accent)}
+  .ujian .meta{background:rgba(255,255,255,.1);border-radius:10px;padding:12px 16px;font-size:.9rem;margin-bottom:20px}
+  .field{background:rgba(255,255,255,.07);border-radius:10px;padding:12px 16px;margin-bottom:14px}
+  .field label{display:block;font-weight:700;margin-bottom:6px;font-size:.92rem}
+  .field input,.field select,.field textarea{width:100%;padding:11px 13px;border:none;border-radius:8px;font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink)}
+  .field textarea{min-height:90px;resize:vertical}
+  .soal{background:rgba(255,255,255,.07);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+  .soal .q{font-weight:700;margin-bottom:10px}
+  .opsi{display:block;padding:8px 12px;margin:5px 0;border-radius:8px;cursor:pointer;transition:.2s;background:rgba(255,255,255,.06)}
+  .opsi:hover{background:rgba(255,255,255,.18)}
+  .opsi input{margin-right:10px;accent-color:var(--accent)}
+  .opsi input:checked + span{color:var(--accent);font-weight:700}
+  .status{display:none;background:#ffe9e9;color:#8a1f1f;border-radius:10px;padding:12px 16px;margin:14px 0;font-weight:600}
+  .hasil-box{background:#fff;color:var(--ink);border-radius:12px;padding:22px;text-align:center;margin:18px 0}
+  .hasil-box .big{font-size:2.6rem;font-weight:800;color:var(--primary)}
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+  .btn-row button,.btn-row a{border:none;cursor:pointer;padding:13px 20px;border-radius:10px;font-weight:700;font-size:.92rem;transition:.2s;display:inline-block}
+  .btn-submit{background:var(--accent);color:#3a2405}
+  .btn-pdf{background:#fff;color:var(--primary-dark)}
+  .btn-score{background:#dff0ea;color:var(--primary-dark)}
+  .btn-mail{background:#cfe8ff;color:#0a3a5a}
+  .btn-reset{background:#ffb3ab;color:#5a0f0f}
+  .btn-row button:hover,.btn-row a:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.3)}
+
+  .foot-nav{text-align:center;margin:40px 0;font-size:.95rem}
+  .foot-nav a{margin:0 10px;font-weight:600}
+  footer.page{background:#0b2c25;color:#bfe3d8;text-align:center;padding:26px 20px;font-size:.88rem}
+
+  @media(max-width:640px){.hero h1{font-size:1.6rem}.arab{font-size:1.35rem}}
+  @media print{
+    nav,.hero-btns,.btn-row,.no-print,.status{display:none!important}
+    body{background:#fff}
+    .hero{background:#fff;color:#000;padding:20px}
+    .hero p{color:#333}
+    .ujian{background:#fff;color:#000;border:2px solid #000}
+    .ujian h2{color:#000}
+    .field,.soal{background:#f2f2f2}
+    .field label,.soal .q{color:#000}
+    .opsi{color:#000}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <div class="brand">📘 IPA <span>ABI Center</span></div>
+    <div class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="index.html#respon">Respon</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <span class="badge">Bab 1 — Getaran, Gelombang, dan Bunyi • Pertemuan 3</span>
+  <h1>Gelombang Bunyi</h1>
+  <p>Memahami bagaimana getaran benda merambat melalui medium sebagai bunyi — dari dentang lonceng, alunan musik, hingga teknologi ultrasonik yang menyelamatkan nyawa.</p>
+  <div class="hero-btns">
+    <a class="btn-back" href="index.html">← Kembali ke Daftar Bab</a>
+    <a class="btn-start" href="#pendahuluan">Mulai Membaca</a>
+    <a class="btn-next" href="4.html">Pertemuan Berikutnya →</a>
+  </div>
+</header>
+
+<div class="container">
+
+<section id="pendahuluan">
+  <h2>Pendahuluan</h2>
+  <p>Dunia ini tidak pernah benar-benar sunyi. Sejak kita bangun tidur, telinga kita disambut oleh kicauan burung, suara azan, deru kendaraan, hingga bunyi langkah kaki sendiri. Semua itu adalah <strong>bunyi</strong> — gelombang mekanik longitudinal yang merambat melalui medium (udara, air, atau zat padat) dan dapat ditangkap oleh indra pendengaran kita.</p>
+  <p>Bunyi sebenarnya adalah <em>getaran yang merambat</em>. Ketika sebuah benda bergetar — senar gitar dipetik, garpu tala diketuk, pita suara bergetar saat kita berbicara — getaran itu menggetarkan molekul-molekul udara di sekitarnya. Molekul udara yang bergetar kemudian menggetarkan molekul di sebelahnya, dan seterusnya, sehingga terbentuklah <strong>gelombang bunyi</strong> yang merambat hingga sampai ke telinga kita.</p>
+  <p>Pertemuan ini adalah kelanjutan logis dari Pertemuan 1 (Getaran) dan Pertemuan 2 (Gelombang). Bunyi adalah <em>contoh konkret</em> dari gelombang mekanik longitudinal yang telah Anda pelajari. Dengan memahami bunyi, Anda akan melihat bagaimana konsep abstrak tentang gelombang ternyata hadir di setiap detak kehidupan — dari musik yang menggetarkan jiwa, hingga teknologi medis yang menembus tubuh tanpa sayatan.</p>
+  <p>Secara ilmiah, bunyi didefinisikan sebagai gelombang longitudinal yang dihasilkan oleh getaran benda, merambat melalui medium, dan dapat didengar oleh telinga manusia jika frekuensinya berada pada rentang 20 Hz – 20.000 Hz (Halliday dkk., 2014). Di luar rentang itu, bunyi tetap ada — hanya saja telinga kita tidak mampu mendengarnya. Kelelawar, lumba-lumba, dan anjing adalah contoh makhluk yang dapat "mendengar" di luar jangkauan manusia.</p>
+  <p>Secara spiritual, kemampuan mendengar adalah anugerah Allah yang agung. Dalam Al-Qur'an, pendengaran (<em>as-sam'</em>) disebut lebih dari 40 kali, seringkali didahulukan daripada penglihatan, menunjukkan betapa pentingnya indra ini sebagai pintu ilmu dan keimanan. Memahami bunyi adalah bentuk syukur atas anugerah tersebut.</p>
+
+  <div class="box video">
+    <h4>🎬 Video: Fenomena Bunyi di Sekitar Kita</h4>
+    <p>Simak video ini untuk melihat bagaimana bunyi dihasilkan, merambat, dan dipantulkan — dari garpu tala, alat musik, hingga aplikasi ultrasonik dalam dunia medis.</p>
+    <p class="sumber">Sumber: YouTube / Kanal Pendidikan IPA</p>
+  </div>
+
+  <div class="box key">
+    <h4>🔑 Konsep Kunci</h4>
+    <p><strong>Bunyi:</strong> gelombang mekanik longitudinal yang dihasilkan oleh getaran benda dan merambat melalui medium.</p>
+    <p><strong>Syarat terjadinya bunyi:</strong> (1) ada sumber bunyi yang bergetar, (2) ada medium perambatan, (3) ada penerima (telinga) yang mendengar.</p>
+    <p><strong>Cepat rambat bunyi:</strong> bergantung pada jenis medium — tercepat di zat padat, sedang di zat cair, paling lambat di gas.</p>
+    <p><strong>Klasifikasi frekuensi:</strong> infrasonik (&lt; 20 Hz), audiosonik (20–20.000 Hz), ultrasonik (&gt; 20.000 Hz).</p>
+    <p><strong>Pemantulan bunyi:</strong> menghasilkan <em>gaung</em> (kerdam) dan <em>gema</em>, yang memiliki aplikasi dan dampak berbeda.</p>
+  </div>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 1: Mengapa Astronot Tidak Bisa Berbicara di Luar Angkasa?</h4>
+    <p>Dalam film fiksi ilmiah, astronot sering digambarkan berteriak di ruang hampa dan suaranya terdengar. Padahal, kenyataannya: <strong>di ruang hampa tidak ada bunyi</strong>. Ketika dua astronot berada di luar stasiun luar angkasa (tanpa helm), mereka tidak dapat saling mendengar meskipun berteriak sekeras apa pun. Ini karena bunyi adalah gelombang mekanik yang <em>membutuhkan medium</em> untuk merambat. Ruang hampa tidak memiliki molekul udara yang dapat digetarkan.</p>
+    <p>Untuk berkomunikasi, astronot menggunakan <em>gelombang radio</em> (elektromagnetik) yang dapat merambat di vakum, lalu diubah menjadi bunyi di dalam helm. Inilah perbedaan mendasar antara bunyi dan cahaya yang telah Anda pelajari di Pertemuan 2.</p>
+    <p class="hasil">Pembelajaran: Bunyi tidak dapat merambat di ruang hampa. Ini adalah konsekuensi langsung dari sifat bunyi sebagai gelombang mekanik longitudinal.</p>
+  </div>
+
+  <div class="box refleksi">
+    <h4>💭 Refleksi untuk Peserta Didik</h4>
+    <p>Allah SWT menganugerahkan indra pendengaran sebagai salah satu nikmat terbesar. Perhatikan firman-Nya: <em>"Dan Allah mengeluarkan kamu dari perut ibumu dalam keadaan tidak mengetahui sesuatu pun, dan Dia memberi kamu pendengaran, penglihatan, dan hati nurani, agar kamu bersyukur."</em> (QS. An-Nahl: 78). Telinga kita yang dapat menangkap getaran udara dengan frekuensi 20–20.000 Hz adalah keajaiban ciptaan-Nya. Dengan mempelajari bunyi, kita tidak hanya memahami fisika, tetapi juga belajar bersyukur atas karunia pendengaran yang sering kita anggap remeh.</p>
+  </div>
+</section>
+
+<section id="sub1">
+  <h2>3.1 Pengertian Bunyi dan Syarat Terjadinya Bunyi</h2>
+
+  <p>Bunyi (<em>sound</em>) adalah gelombang mekanik longitudinal yang dihasilkan oleh benda yang bergetar, merambat melalui medium (padat, cair, atau gas), dan dapat didengar oleh telinga manusia jika frekuensinya berada dalam jangkauan pendengaran.</p>
+
+  <h3>3.1.1 Tiga Syarat Terjadinya Bunyi</h3>
+  <p>Agar bunyi dapat terjadi dan terdengar, harus terpenuhi tiga syarat berikut:</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Syarat</th><th>Penjelasan</th><th>Contoh</th><th>Akibat jika tidak terpenuhi</th></tr>
+    <tr><td>1. Ada sumber bunyi yang bergetar</td><td>Benda yang menghasilkan getaran sebagai sumber gelombang bunyi</td><td>Senar gitar dipetik, garpu tala diketuk, pita suara bergetar</td><td>Tidak ada bunyi yang dihasilkan</td></tr>
+    <tr><td>2. Ada medium perambatan</td><td>Zat (padat, cair, atau gas) yang dilalui gelombang bunyi</td><td>Udara, air, dinding, rel kereta api</td><td>Bunyi tidak dapat merambat (misal di ruang hampa)</td></tr>
+    <tr><td>3. Ada penerima (telinga)</td><td>Alat pendengar yang menangkap getaran bunyi</td><td>Telinga manusia, mikrofon, telinga hewan</td><td>Bunyi ada tetapi tidak terdengar</td></tr>
+  </table>
+  </div>
+
+  <div class="box tip">
+    <h4>💡 Eksperimen Pikiran: Lonceng dalam Ruang Hampa</h4>
+    <p>Sebuah lonceng listrik diletakkan di dalam tabung kaca yang terhubung dengan pompa vakum. Saat udara masih ada, bunyi lonceng terdengar jelas. Ketika udara dipompa keluar hingga menjadi vakum, bunyi lonceng tidak terdengar lagi — meskipun kita dapat melihat pemukul lonceng tetap bergerak. Ini membuktikan bahwa <strong>bunyi memerlukan medium</strong>. Ketika udara dimasukkan kembali, bunyi kembali terdengar.</p>
+  </div>
+
+  <h3>3.1.2 Bunyi sebagai Gelombang Longitudinal</h3>
+  <p>Seperti yang telah Anda pelajari di Pertemuan 2, bunyi adalah <strong>gelombang longitudinal</strong> — arah getar partikel medium sejajar dengan arah rambat gelombang. Ketika sumber bunyi bergetar, ia mendorong dan menarik molekul udara di sekitarnya, menciptakan daerah <strong>rapatan</strong> (molekul rapat) dan <strong>renggangan</strong> (molekul renggang) yang merambat menjauh dari sumber.</p>
+  <ul>
+    <li><strong>Rapatan:</strong> daerah di mana molekul-molekul medium berdekatan (tekanan tinggi).</li>
+    <li><strong>Renggangan:</strong> daerah di mana molekul-molekul medium berjauhan (tekanan rendah).</li>
+    <li>Satu panjang gelombang bunyi = jarak dari satu rapatan ke rapatan berikutnya (atau renggangan ke renggangan berikutnya).</li>
+  </ul>
+</section>
+
+<section id="sub2">
+  <h2>3.2 Sumber Bunyi dan Cepat Rambat Bunyi</h2>
+
+  <h3>3.2.1 Sumber Bunyi</h3>
+  <p>Setiap benda yang bergetar dapat menjadi sumber bunyi. Beberapa contoh sumber bunyi dalam kehidupan sehari-hari:</p>
+  <ul>
+    <li><strong>Alat musik:</strong> senar gitar, membran drum, kolom udara dalam seruling.</li>
+    <li><strong>Tubuh manusia:</strong> pita suara di laring bergetar saat kita berbicara atau bernyanyi.</li>
+    <li><strong>Mesin:</strong> mesin kendaraan, mesin cuci, kompresor.</li>
+    <li><strong>Alam:</strong> guruh (petir), gemuruh gempa, desau angin, kicauan burung.</li>
+  </ul>
+
+  <h3>3.2.2 Cepat Rambat Bunyi</h3>
+  <p>Cepat rambat bunyi bergantung pada <strong>jenis medium</strong> dan <strong>suhu medium</strong>. Secara umum:</p>
+  <div class="formula">v<sub>padat</sub> &gt; v<sub>cair</sub> &gt; v<sub>gas</sub></div>
+  <p>Hal ini karena molekul zat padat lebih rapat dan ikatan antarmolekulnya lebih kuat, sehingga getaran lebih cepat diteruskan ke molekul di sebelahnya.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Medium</th><th>Cepat Rambat Bunyi (m/s) pada suhu 20°C</th><th>Keterangan</th></tr>
+    <tr><td>Udara</td><td>343</td><td>Paling lambat di antara ketiga wujud zat</td></tr>
+    <tr><td>Helium</td><td>1.005</td><td>Lebih cepat dari udara karena massa molekul ringan</td></tr>
+    <tr><td>Air</td><td>1.480</td><td>± 4× lebih cepat dari udara</td></tr>
+    <tr><td>Air laut</td><td>1.530</td><td>Sedikit lebih cepat karena mengandung garam</td></tr>
+    <tr><td>Kayu</td><td>3.850</td><td>Tergantung jenis kayu</td></tr>
+    <tr><td>Baja / Besi</td><td>5.120</td><td>Sangat cepat; itulah sebabnya bunyi kereta terdengar lebih dulu melalui rel</td></tr>
+    <tr><td>Aluminium</td><td>6.420</td><td>Salah satu medium tercepat untuk bunyi</td></tr>
+    <tr><td>Intan</td><td>12.000</td><td>Medium paling cepat karena struktur kristal sangat kuat</td></tr>
+  </table>
+  </div>
+
+  <p>Pengaruh suhu: pada gas, cepat rambat bunyi bertambah sekitar <strong>0,6 m/s untuk setiap kenaikan suhu 1°C</strong>. Rumus pendekatannya:</p>
+  <div class="formula">v = 330 + 0,6·T &nbsp;&nbsp;&nbsp; (T dalam °C, v dalam m/s)</div>
+
+  <h3>Contoh Soal dan Pembahasan</h3>
+  <p><strong>Contoh 1.</strong> Berapakah cepat rambat bunyi di udara pada suhu 30°C?</p>
+  <p><em>Jawab:</em> v = 330 + 0,6 × 30 = 330 + 18 = <strong>348 m/s</strong>.</p>
+
+  <p><strong>Contoh 2.</strong> Seorang anak berdiri 510 m dari tebing dan berteriak. Jika cepat rambat bunyi di udara 340 m/s, berapa lama waktu yang dibutuhkan hingga gema terdengar?</p>
+  <p><em>Jawab:</em> Jarak pulang-pergi = 2 × 510 = 1.020 m. Waktu = s/v = 1.020/340 = <strong>3 sekon</strong>.</p>
+
+  <p><strong>Contoh 3 (kontekstual).</strong> Mengapa pada malam hari suara terdengar lebih jelas dan jauh daripada siang hari?</p>
+  <p><em>Penjelasan:</em> Pada malam hari, udara dekat tanah lebih dingin daripada udara di atasnya (inversi suhu). Bunyi merambat lebih lambat di udara dingin, sehingga gelombang bunyi "dibelokkan" kembali ke tanah (refraksi). Inilah sebabnya suara azan atau gamelan terdengar lebih jelas pada malam hari.</p>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 2: Mendengar Kereta Api dari Jauh melalui Rel</h4>
+    <p>Pada zaman dahulu, orang sering menempelkan telinga ke rel kereta api untuk mengetahui apakah ada kereta yang datang dari kejauhan — meskipun kereta belum terlihat. Ini karena bunyi merambat melalui baja (rel) dengan kecepatan ± 5.120 m/s, jauh lebih cepat daripada melalui udara (343 m/s). Bunyi roda kereta yang bergesekan dengan rel merambat melalui baja dan terdengar lebih dulu melalui rel daripada melalui udara.</p>
+    <p class="hasil">Pembelajaran: Cepat rambat bunyi di zat padat jauh lebih besar daripada di gas. Inilah prinsip yang digunakan dalam teknologi deteksi kebocoran pipa dan pemeriksaan struktur bangunan.</p>
+  </div>
+</section>
+
+<section id="sub3">
+  <h2>3.3 Frekuensi Bunyi: Infrasonik, Audiosonik, dan Ultrasonik</h2>
+
+  <p>Telinga manusia hanya dapat mendengar bunyi dengan frekuensi tertentu. Berdasarkan frekuensinya, bunyi dibedakan menjadi tiga kelompok:</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Jenis Bunyi</th><th>Rentang Frekuensi</th><th>Pendengar</th><th>Contoh Sumber</th><th>Penerapan</th></tr>
+    <tr><td><strong>Infrasonik</strong></td><td>&lt; 20 Hz</td><td>Gajah, paus, merpati, ubur-ubur</td><td>Gempa bumi, gunung meletus, ombak laut, langkah kaki gajah</td><td>Deteksi gempa, prediksi tsunami, studi migrasi hewan</td></tr>
+    <tr><td><strong>Audiosonik</strong></td><td>20 Hz – 20.000 Hz</td><td>Manusia (terutama anak-anak)</td><td>Percakapan, musik, bunyi kendaraan, kicauan burung</td><td>Komunikasi, musik, hiburan, pendidikan</td></tr>
+    <tr><td><strong>Ultrasonik</strong></td><td>&gt; 20.000 Hz</td><td>Kelelawar, lumba-lumba, anjing, kucing</td><td>Alat USG medis, sonar kapal, alat pembersih ultrasonik</td><td>USG janin, sonar, flaw detector, pembersih ultrasonik</td></tr>
+  </table>
+  </div>
+
+  <p>Catatan penting: batas atas pendengaran manusia menurun seiring usia. Anak-anak dapat mendengar hingga 20.000 Hz, tetapi orang dewasa umumnya hanya hingga 15.000–17.000 Hz, dan lansia mungkin hanya hingga 8.000–10.000 Hz. Inilah sebabnya beberapa nada tinggi pada musik hanya terdengar oleh anak muda.</p>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 3: Kelelawar dan Lumba-lumba — Ahli Ultrasonik Alam</h4>
+    <p><strong>Kelelawar</strong> berburu di malam hari dengan memancarkan bunyi ultrasonik (hingga 120.000 Hz) melalui mulut atau hidungnya. Bunyi ini memantul pada serangga atau penghalang, dan kelelawar menangkap pantulannya untuk menentukan posisi, ukuran, dan arah gerak mangsa. Kemampuan ini disebut <strong>ekolokasi</strong>.</p>
+    <p><strong>Lumba-lumba</strong> menggunakan prinsip serupa di dalam air. Mereka memancarkan klik ultrasonik (hingga 150.000 Hz) dan menganalisis pantulannya untuk "melihat" lingkungan bawah air, bahkan dalam kondisi gelap total.</p>
+    <p class="hasil">Pembelajaran: Alam telah "merancang" sistem sonar jauh sebelum manusia menemukannya. Teknologi sonar dan USG manusia terinspirasi dari kemampuan ekolokasi hewan-hewan ini — sebuah contoh <em>biomimikri</em> yang menakjubkan.</p>
+  </div>
+</section>
+
+<section id="sub4">
+  <h2>3.4 Pemantulan Bunyi: Gaung dan Gema</h2>
+
+  <p>Seperti gelombang pada umumnya, bunyi juga dapat dipantulkan ketika mengenai permukaan bidang batas. Pemantulan bunyi menghasilkan dua fenomena yang berbeda: <strong>gaung (kerdam)</strong> dan <strong>gema</strong>.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Aspek</th><th>Gaung (Kerdam)</th><th>Gema</th></tr>
+    <tr><td>Pengertian</td><td>Bunyi pantul yang terdengar <strong>bersamaan</strong> dengan bunyi asli, sehingga bunyi asli tidak jelas</td><td>Bunyi pantul yang terdengar <strong>setelah</strong> bunyi asli selesai diucapkan</td></tr>
+    <tr><td>Penyebab</td><td>Jarak sumber bunyi ke bidang pantul <strong>dekat</strong>, sehingga bunyi pantul datang hampir bersamaan dengan bunyi asli</td><td>Jarak sumber bunyi ke bidang pantul <strong>jauh</strong>, sehingga bunyi pantul datang setelah bunyi asli selesai</td></tr>
+    <tr><td>Dampak</td><td><strong>Mengganggu</strong> — membuat bunyi asli tidak terdengar jelas</td><td><strong>Bermanfaat</strong> — dapat digunakan untuk mengukur jarak</td></tr>
+    <tr><td>Contoh</td><td>Berkata di dalam ruangan kecil yang dindingnya keras (kamar mandi, bioskop kosong)</td><td>Berteriak di depan tebing atau gua besar, bunyi "halo... halo... halo..."</td></tr>
+    <tr><td>Cara mengatasi</td><td>Memasang bahan penyerap bunyi (karpet, gabus, busa, tirai tebal) di dinding</td><td>Tidak perlu diatasi; justru dimanfaatkan</td></tr>
+    <tr><td>Rumus jarak (gema)</td><td>—</td><td>s = (v × t) / 2</td></tr>
+  </table>
+  </div>
+
+  <h3>Rumus Mengukur Jarak dengan Gema</h3>
+  <div class="formula">s = (v × t) / 2</div>
+  <p>dengan: <em>s</em> = jarak sumber bunyi ke bidang pantul (m), <em>v</em> = cepat rambat bunyi (m/s), <em>t</em> = waktu tempuh bunyi pulang-pergi (s). Dibagi 2 karena waktu yang diukur adalah waktu <em>pulang-pergi</em>.</p>
+
+  <h3>Contoh Soal</h3>
+  <p><strong>Contoh 4.</strong> Seorang pendaki berteriak di depan tebing. Gema terdengar 2 sekon setelah teriakan. Jika cepat rambat bunyi di udara 340 m/s, berapa jarak pendaki ke tebing?</p>
+  <p><em>Jawab:</em> s = (v × t) / 2 = (340 × 2) / 2 = <strong>340 meter</strong>.</p>
+
+  <div class="box tip">
+    <h4>💡 Aplikasi Gema dalam Teknologi</h4>
+    <ul>
+      <li><strong>Sonar (Sound Navigation and Ranging):</strong> kapal mengirimkan pulsa ultrasonik ke dasar laut, mengukur waktu pantulan, lalu menghitung kedalaman laut.</li>
+      <li><strong>USG (Ultrasonografi):</strong> dokter mengirimkan gelombang ultrasonik ke tubuh pasien, pantulannya dianalisis untuk membentuk citra organ dalam atau janin.</li>
+      <li><strong>Flaw detector:</strong> mendeteksi retakan dalam logam atau struktur bangunan dengan menganalisis pantulan ultrasonik.</li>
+      <li><strong>Pengukuran jarak:</strong> alat ukur jarak ultrasonik digunakan dalam robotika, arsitektur, dan mobil otonom.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="sub5">
+  <h2>3.5 Resonansi Bunyi</h2>
+
+  <p><strong>Resonansi</strong> adalah ikut bergetarnya suatu benda karena benda lain bergetar dengan frekuensi yang sama atau kelipatannya. Resonansi dapat memperkuat bunyi, tetapi juga dapat merusak jika tidak dikendalikan.</p>
+
+  <h3>3.5.1 Resonansi pada Alat Musik</h3>
+  <p>Hampir semua alat musik memanfaatkan resonansi untuk memperkuat bunyi:</p>
+  <ul>
+    <li><strong>Gitar:</strong> senar bergetar menghasilkan bunyi lemah; kotak resonansi (body gitar) ikut bergetar dan memperkuat bunyi.</li>
+    <li><strong>Gendang:</strong> membran bergetar, rongga udara di dalamnya beresonansi.</li>
+    <li><strong>Seruling / Suling:</strong> kolom udara di dalam pipa beresonansi sesuai panjang pipa.</li>
+    <li><strong>Garpu tala:</strong> saat diketuk dan diletakkan di atas kotak resonansi, bunyinya menjadi jauh lebih keras.</li>
+  </ul>
+
+  <h3>3.5.2 Resonansi pada Kolom Udara</h3>
+  <p>Ketika garpu tala bergetar diletakkan di atas tabung berisi air, bunyi akan terdengar paling keras pada panjang kolom udara tertentu. Panjang kolom udara saat resonansi pertama terjadi adalah:</p>
+  <div class="formula">L = λ / 4 &nbsp;&nbsp;&nbsp; (resonansi pertama pada tabung tertutup)</div>
+  <p>Resonansi kedua: L = 3λ/4; resonansi ketiga: L = 5λ/4, dan seterusnya.</p>
+
+  <div class="box case">
+    <h4>📖 Studi Kasus 4: Jembatan Tacoma Narrows yang Runtuh (1940)</h4>
+    <p>Pada 7 November 1940, Jembatan Tacoma Narrows di Amerika Serikat runtuh hanya empat bulan setelah dibuka. Penyebabnya bukan beban kendaraan, melainkan <strong>angin</strong> yang bertiup dengan frekuensi yang sama dengan frekuensi alami jembatan. Terjadi resonansi mekanik yang membuat amplitudo getaran jembatan semakin besar hingga akhirnya struktur jembatan tidak mampu menahan dan runtuh.</p>
+    <p class="hasil">Pembelajaran: Resonansi tidak hanya terjadi pada bunyi, tetapi juga pada getaran mekanik. Insinyur modern harus memperhitungkan frekuensi alami struktur bangunan agar tidak beresonansi dengan angin, gempa, atau lalu lintas.</p>
+  </div>
+
+  <div class="box warn">
+    <h4>⚠️ Bahaya Resonansi yang Tidak Dikendalikan</h4>
+    <ul>
+      <li>Gelas kaca dapat pecah jika didekatkan dengan sumber bunyi yang frekuensinya sama dengan frekuensi alami gelas.</li>
+      <li>Bangunan dapat rusak jika frekuensi gempa bumi sama dengan frekuensi alami bangunan.</li>
+      <li>Kendaraan dapat bergetar hebat pada kecepatan tertentu karena resonansi antara mesin dan rangka.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="sub6">
+  <h2>3.6 Bunyi dalam Kehidupan Sehari-hari dan Tanda Kebesaran Allah</h2>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>Bidang</th><th>Aplikasi Bunyi</th><th>Jenis Bunyi</th><th>Penjelasan Singkat</th></tr>
+    <tr><td>Kesehatan</td><td>USG (Ultrasonografi)</td><td>Ultrasonik</td><td>Melihat janin, organ dalam, aliran darah tanpa radiasi berbahaya</td></tr>
+    <tr><td>Maritim</td><td>Sonar kapal</td><td>Ultrasonik</td><td>Mengukur kedalaman laut, mendeteksi ikan, kapal selam</td></tr>
+    <tr><td>Industri</td><td>Flaw detector</td><td>Ultrasonik</td><td>Mendeteksi retakan dalam logam tanpa merusak benda</td></tr>
+    <tr><td>Rumah tangga</td><td>Pembersih ultrasonik</td><td>Ultrasonik</td><td>Membersihkan perhiasan, kacamata, komponen elektronik</td></tr>
+    <tr><td>Musik</td><td>Alat musik (gitar, piano, gamelan)</td><td>Audiosonik</td><td>Resonansi memperkuat bunyi alat musik</td></tr>
+    <tr><td>Komunikasi</td><td>Telepon, mikrofon, speaker</td><td>Audiosonik</td><td>Mengubah bunyi menjadi sinyal listrik dan sebaliknya</td></tr>
+    <tr><td>Keamanan</td><td>Sensor parkir, alarm</td><td>Ultrasonik</td><td>Mendeteksi jarak objek di sekitar kendaraan</td></tr>
+    <tr><td>Alam</td><td>Ekolokasi kelelawar &amp; lumba-lumba</td><td>Ultrasonik</td><td>Navigasi dan berburu di kegelapan</td></tr>
+  </table>
+  </div>
+
+  <div class="box dalil">
+    <h4>🕌 Ayat Al-Qur'an tentang Anugerah Pendengaran</h4>
+    <div class="arab">وَاللَّهُ أَخْرَجَكُمْ مِنْ بُطُونِ أُمَّهَاتِكُمْ لَا تَعْلَمُونَ شَيْئًا وَجَعَلَ لَكُمُ السَّمْعَ وَالْأَبْصَارَ وَالْأَفْئِدَةَ ۙ لَعَلَّكُمْ تَشْكُرُونَ</div>
+    <p class="translit">"Wallāhu akhrajakum min buṭūni ummahātikum lā ta'lamūna syai'aw wa ja'ala lakumus-sam'a wal-abṣāra wal-af'idata la'allakum tasykurūn."</p>
+    <p><em>"Dan Allah mengeluarkan kamu dari perut ibumu dalam keadaan tidak mengetahui sesuatu pun, dan Dia memberi kamu pendengaran, penglihatan, dan hati nurani, agar kamu bersyukur."</em> — QS. An-Nahl [16]: 78</p>
+    <p>Perhatikan bahwa Allah menyebutkan <strong>pendengaran (as-sam')</strong> lebih dahulu daripada penglihatan. Para ulama menafsirkan ini karena pendengaran adalah indra pertama yang berfungsi (janin sudah dapat mendengar sejak dalam kandungan), dan karena pendengaran adalah pintu utama ilmu — seorang anak belajar bahasa pertama kali melalui mendengar, bukan melihat.</p>
+    <div class="arab">إِنَّ السَّمْعَ وَالْبَصَرَ وَالْفُؤَادَ كُلُّ أُولَٰئِكَ كَانَ عَنْهُ مَسْئُولًا</div>
+    <p><em>"Sesungguhnya pendengaran, penglihatan, dan hati, semuanya itu akan diminta pertanggungjawabannya."</em> — QS. Al-Isra [17]: 36</p>
+    <p>Ayat ini mengingatkan kita bahwa telinga yang dapat menangkap getaran bunyi adalah amanah. Kita bertanggung jawab atas apa yang kita dengar — apakah itu ilmu yang bermanfaat, atau hal-hal yang sia-sia.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4>📜 Hadits tentang Menjaga Pendengaran</h4>
+    <p>مِنْ حُسْنِ إِسْلَامِ الْمَرْءِ تَرْكُهُ مَا لَا يَعْنِيهِ</p>
+    <p><em>"Di antara kebaikan Islam seseorang adalah meninggalkan hal yang tidak bermanfaat baginya."</em> — HR. Tirmidzi no. 2318 (hasan)</p>
+    <p>Hadits ini berlaku pula untuk pendengaran. Telinga yang Allah anugerahkan seharusnya digunakan untuk mendengarkan ilmu, nasihat, dan hal-hal yang mendekatkan diri kepada-Nya.</p>
+  </div>
+</section>
+
+<section id="sub7">
+  <h2>3.7 Eksperimen Sederhana: Mengamati Bunyi</h2>
+
+  <h3>Percobaan 1 — Garpu Tala dan Resonansi</h3>
+  <ol>
+    <li>Pukul garpu tala dengan pemukul karet, lalu dekatkan ke telinga. Dengarkan bunyinya.</li>
+    <li>Pukul garpu tala lagi, lalu tempelkan tangkainya pada permukaan meja kayu. Bunyi terdengar jauh lebih keras!</li>
+    <li><strong>Kesimpulan:</strong> meja kayu beresonansi dengan garpu tala, memperkuat bunyi karena permukaan yang bergetar lebih besar menggetarkan lebih banyak udara.</li>
+  </ol>
+
+  <h3>Percobaan 2 — Telepon Benang</h3>
+  <ol>
+    <li>Siapkan dua gelas plastik bekas dan benang kasur sepanjang ± 5 meter.</li>
+    <li>Lubangi dasar masing-masing gelas, masukkan ujung benang, dan ikat dengan korek api di dalam gelas agar tidak terlepas.</li>
+    <li>Minta teman memegang satu gelas, Anda memegang gelas lain. Regangkan benang hingga tegang.</li>
+    <li>Bicaralah ke dalam gelas Anda, teman mendengarkan di gelas lainnya. Bunyi terdengar jelas!</li>
+    <li><strong>Kesimpulan:</strong> bunyi merambat melalui benang (zat padat) lebih baik daripada melalui udara. Ini membuktikan v<sub>padat</sub> &gt; v<sub>gas</sub>.</li>
+  </ol>
+
+  <h3>Percobaan 3 — Botol Berisi Air sebagai Alat Musik</h3>
+  <ol>
+    <li>Siapkan 6 botol kaca identik. Isi dengan air pada ketinggian berbeda (kosong, 1/6, 2/6, 3/6, 4/6, 5/6 penuh).</li>
+    <li>Pukul setiap botol dengan sendok logam. Dengarkan nadanya.</li>
+    <li>Botol dengan air paling sedikit menghasilkan nada paling tinggi; botol dengan air paling banyak menghasilkan nada paling rendah.</li>
+    <li><strong>Kesimpulan:</strong> kolom udara yang lebih panjang (air sedikit) bergetar lebih cepat → frekuensi lebih tinggi → nada lebih tinggi. Ini adalah prinsip alat musik <em>angklung</em> dan <em>calung</em> tradisional Sunda.</li>
+  </ol>
+
+  <div class="box warn">
+    <h4>⚠️ Kesalahan yang Sering Terjadi</h4>
+    <ul>
+      <li>Menganggap bunyi dapat merambat di ruang hampa — padahal bunyi adalah gelombang mekanik yang memerlukan medium.</li>
+      <li>Menyamakan gaung dengan gema — gaung mengganggu, gema bermanfaat.</li>
+      <li>Lupa membagi waktu dengan 2 saat menghitung jarak menggunakan gema (karena waktu yang diukur adalah pulang-pergi).</li>
+      <li>Menganggap cepat rambat bunyi sama di semua medium — padahal sangat bergantung pada jenis zat dan suhu.</li>
+      <li>Menganggap ultrasonik berbahaya — padahal USG medis aman karena tidak menggunakan radiasi pengion seperti sinar-X.</li>
+      <li>Tidak membedakan sumber bunyi (benda bergetar) dengan medium (zat yang dilalui bunyi).</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Kesimpulan</h2>
+  <ol>
+    <li>Bunyi adalah gelombang mekanik longitudinal yang dihasilkan oleh benda bergetar, merambat melalui medium (padat, cair, gas), dan dapat didengar oleh telinga manusia jika frekuensinya 20–20.000 Hz.</li>
+    <li>Tiga syarat terjadinya bunyi: (1) ada sumber bunyi yang bergetar, (2) ada medium perambatan, (3) ada penerima (telinga). Bunyi tidak dapat merambat di ruang hampa.</li>
+    <li>Cepat rambat bunyi bergantung pada medium dan suhu: v<sub>padat</sub> &gt; v<sub>cair</sub> &gt; v<sub>gas</sub>. Pada udara, v ≈ 330 + 0,6·T m/s.</li>
+    <li>Berdasarkan frekuensi: infrasonik (&lt; 20 Hz), audiosonik (20–20.000 Hz, didengar manusia), ultrasonik (&gt; 20.000 Hz, dimanfaatkan dalam USG dan sonar).</li>
+    <li>Pemantulan bunyi menghasilkan gaung (mengganggu, jarak dekat) dan gema (bermanfaat, jarak jauh). Gema dimanfaatkan untuk mengukur jarak: s = (v × t)/2.</li>
+    <li>Resonansi adalah ikut bergetarnya benda karena frekuensi sama; dimanfaatkan dalam alat musik, tetapi dapat merusak jika tidak dikendalikan (kasus Jembatan Tacoma Narrows).</li>
+    <li>Pendengaran adalah anugerah Allah yang agung (QS. An-Nahl: 78; QS. Al-Isra: 36). Mempelajari bunyi adalah bentuk syukur atas karunia tersebut, sekaligus membuka jalan bagi teknologi yang bermanfaat bagi kemanusiaan.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Daftar Pustaka</h2>
+  <ol>
+    <li>Al-Qur'an al-Karim. QS. An-Nahl [16]: 78; QS. Al-Isra [17]: 36; QS. Al-Mulk [67]: 23.</li>
+    <li>Imam at-Tirmidzi. <em>Sunan at-Tirmidzi</em>, Kitab az-Zuhd, no. 2318.</li>
+    <li>Kanginan, M. (2017). <em>Ilmu Pengetahuan Alam SMP/MTs Kelas VIII</em>. Jakarta: Erlangga.</li>
+    <li>Giancoli, D. C. (2014). <em>Physics: Principles with Applications</em> (7th ed.). Boston: Pearson.</li>
+    <li>Halliday, D., Resnick, R., &amp; Walker, J. (2014). <em>Fundamentals of Physics</em> (10th ed.). Hoboken: Wiley.</li>
+    <li>Hewitt, P. G. (2010). <em>Conceptual Physics</em> (11th ed.). San Francisco: Pearson.</li>
+    <li>Rossing, T. D., Moore, F. R., &amp; Wheeler, P. A. (2014). <em>The Science of Sound</em> (3rd ed.). San Francisco: Pearson.</li>
+    <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2022). <em>Buku Panduan Guru Ilmu Pengetahuan Alam untuk SMP/MTs Kelas VIII</em>. Jakarta: Pusat Kurikulum dan Perbukuan.</li>
+    <li>Hasanah, U. (2026). <em>Ilmu Pengetahuan Alam: Getaran, Gelombang, Bunyi, Cahaya, Bumi, Cuaca, dan Tekanan</em>. Batusangkar: SMP IT ABI Center.</li>
+  </ol>
+</section>
+
+<div class="foot-nav">
+  <a href="index.html">← Kembali ke Daftar Bab</a> |
+  <a href="#top">↑ Ke Atas</a> |
+  <a href="4.html">Pertemuan 4: Pemantulan Bunyi →</a>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<div class="ujian" id="ujian">
+  <h2>📋 Uji Formatif 3: Gelombang Bunyi</h2>
+  <div class="meta">
+    📝 <strong>Bagian A:</strong> Pilihan Ganda (10 soal × skor 10 = 100) &nbsp;•&nbsp; ✍️ <strong>Bagian B:</strong> Essay (5 soal × skor 20 = 100)<br>
+    📚 <strong>Materi:</strong> Pengertian bunyi, syarat bunyi, cepat rambat, frekuensi (infrasonik/audiosonik/ultrasonik), pemantulan (gaung & gema), resonansi<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </div>
+
+  <form id="formUjian" action="https://formsubmit.co/uswatun.hasanah92679@guru.smp.belajar.id" method="POST">
+    <input type="hidden" name="_subject" id="fSubject" value="">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="Mata Pelajaran" value="IPA — Pertemuan 3: Gelombang Bunyi">
+    <input type="hidden" name="Skor Bagian A (PG)" id="fSkorPG" value="">
+    <input type="hidden" name="Status Bagian B (Essay)" value="Menunggu penilaian guru">
+    <input type="hidden" name="Waktu Kirim" id="fWaktuKirim" value="">
+    <input type="hidden" name="Rangkuman Jawaban PG" id="fRangkumanPG" value="">
+
+    <div class="field"><label>📋 Data Siswa</label></div>
+    <div class="field"><label>Nama Lengkap *</label><input type="text" name="Nama Lengkap" id="dNama" placeholder="Contoh: Aisyah Nur Ramadhani" required></div>
+    <div class="field"><label>NIS / NISN *</label><input type="text" name="NIS/NISN" id="dNis" placeholder="Nomor induk siswa" required></div>
+    <div class="field"><label>No. Absen</label><input type="number" name="No. Absen" id="dAbsen" min="1" placeholder="Contoh: 12"></div>
+    <div class="field"><label>Kelas *</label>
+      <select name="Kelas" id="dKelas" required>
+        <option value="">— Pilih Kelas —</option>
+        <option value="VII">VII (Tujuh)</option>
+        <option value="VIII" selected>VIII (Delapan)</option>
+        <option value="IX">IX (Sembilan)</option>
+      </select>
+    </div>
+    <div class="field"><label>Semester *</label>
+      <select name="Semester" id="dSem" required>
+        <option value="">— Pilih Semester —</option>
+        <option value="Ganjil">Ganjil</option>
+        <option value="Genap">Genap</option>
+      </select>
+    </div>
+    <div class="field"><label>📅 Tanggal Ujian *</label><input type="date" name="Tanggal Ujian" id="dTanggal" required></div>
+    <div class="field"><label>Sekolah</label><input type="text" name="Sekolah" value="SMP IT ABI Center" readonly></div>
+
+    <div class="field"><label>📋 Bagian A — Pilihan Ganda (pilih satu jawaban tiap soal)</label></div>
+
+    <div class="soal"><div class="q">1. Bunyi dapat merambat melalui medium berikut, <strong>kecuali</strong>...</div>
+      <label class="opsi"><input type="radio" name="Soal 1" value="a"><span>a. Udara</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="b"><span>b. Air</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="c"><span>c. Ruang hampa</span></label>
+      <label class="opsi"><input type="radio" name="Soal 1" value="d"><span>d. Baja</span></label></div>
+
+    <div class="soal"><div class="q">2. Bunyi merupakan jenis gelombang...</div>
+      <label class="opsi"><input type="radio" name="Soal 2" value="a"><span>a. Transversal dan elektromagnetik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="b"><span>b. Longitudinal dan mekanik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="c"><span>c. Transversal dan mekanik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 2" value="d"><span>d. Longitudinal dan elektromagnetik</span></label></div>
+
+    <div class="soal"><div class="q">3. Berikut ini yang BUKAN merupakan syarat terjadinya bunyi adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 3" value="a"><span>a. Ada sumber bunyi yang bergetar</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="b"><span>b. Ada medium perambatan</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="c"><span>c. Ada penerima (telinga)</span></label>
+      <label class="opsi"><input type="radio" name="Soal 3" value="d"><span>d. Ada cahaya yang cukup</span></label></div>
+
+    <div class="soal"><div class="q">4. Urutan cepat rambat bunyi dari yang paling lambat ke paling cepat adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 4" value="a"><span>a. Zat padat – zat cair – gas</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="b"><span>b. Gas – zat cair – zat padat</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="c"><span>c. Zat cair – gas – zat padat</span></label>
+      <label class="opsi"><input type="radio" name="Soal 4" value="d"><span>d. Zat padat – gas – zat cair</span></label></div>
+
+    <div class="soal"><div class="q">5. Bunyi dengan frekuensi di bawah 20 Hz disebut...</div>
+      <label class="opsi"><input type="radio" name="Soal 5" value="a"><span>a. Audiosonik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="b"><span>b. Ultrasonik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="c"><span>c. Infrasonik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 5" value="d"><span>d. Supersonik</span></label></div>
+
+    <div class="soal"><div class="q">6. Kelelawar dapat berburu di malam hari karena memanfaatkan bunyi...</div>
+      <label class="opsi"><input type="radio" name="Soal 6" value="a"><span>a. Infrasonik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="b"><span>b. Audiosonik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="c"><span>c. Ultrasonik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 6" value="d"><span>d. Elektromagnetik</span></label></div>
+
+    <div class="soal"><div class="q">7. Bunyi pantul yang terdengar <strong>bersamaan</strong> dengan bunyi asli sehingga bunyi asli tidak jelas disebut...</div>
+      <label class="opsi"><input type="radio" name="Soal 7" value="a"><span>a. Gema</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="b"><span>b. Gaung (kerdam)</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="c"><span>c. Resonansi</span></label>
+      <label class="opsi"><input type="radio" name="Soal 7" value="d"><span>d. Interferensi</span></label></div>
+
+    <div class="soal"><div class="q">8. Seorang anak berteriak di depan tebing. Gema terdengar 3 sekon setelah teriakan. Jika cepat rambat bunyi di udara 340 m/s, jarak anak ke tebing adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 8" value="a"><span>a. 170 m</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="b"><span>b. 340 m</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="c"><span>c. 510 m</span></label>
+      <label class="opsi"><input type="radio" name="Soal 8" value="d"><span>d. 1.020 m</span></label></div>
+
+    <div class="soal"><div class="q">9. Berikut ini yang merupakan contoh pemanfaatan resonansi bunyi adalah...</div>
+      <label class="opsi"><input type="radio" name="Soal 9" value="a"><span>a. Memasang karpet di bioskop</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="b"><span>b. Kotak resonansi pada gitar</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="c"><span>c. Menggunakan earplug di pabrik</span></label>
+      <label class="opsi"><input type="radio" name="Soal 9" value="d"><span>d. Memasang peredam pada knalpot</span></label></div>
+
+    <div class="soal"><div class="q">10. Cepat rambat bunyi di udara pada suhu 30°C adalah... (v = 330 + 0,6·T)</div>
+      <label class="opsi"><input type="radio" name="Soal 10" value="a"><span>a. 330 m/s</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="b"><span>b. 336 m/s</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="c"><span>c. 348 m/s</span></label>
+      <label class="opsi"><input type="radio" name="Soal 10" value="d"><span>d. 360 m/s</span></label></div>
+
+    <div class="field"><label>✍️ Bagian B — Essay (jawab dengan uraian sendiri)</label></div>
+
+    <div class="soal"><div class="q">1. Jelaskan tiga syarat terjadinya bunyi dan berikan satu contoh eksperimen sederhana yang membuktikan bahwa bunyi tidak dapat merambat di ruang hampa!</div>
+      <textarea name="Essay 1" id="e1" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">2. Mengapa cepat rambat bunyi di zat padat lebih besar daripada di zat cair dan gas? Jelaskan dengan mengaitkan struktur molekul masing-masing wujud zat, dan berikan dua contoh konkret dari kehidupan sehari-hari!</div>
+      <textarea name="Essay 2" id="e2" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">3. Bandingkan infrasonik, audiosonik, dan ultrasonik dari segi rentang frekuensi, contoh hewan yang dapat mendengarnya, dan satu aplikasi teknologi untuk masing-masing jenis bunyi!</div>
+      <textarea name="Essay 3" id="e3" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">4. Jelaskan perbedaan antara gaung dan gema! Mengapa gaung dianggap mengganggu sedangkan gema bermanfaat? Berikan satu contoh pemanfaatan gema dalam teknologi modern!</div>
+      <textarea name="Essay 4" id="e4" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="soal"><div class="q">5. Renungkan QS. An-Nahl ayat 78 tentang anugerah pendengaran. Bagaimana pemahaman Anda tentang gelombang bunyi dapat meningkatkan rasa syukur kepada Allah SWT? Berikan minimal dua contoh konkret bagaimana Anda akan "menjaga" anugerah pendengaran ini dalam kehidupan sehari-hari!</div>
+      <textarea name="Essay 5" id="e5" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+
+    <div class="status" id="statusMsg"></div>
+
+    <div class="hasil-box" id="hasilBox">
+      <div style="font-weight:700;color:var(--primary-dark)">📊 Hasil Uji Formatif</div>
+      <div class="big" id="skorPG">0</div>
+      <div id="skorDetail">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru</div>
+    </div>
+
+    <div class="btn-row no-print">
+      <button type="button" class="btn-submit" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn-pdf" onclick="window.print()">📥 UNDUH PDF LENGKAP (Cetak/Simpan PDF)</button>
+      <button type="button" class="btn-score" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn-mail" onclick="kirimEmailGuru()">✉️ KIRIM EMAIL GURU</button>
+      <button type="button" class="btn-reset" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+  </form>
+</div>
+
+</div><!-- /container -->
+
+<footer class="page">
+  © 2026 Uswatun Hasanah, S.Pd., Gr — SMP IT ABI Center<br>
+  📧 <a href="mailto:uswatun.hasanah92679@guru.smp.belajar.id" style="color:var(--accent)">uswatun.hasanah92679@guru.smp.belajar.id</a>
+</footer>
+
+<script>
+/* ============================================================
+   FUNGSI UJI FORMATIF — GELOMBANG BUNYI
+   ============================================================ */
+const KUNCI = { "Soal 1":"c","Soal 2":"b","Soal 3":"d","Soal 4":"b","Soal 5":"c",
+                "Soal 6":"c","Soal 7":"b","Soal 8":"c","Soal 9":"b","Soal 10":"c" };
+const form = document.getElementById('formUjian');
+
+function tampilkanStatus(msg){
+  const s = document.getElementById('statusMsg');
+  s.textContent = msg; s.style.display = 'block';
+  s.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function hitungSkor(){
+  let benar = 0, rangkuman = [];
+  for (const q in KUNCI){
+    const sel = form.querySelector('input[name="'+q+'"]:checked');
+    const val = sel ? sel.value : '(kosong)';
+    if (sel && sel.value === KUNCI[q]) benar++;
+    rangkuman.push(q.replace('Soal ','') + ':' + val);
+  }
+  return { skor: benar * 10, rangkuman: rangkuman.join(' | ') };
+}
+
+function kirimJawaban(){
+  const nama = document.getElementById('dNama').value.trim();
+  const nis  = document.getElementById('dNis').value.trim();
+  const kelas= document.getElementById('dKelas').value;
+  const sem  = document.getElementById('dSem').value;
+  const tgl  = document.getElementById('dTanggal').value;
+  if(!nama || !nis || !kelas || !sem || !tgl){
+    tampilkanStatus('⚠️ Mohon lengkapi semua data siswa (Nama, NIS/NISN, Kelas, Semester, Tanggal Ujian) terlebih dahulu!'); return;
+  }
+  for (const q in KUNCI){
+    if (!form.querySelector('input[name="'+q+'"]:checked')){
+      tampilkanStatus('⚠️ Soal pilihan ganda nomor ' + q.replace('Soal ','') + ' belum dijawab!'); return;
+    }
+  }
+  for (let i=1;i<=5;i++){
+    if (!document.getElementById('e'+i).value.trim()){
+      tampilkanStatus('⚠️ Essay nomor ' + i + ' belum dijawab! Mohon isi semua 5 soal essay.'); return;
+    }
+  }
+  const { skor, rangkuman } = hitungSkor();
+  document.getElementById('skorPG').textContent = skor;
+  document.getElementById('skorDetail').textContent =
+    'Bagian A (PG): ' + skor + '/100 | Bagian B (Essay): dinilai oleh guru';
+  document.getElementById('hasilBox').scrollIntoView({behavior:'smooth'});
+
+  document.getElementById('fSkorPG').value = skor + '/100';
+  document.getElementById('fRangkumanPG').value = rangkuman;
+  document.getElementById('fWaktuKirim').value = new Date().toLocaleString('id-ID');
+  document.getElementById('fSubject').value =
+    'Hasil Uji Formatif 3 - Gelombang Bunyi | ' + nama + ' (Kelas ' + kelas + ') | Skor PG: ' + skor + '/100';
+
+  try { localStorage.setItem('ujf3_bunyi', JSON.stringify({nama:nama, skor:skor})); } catch(e){}
+  setTimeout(()=> form.submit(), 1200);
+}
+
+function unduhSkor(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const tgl = document.getElementById('dTanggal').value || '-';
+  const isi =
+'==============================================\n' +
+' HASIL UJI FORMATIF 3 — GELOMBANG BUNYI\n' +
+' Buku: ILMU PENGETAHUAN ALAM — SMP IT ABI Center\n' +
+'==============================================\n' +
+' Nama        : ' + nama + '\n' +
+' Kelas       : ' + kelas + '\n' +
+' Tanggal     : ' + tgl + '\n' +
+'----------------------------------------------\n' +
+' Bagian A (PG)     : ' + skor + ' / 100\n' +
+' Bagian B (Essay)  : dinilai oleh guru\n' +
+'----------------------------------------------\n' +
+' Catatan: Skor PG dihitung otomatis dari 10 soal.\n' +
+' Nilai akhir = (PG + Essay) / 2\n' +
+'==============================================\n';
+  const blob = new Blob([isi], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'Skor-Uji-Formatif-3-Bunyi.txt';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+function kirimEmailGuru(){
+  const { skor } = hitungSkor();
+  const nama = document.getElementById('dNama').value || '(Tanpa Nama)';
+  const kelas = document.getElementById('dKelas').value || '-';
+  const body =
+    'Assalamu\'alaikum Wr. Wb.%0D%0A%0D%0A' +
+    'Yth. Ibu Uswatun Hasanah, S.Pd., Gr%0D%0A%0D%0A' +
+    'Berikut hasil Uji Formatif 3 (Gelombang Bunyi):%0D%0A%0D%0A' +
+    'Nama   : ' + encodeURIComponent(nama) + '%0D%0A' +
+    'Kelas  : ' + kelas + '%0D%0A' +
+    'Skor PG: ' + skor + '/100%0D%0A%0D%0A' +
+    'Jawaban lengkap telah dikirim melalui form uji formatif.%0D%0A%0D%0A' +
+    'Wassalamu\'alaikum Wr. Wb.';
+  window.location.href = 'mailto:uswatun.hasanah92679@guru.smp.belajar.id?subject=' +
+    encodeURIComponent('Hasil Uji Formatif 3 - Gelombang Bunyi - ' + nama) + '&body=' + body;
+}
+
+function mulaiUlang(){
+  if (confirm('Yakin ingin mengosongkan semua jawaban dan memulai ulang ujian?')){
+    form.reset();
+    document.getElementById('skorPG').textContent = '0';
+    document.getElementById('skorDetail').textContent = 'Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru';
+    document.getElementById('statusMsg').style.display = 'none';
+    document.getElementById('ujian').scrollIntoView({behavior:'smooth'});
+  }
+}
+
+window.addEventListener('DOMContentLoaded', ()=>{
+  document.getElementById('dTanggal').valueAsDate = new Date();
+  try {
+    const last = JSON.parse(localStorage.getItem('ujf3_bunyi') || 'null');
+    if (last && last.skor !== undefined){
+      document.getElementById('skorDetail').textContent =
+        'Bagian A (PG): ' + last.skor + '/100 | Bagian B (Essay): dinilai oleh guru (percobaan ' + (last.nama||'-') + ' lalu)';
+    }
+  } catch(e){}
+});
+</script>
+
+</body>
+</html>
